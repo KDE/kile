@@ -236,11 +236,12 @@ void LivePreviewManager::livePreviewToolActionTriggered()
         KILE_DEBUG_MAIN << "slot called from wrong object!!";
         return;
     }
-    if(!m_actionToLivePreviewToolHash.contains(action)) {
+    const auto toolIt = m_actionToLivePreviewToolHash.constFind(action);
+    if(toolIt == m_actionToLivePreviewToolHash.cend()) {
         KILE_DEBUG_MAIN << "action not found in hash!!";
         return;
     }
-    const ToolConfigPair p = m_actionToLivePreviewToolHash[action];
+    const ToolConfigPair p = toolIt.value();
     KTextEditor::View *view = m_ki->viewManager()->currentTextView();
     if(!view) {
         KILE_DEBUG_MAIN << "no text view open!";
@@ -268,10 +269,9 @@ void LivePreviewManager::updateLivePreviewToolActions(LivePreviewUserStatusHandl
 {
     setLivePreviewToolActionsEnabled(true);
     const ToolConfigPair p = userStatusHandler->livePreviewTool();
-    if(!m_livePreviewToolToActionHash.contains(p)) {
-        return;
+    if(QAction *action = m_livePreviewToolToActionHash.value(p)) {
+        action->setChecked(true);
     }
-    m_livePreviewToolToActionHash[p]->setChecked(true);
 }
 
 void LivePreviewManager::setLivePreviewToolActionsEnabled(bool b)
@@ -653,18 +653,18 @@ LivePreviewManager::PreviewInformation* LivePreviewManager::findPreviewInformati
         if(latexOutputHandler) {
             *latexOutputHandler = project;
         }
-        if(m_projectToPreviewInformationHash.contains(project)) {
+        if(const auto it = m_projectToPreviewInformationHash.constFind(project); it != m_projectToPreviewInformationHash.cend()) {
             KILE_DEBUG_MAIN << "project found";
-            return m_projectToPreviewInformationHash[project];
+            return it.value();
         }
         else {
             KILE_DEBUG_MAIN << "project not found";
             return nullptr;
         }
     }
-    else if(latexInfo && m_latexInfoToPreviewInformationHash.contains(latexInfo)) {
+    else if(const auto it = m_latexInfoToPreviewInformationHash.constFind(latexInfo); latexInfo && it != m_latexInfoToPreviewInformationHash.cend()) {
         KILE_DEBUG_MAIN << "not part of a project";
-        return m_latexInfoToPreviewInformationHash[latexInfo];
+        return it.value();
     }
     else {
         KILE_DEBUG_MAIN << "not found";
@@ -750,9 +750,10 @@ void LivePreviewManager::synchronizeViewWithCursor(KileDocument::TextInfo *textI
 
     QFileInfo updatedFileInfo(textInfo->getDoc()->url().toLocalFile());
     QString filePath;
-    if(previewInformation->pathToPreviewPathHash.contains(updatedFileInfo.absoluteFilePath())) {
+    if(const auto it = previewInformation->pathToPreviewPathHash.constFind(updatedFileInfo.absoluteFilePath());
+            it != previewInformation->pathToPreviewPathHash.cend()) {
         KILE_DEBUG_MAIN << "found";
-        filePath = previewInformation->pathToPreviewPathHash[updatedFileInfo.absoluteFilePath()];
+        filePath = it.value();
     }
     else {
         KILE_DEBUG_MAIN << "not found";

@@ -2231,8 +2231,8 @@ KileProjectItem* Manager::selectProjectFileItem(const QString &label)
     if(dlg->exec()) {
         if(dlg->hasSelection()) {
             QString name = dlg->selectedItems().constFirst();
-            if(map.contains(name)) {
-                item = map[name];
+            if(const auto it = map.constFind(name); it != map.cend()) {
+                item = it.value();
             }
             else {
                 KMessageBox::error(m_ki->mainWindow(), i18n("Could not determine the selected file."),i18n( "Project Error"));
@@ -2268,8 +2268,8 @@ QList<KileProjectItem*> Manager::selectProjectFileItems(const QString &label)
         if(dlg->hasSelection()) {
             const QStringList selectedfiles = dlg->selectedItems();
             for(const QString& file : selectedfiles) {
-                if(map.contains(file)) {
-                    itemsList.append(map[file]);
+                if(const auto it = map.constFind(file); it != map.cend()) {
+                    itemsList.append(it.value());
                 }
                 else {
                     KMessageBox::error(m_ki->mainWindow(), i18n("Could not determine the selected file."), i18n( "Project Error"));

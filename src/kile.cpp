@@ -518,7 +518,11 @@ void Kile::setupProjectView()
             this, [this](const QUrl& url) { runArchiveTool(url); });
 
     connect(projectView, &KileWidget::ProjectView::removeFromProject,
-            docManager(), &KileDocument::Manager::removeFromProject);
+            docManager(), [this](KileProjectItem *item) {
+                if(docManager()->removeFromProject(item)) {
+                    delete item;
+                }
+            });
 
     connect(projectView, &KileWidget::ProjectView::addFiles,
             docManager(), [this](const QUrl &url) { docManager()->projectAddFiles(url); });
@@ -1160,6 +1164,13 @@ void Kile::rebuildBibliographyMenu() {
     }
 
     KileConfig::setBibliographyType(name);
+
+    const QList<QAction*> oldActions = m_bibTagActionMenu->menu()->actions();
+    for(QAction *oldAction : oldActions) {
+        if(qobject_cast<KileAction::Tag*>(oldAction)) {
+            delete oldAction;
+        }
+    }
     m_bibTagActionMenu->menu()->clear();
 
     KileStdActions::setupBibTags(this, actionCollection(),m_bibTagActionMenu);

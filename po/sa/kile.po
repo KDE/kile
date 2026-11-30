@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 01:03+0000\n"
+"POT-Creation-Date: 2026-11-30 01:00+0000\n"
 "PO-Revision-Date: 2024-12-25 19:37+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -349,21 +349,21 @@ msgstr ""
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, UserMenuDialog)
 #. i18n: ectx: property (windowTitle), widget (QWidget, ToolConfigWidget)
-#: dialogs/configurationdialog.cpp:58
+#: dialogs/configurationdialog.cpp:57
 #: dialogs/usermenu/usermenudialog_base.ui:26
 #: widgets/maintoolconfigwidget.ui:26
 #, kde-format
 msgid "Configure"
 msgstr "विन्यस्तं कुर्वन्तु"
 
-#: dialogs/configurationdialog.cpp:68 main.cpp:99
+#: dialogs/configurationdialog.cpp:67 main.cpp:98
 #, kde-format
 msgid "Kile"
 msgstr "किम्‌"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KileWidgetLatexConfig)
 #. i18n: ectx: property (windowTitle), widget (QWidget, KileWidgetEnvironmentConfig)
-#: dialogs/configurationdialog.cpp:69 kile.cpp:696 kile.cpp:1109
+#: dialogs/configurationdialog.cpp:68 kile.cpp:700 kile.cpp:1113
 #: kileinfo.cpp:355 widgets/environmentconfigwidget.ui:20
 #: widgets/latexconfigwidget.ui:14
 #, kde-format
@@ -371,12 +371,12 @@ msgid "LaTeX"
 msgstr "LaTeX"
 
 #. i18n: ectx: ToolBar (toolsToolBar)
-#: dialogs/configurationdialog.cpp:70 kileui.rc:554
+#: dialogs/configurationdialog.cpp:69 kileui.rc:554
 #, kde-format
 msgid "Tools"
 msgstr "उपकरणाः"
 
-#: dialogs/configurationdialog.cpp:71
+#: dialogs/configurationdialog.cpp:70
 #, kde-format
 msgid "Editor"
 msgstr "सम्पादक"
@@ -384,111 +384,111 @@ msgstr "सम्पादक"
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #. i18n: ectx: property (windowTitle), widget (QWidget, KileWidgetGeneralConfig)
-#: dialogs/configurationdialog.cpp:200 dialogs/configurationdialog.cpp:285
+#: dialogs/configurationdialog.cpp:199 dialogs/configurationdialog.cpp:284
 #: widgets/appearanceconfigwidget.ui:20 widgets/generalconfigwidget.ui:26
 #: widgets/maintoolconfigwidget.ui:268
 #, kde-format
 msgid "General"
 msgstr "सामान्य"
 
-#: dialogs/configurationdialog.cpp:200
+#: dialogs/configurationdialog.cpp:199
 #, kde-format
 msgid "General Settings"
 msgstr "सामान्य सेटिंग्स्"
 
-#: dialogs/configurationdialog.cpp:209
+#: dialogs/configurationdialog.cpp:208
 #, kde-format
 msgid "Build"
 msgstr "निर्मिमीते"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KileWidgetScriptingConfig)
-#: dialogs/configurationdialog.cpp:220 widgets/scriptingconfigwidget.ui:21
+#: dialogs/configurationdialog.cpp:219 widgets/scriptingconfigwidget.ui:21
 #, kde-format
 msgid "Scripting Support"
 msgstr "स्क्रिप्टिङ्ग् समर्थनम्"
 
-#: dialogs/configurationdialog.cpp:220
+#: dialogs/configurationdialog.cpp:219
 #, kde-format
 msgid "Scripting"
 msgstr "स्क्रिप्टिङ्ग्"
 
 #. i18n: ectx: Menu (menu_usermenu)
-#: dialogs/configurationdialog.cpp:229 kileui.rc:498 usermenu/usermenu.cpp:68
+#: dialogs/configurationdialog.cpp:228 kileui.rc:498 usermenu/usermenu.cpp:68
 #, kde-format
 msgid "User Menu"
 msgstr "उपयोक्ता मेनू"
 
-#: dialogs/configurationdialog.cpp:241
+#: dialogs/configurationdialog.cpp:240
 #, kde-format
 msgid "Complete"
 msgstr "पूर्णं करोतु"
 
-#: dialogs/configurationdialog.cpp:241
+#: dialogs/configurationdialog.cpp:240
 #, kde-format
 msgid "Code Completion"
 msgstr "संहिता समाप्ति"
 
 #. i18n: ectx: Menu (quickpreview)
-#: dialogs/configurationdialog.cpp:251 kileui.rc:150
+#: dialogs/configurationdialog.cpp:250 kileui.rc:150
 #, kde-format
 msgid "Quick Preview"
 msgstr "त्वरित पूर्वावलोकन"
 
-#: dialogs/configurationdialog.cpp:251 kile.cpp:752
+#: dialogs/configurationdialog.cpp:250 kile.cpp:756
 #, kde-format
 msgid "Preview"
 msgstr "पूर्वावलोकनम्"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KileWidgetHelpConfig)
-#: dialogs/configurationdialog.cpp:259 kilehelp.cpp:171
+#: dialogs/configurationdialog.cpp:258 kilehelp.cpp:171
 #: widgets/helpconfigwidget.ui:20
 #, kde-format
 msgid "Help"
 msgstr "साहाय्यम्‌"
 
 #. i18n: ectx: Menu (menu_livepreview)
-#: dialogs/configurationdialog.cpp:267 kileui.rc:147
+#: dialogs/configurationdialog.cpp:266 kileui.rc:147
 #, kde-format
 msgid "Live Preview"
 msgstr "लाइव पूर्वावलोकन"
 
-#: dialogs/configurationdialog.cpp:275
+#: dialogs/configurationdialog.cpp:274
 #, kde-format
 msgid "Appearance"
 msgstr "स्वरूपम्‌"
 
 #. i18n: ectx: attribute (title), widget (QWidget, pageEnvironments)
-#: dialogs/configurationdialog.cpp:292 dialogs/latexcommanddialog_base.ui:41
+#: dialogs/configurationdialog.cpp:291 dialogs/latexcommanddialog_base.ui:41
 #, kde-format
 msgid "Environments"
 msgstr "पर्यावरणम्"
 
-#: dialogs/configurationdialog.cpp:299 widgets/previewconfigwidget.cpp:246
+#: dialogs/configurationdialog.cpp:298 widgets/previewconfigwidget.cpp:246
 #: widgets/previewconfigwidget.cpp:247
 #, kde-format
 msgid "installed"
 msgstr "स्थापितः"
 
-#: dialogs/configurationdialog.cpp:299 widgets/previewconfigwidget.cpp:246
+#: dialogs/configurationdialog.cpp:298 widgets/previewconfigwidget.cpp:246
 #: widgets/previewconfigwidget.cpp:247
 #, kde-format
 msgid "not installed"
 msgstr "न संस्थापितम्"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KileWidgetGraphicsConfig)
-#: dialogs/configurationdialog.cpp:300 widgets/graphicsconfigwidget.ui:14
+#: dialogs/configurationdialog.cpp:299 widgets/graphicsconfigwidget.ui:14
 #, kde-format
 msgid "Graphics"
 msgstr "ग्राफिक्स"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KileWidgetStructureViewConfig)
-#: dialogs/configurationdialog.cpp:307 widgets/structureviewconfigwidget.ui:26
+#: dialogs/configurationdialog.cpp:306 widgets/structureviewconfigwidget.ui:26
 #, kde-format
 msgid "Structure View"
 msgstr "संरचना दृश्य"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KileWidgetSymbolViewConfig)
-#: dialogs/configurationdialog.cpp:314 widgets/symbolviewconfigwidget.ui:14
+#: dialogs/configurationdialog.cpp:313 widgets/symbolviewconfigwidget.ui:14
 #, kde-format
 msgid "Symbol View"
 msgstr "प्रतीक दृश्य"
@@ -544,7 +544,7 @@ msgstr "आदेश[]"
 #. i18n: ectx: property (text), widget (QTreeWidget, environments)
 #: dialogs/findfilesdialog.cpp:147 dialogs/floatdialog_base.ui:29
 #: dialogs/latexcommanddialog_base.ui:69 dialogs/mathenvironmentdialog.cpp:56
-#: dialogs/tabular/newtabulardialog.cpp:123 kile.cpp:1025
+#: dialogs/tabular/newtabulardialog.cpp:123 kile.cpp:1029
 #, kde-format
 msgid "Environment"
 msgstr "पर्यावरणम्‌"
@@ -858,12 +858,12 @@ msgstr "EPS सञ्चिकाः (*.eps) ."
 msgid "All Files (*)"
 msgstr "सर्वाणि सञ्चिकाः (*) ."
 
-#: dialogs/includegraphicsdialog.cpp:629
+#: dialogs/includegraphicsdialog.cpp:630
 #, kde-format
 msgid "You must include the wrapfig package to use the text wrapping options"
 msgstr "पाठवेष्टनविकल्पानां उपयोगाय भवद्भिः wrapfig संकुलं समाविष्टं कर्तव्यम्"
 
-#: dialogs/includegraphicsdialog.cpp:629 editorextension.cpp:3241
+#: dialogs/includegraphicsdialog.cpp:630 editorextension.cpp:3251
 #, kde-format
 msgid "Missing Package"
 msgstr "अनुपलब्धः संकुलः"
@@ -1266,7 +1266,7 @@ msgstr "एकं LaTeX वातावरणं सम्पादयन्त�
 msgid "Edit a LaTeX Command"
 msgstr "एकं LaTeX आदेशं सम्पादयन्तु"
 
-#: dialogs/latexcommanddialog.cpp:308 dialogs/quickdocumentdialog.cpp:2308
+#: dialogs/latexcommanddialog.cpp:308 dialogs/quickdocumentdialog.cpp:2314
 #, kde-format
 msgid "An empty string is not allowed."
 msgstr "रिक्तं तारं न अनुमतम् ।"
@@ -1294,7 +1294,7 @@ msgstr "अम्स-गणित"
 #. i18n: ectx: ToolBar (mathToolBar)
 #. i18n: ectx: property (text), widget (QTreeWidget, environments)
 #: dialogs/latexcommanddialog.cpp:389 dialogs/latexcommanddialog_base.ui:84
-#: kile.cpp:1064 kilestdactions.cpp:855 kileui.rc:583
+#: kile.cpp:1068 kilestdactions.cpp:852 kileui.rc:583
 #, kde-format
 msgid "Math"
 msgstr "गणित"
@@ -1304,7 +1304,7 @@ msgstr "गणित"
 msgid "Lists"
 msgstr "सूचीः"
 
-#: dialogs/latexcommanddialog.cpp:391 kile.cpp:1060 kilestdactions.cpp:155
+#: dialogs/latexcommanddialog.cpp:391 kile.cpp:1064 kilestdactions.cpp:155
 #, kde-format
 msgid "Tabular"
 msgstr "सारणीबद्धः"
@@ -1339,13 +1339,13 @@ msgstr "उद्धरणम्"
 msgid "Includes"
 msgstr "अन्तर्भवति"
 
-#: dialogs/latexcommanddialog.cpp:623 kile.cpp:1115
+#: dialogs/latexcommanddialog.cpp:623 kile.cpp:1119
 #, kde-format
 msgid "LaTeX Environments"
 msgstr "LaTeX वातावरणम्"
 
 #: dialogs/latexcommanddialog.cpp:627 dialogs/latexcommanddialog.cpp:699
-#: kile.cpp:1112
+#: kile.cpp:1116
 #, kde-format
 msgid "LaTeX Commands"
 msgstr "LaTeX आदेशाः"
@@ -1361,8 +1361,8 @@ msgid "Do you want to delete this command?"
 msgstr "किं भवन्तः एतत् आदेशं विलोपयितुम् इच्छन्ति ?"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_pbDelete)
-#: dialogs/latexcommanddialog.cpp:675 dialogs/quickdocumentdialog.cpp:1904
-#: dialogs/quickdocumentdialog.cpp:2077
+#: dialogs/latexcommanddialog.cpp:675 dialogs/quickdocumentdialog.cpp:1909
+#: dialogs/quickdocumentdialog.cpp:2082
 #: dialogs/usermenu/usermenudialog_base.ui:113
 #, kde-format
 msgid "Delete"
@@ -2289,8 +2289,8 @@ msgstr ""
 "<p><i>सूचना:</i> Kile इत्यस्य एतत् संस्करणं libpoppler पुस्तकालयं विना संकलितम् आसीत् । "
 "गुणानाम् अनुमतिनां च सेट्, परिवर्तनं, निष्कासनं च सम्भवं नास्ति ।</p>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:911 dialogs/pdf-wizard/pdfdialog.cpp:1699
-#: dialogs/pdf-wizard/pdfdialog.cpp:1769 kile.cpp:1066
+#: dialogs/pdf-wizard/pdfdialog.cpp:911 dialogs/pdf-wizard/pdfdialog.cpp:1701
+#: dialogs/pdf-wizard/pdfdialog.cpp:1771 kile.cpp:1070
 #, kde-format
 msgid "PDF Tools"
 msgstr "PDF Tools इति"
@@ -2367,91 +2367,91 @@ msgstr "ViewPDF साधनं निर्मातुं न शक्तम�
 msgid "ViewPDF"
 msgstr "ViewPDF"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1615
+#: dialogs/pdf-wizard/pdfdialog.cpp:1616
 #, kde-format
 msgid "The utility needs some parameters in this mode."
 msgstr "अस्मिन् मोड् मध्ये उपयोगितायाः केचन मापदण्डाः आवश्यकाः सन्ति ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1633
+#: dialogs/pdf-wizard/pdfdialog.cpp:1635
 #, kde-format
 msgid "Illegal page list 'from-to': %1 is bigger than %2."
 msgstr "अवैधपृष्ठसूची 'from-to': %1 %2 इत्यस्मात् बृहत्तरम् अस्ति।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1637 dialogs/pdf-wizard/pdfdialog.cpp:1644
+#: dialogs/pdf-wizard/pdfdialog.cpp:1639 dialogs/pdf-wizard/pdfdialog.cpp:1646
 #, kde-format
 msgid "Illegal pagenumber: %1."
 msgstr "अवैध पृष्ठसङ्ख्या: %1."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1657
+#: dialogs/pdf-wizard/pdfdialog.cpp:1659
 #, kde-format
 msgid "You need to define a PDF file as foreground stamp."
 msgstr "भवद्भिः PDF सञ्चिकां अग्रभूमिमुद्रिकारूपेण परिभाषितव्या ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1658
+#: dialogs/pdf-wizard/pdfdialog.cpp:1660
 #, kde-format
 msgid "You need to define a PDF file as background watermark."
 msgstr "भवद्भिः PDF सञ्चिकां पृष्ठभूमिजलचिह्नरूपेण परिभाषितव्या ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1665
+#: dialogs/pdf-wizard/pdfdialog.cpp:1667
 #, kde-format
 msgid ""
 "Unknown file format: only '.pdf' is accepted as image file in this mode."
 msgstr ""
 "अज्ञातसञ्चिकास्वरूपम् : अस्मिन् मोड् मध्ये केवलं '.pdf' एव इमेज् सञ्चिकारूपेण स्वीक्रियते ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1670
+#: dialogs/pdf-wizard/pdfdialog.cpp:1672
 #, kde-format
 msgid "The given file doesn't exist."
 msgstr "दत्ता सञ्चिका नास्ति ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1683
+#: dialogs/pdf-wizard/pdfdialog.cpp:1685
 #, kde-format
 msgid "You need to define an output file."
 msgstr "भवद्भिः आउटपुट् सञ्चिका परिभाषितव्या ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1690
+#: dialogs/pdf-wizard/pdfdialog.cpp:1692
 #, kde-format
 msgid "Unknown file format: only '.pdf' is accepted as output file."
 msgstr "अज्ञातसञ्चिकास्वरूपम् : केवलं '.pdf' एव आउटपुट् सञ्चिकारूपेण स्वीक्रियते ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1696 dialogs/postscriptdialog.cpp:477
+#: dialogs/pdf-wizard/pdfdialog.cpp:1698 dialogs/postscriptdialog.cpp:477
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr "\"%1\" इति सञ्चिका पूर्वमेव अस्ति । किं भवन्तः निश्चयेन तस्य अधिलेखनं कर्तुम् इच्छन्ति?"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1731 dialogs/postscriptdialog.cpp:435
+#: dialogs/pdf-wizard/pdfdialog.cpp:1733 dialogs/postscriptdialog.cpp:435
 #, kde-format
 msgid "No input file is given."
 msgstr "कोऽपि निवेशसञ्चिका न दत्ता ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1738
+#: dialogs/pdf-wizard/pdfdialog.cpp:1740
 #, kde-format
 msgid "Unknown file format: only '.pdf' are accepted for input files."
 msgstr "अज्ञातसञ्चिकास्वरूपम् : निवेशसञ्चिकानां कृते केवलं '.pdf' एव स्वीक्रियते ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1743 dialogs/postscriptdialog.cpp:447
+#: dialogs/pdf-wizard/pdfdialog.cpp:1745 dialogs/postscriptdialog.cpp:447
 #, kde-format
 msgid "This input file does not exist."
 msgstr "एषा निवेशसञ्चिका नास्ति ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1755
+#: dialogs/pdf-wizard/pdfdialog.cpp:1757
 #, kde-format
 msgid "No password is given."
 msgstr "कोऽपि गुप्तशब्दः न दत्तः।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1760
+#: dialogs/pdf-wizard/pdfdialog.cpp:1762
 #, kde-format
 msgid "The password should be at least 6 characters long."
 msgstr "गुप्तशब्दः न्यूनातिन्यूनं ६ अक्षराणि दीर्घः भवेत् ।"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1769 dialogs/postscriptdialog.cpp:517
+#: dialogs/pdf-wizard/pdfdialog.cpp:1771 dialogs/postscriptdialog.cpp:517
 #: dialogs/texdocumentationdialog.cpp:432
 #, kde-format
 msgid "<center>"
 msgstr "<केन्द्र>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1769 dialogs/postscriptdialog.cpp:517
+#: dialogs/pdf-wizard/pdfdialog.cpp:1771 dialogs/postscriptdialog.cpp:517
 #: dialogs/texdocumentationdialog.cpp:433
 #, kde-format
 msgid "</center>"
@@ -2822,7 +2822,7 @@ msgstr "कृतम्‌"
 msgid "Execute"
 msgstr "प्रभज्"
 
-#: dialogs/postscriptdialog.cpp:199 quickpreview.cpp:339
+#: dialogs/postscriptdialog.cpp:199 quickpreview.cpp:338
 #, kde-format
 msgid "Could not create a temporary file."
 msgstr "अस्थायी सञ्चिकां निर्मातुं न शक्तवान् ।"
@@ -2868,7 +2868,7 @@ msgstr "अज्ञातसञ्चिकास्वरूपम्: के�
 msgid "Copies:"
 msgstr "प्रतिलिपानि :"
 
-#: dialogs/postscriptdialog.cpp:517 kile.cpp:1065
+#: dialogs/postscriptdialog.cpp:517 kile.cpp:1069
 #, kde-format
 msgid "Postscript Tools"
 msgstr "पोस्टस्क्रिप्ट टूल्स"
@@ -3206,7 +3206,7 @@ msgstr "अस्मात् संयोजनपेटिकातः वर�
 msgid "&Typeface size:"
 msgstr "&टाइपफेस आकारः :"
 
-#: dialogs/quickdocumentdialog.cpp:190 dialogs/quickdocumentdialog.cpp:594
+#: dialogs/quickdocumentdialog.cpp:190 dialogs/quickdocumentdialog.cpp:595
 #, kde-format
 msgid "Paper si&ze:"
 msgstr "विषयपत्रम् :"
@@ -3317,929 +3317,929 @@ msgstr "&शीर्षक:"
 msgid "Dat&e:"
 msgstr "तत्&ई:"
 
-#: dialogs/quickdocumentdialog.cpp:592
+#: dialogs/quickdocumentdialog.cpp:593
 #, kde-format
 msgid "&Theme:"
 msgstr "&विषयवस्तु:"
 
-#: dialogs/quickdocumentdialog.cpp:646
+#: dialogs/quickdocumentdialog.cpp:647
 #, kde-format
 msgid "Sets the document's orientation to landscape"
 msgstr "दस्तावेजस्य अभिमुखीकरणं landscape इत्यत्र सेट् करोति"
 
-#: dialogs/quickdocumentdialog.cpp:647
+#: dialogs/quickdocumentdialog.cpp:648
 #, kde-format
 msgid "Margins are set for single side output"
 msgstr "एकपक्षीयनिर्गमस्य कृते मार्जिनाः सेट् भवन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:648
+#: dialogs/quickdocumentdialog.cpp:649
 #, kde-format
 msgid "Left and right pages differ in page margins"
 msgstr "वाम-दक्षिणपृष्ठयोः पृष्ठान्तरे भिन्नता भवति"
 
-#: dialogs/quickdocumentdialog.cpp:649
+#: dialogs/quickdocumentdialog.cpp:650
 #, kde-format
 msgid "Marks \"overfull hboxes\" on the output with black boxes"
 msgstr "कृष्णपेटिकाभिः आउटपुट् मध्ये \"overfull hboxes\" इति चिह्नं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:650
+#: dialogs/quickdocumentdialog.cpp:651
 #, kde-format
 msgid "No special marks for \"overfull hboxes\" on the output"
 msgstr "आउटपुट् इत्यत्र \"overfull hboxes\" इत्यस्य विशेषचिह्नानि नास्ति"
 
-#: dialogs/quickdocumentdialog.cpp:651
+#: dialogs/quickdocumentdialog.cpp:652
 #, kde-format
 msgid "Puts formula numbers on the left side"
 msgstr "वामभागे सूत्रसङ्ख्याः स्थापयति"
 
-#: dialogs/quickdocumentdialog.cpp:652
+#: dialogs/quickdocumentdialog.cpp:653
 #, kde-format
 msgid "Aligns formulas on the left side"
 msgstr "वामभागे सूत्राणि संरेखयति"
 
-#: dialogs/quickdocumentdialog.cpp:658
+#: dialogs/quickdocumentdialog.cpp:659
 #, kde-format
 msgid "Puts title and abstract on an extra page"
 msgstr "अतिरिक्तपृष्ठे शीर्षकं सारं च स्थापयति"
 
-#: dialogs/quickdocumentdialog.cpp:659
+#: dialogs/quickdocumentdialog.cpp:660
 #, kde-format
 msgid "Puts title and abstract on the same page as the text"
 msgstr "पाठस्य समानपृष्ठे शीर्षकं सारं च स्थापयति"
 
-#: dialogs/quickdocumentdialog.cpp:660
+#: dialogs/quickdocumentdialog.cpp:661
 #, kde-format
 msgid "Puts the text in one column"
 msgstr "पाठं एकस्मिन् स्तम्भे स्थापयति"
 
-#: dialogs/quickdocumentdialog.cpp:661
+#: dialogs/quickdocumentdialog.cpp:662
 #, kde-format
 msgid "Puts the text in two columns"
 msgstr "पाठं स्तम्भद्वये स्थापयति"
 
-#: dialogs/quickdocumentdialog.cpp:662
+#: dialogs/quickdocumentdialog.cpp:663
 #, kde-format
 msgid "Formats the bibliography in open style"
 msgstr "ग्रन्थसूचीं मुक्तशैल्यां प्रारूपयति"
 
-#: dialogs/quickdocumentdialog.cpp:668
+#: dialogs/quickdocumentdialog.cpp:669
 #, kde-format
 msgid "Chapters may start on top of every page"
 msgstr "प्रत्येकस्य पृष्ठस्य उपरि अध्यायाः आरभ्यन्ते"
 
-#: dialogs/quickdocumentdialog.cpp:669
+#: dialogs/quickdocumentdialog.cpp:670
 #, kde-format
 msgid "Chapters may only start on top of right pages"
 msgstr "अध्यायाः केवलं दक्षिणपृष्ठानां उपरि एव आरभ्यन्ते"
 
-#: dialogs/quickdocumentdialog.cpp:675
+#: dialogs/quickdocumentdialog.cpp:676
 #, kde-format
 msgid "Cause the header to be counted as text"
 msgstr "शीर्षकं पाठरूपेण गणयितुं कारणं भवति"
 
-#: dialogs/quickdocumentdialog.cpp:676
+#: dialogs/quickdocumentdialog.cpp:677
 #, kde-format
 msgid "Cause the header to be counted as border"
 msgstr "शीर्षकं सीमारूपेण गणयितुं कारणं भवति"
 
-#: dialogs/quickdocumentdialog.cpp:677
+#: dialogs/quickdocumentdialog.cpp:678
 #, kde-format
 msgid "Cause the footer to be counted as text"
 msgstr "पादलेखस्य पाठरूपेण गणना भवति"
 
-#: dialogs/quickdocumentdialog.cpp:678
+#: dialogs/quickdocumentdialog.cpp:679
 #, kde-format
 msgid "Cause the footer to be counted as border"
 msgstr "पादलेखस्य सीमारूपेण गणना भवति"
 
-#: dialogs/quickdocumentdialog.cpp:679
+#: dialogs/quickdocumentdialog.cpp:680
 #, kde-format
 msgid "Cause the margin-note to be counted to the text body"
 msgstr "पाठशरीरपर्यन्तं मार्जिन-नोट् गणयितुं कारणम्"
 
-#: dialogs/quickdocumentdialog.cpp:680
+#: dialogs/quickdocumentdialog.cpp:681
 #, kde-format
 msgid "The normal margin is used for the margin-note area"
 msgstr "सामान्यमार्जिनं मार्जिन-नोट् क्षेत्रस्य कृते उपयुज्यते"
 
-#: dialogs/quickdocumentdialog.cpp:681
+#: dialogs/quickdocumentdialog.cpp:682
 #, kde-format
 msgid "Writes the paper size as a special into the DVI-file"
 msgstr "कागदस्य आकारं DVI-सञ्चिकायां विशेषरूपेण लिखति"
 
-#: dialogs/quickdocumentdialog.cpp:682
+#: dialogs/quickdocumentdialog.cpp:683
 #, kde-format
 msgid "Writes the paper size into the pdftex page register"
 msgstr "pdftex पृष्ठपञ्जिकायां कागदस्य आकारं लिखति"
 
-#: dialogs/quickdocumentdialog.cpp:683
+#: dialogs/quickdocumentdialog.cpp:684
 #, kde-format
 msgid "Uses the correct mechanism with PDF- or DVI-file"
 msgstr "PDF- अथवा DVI-सञ्चिकायाः सह सम्यक् तन्त्रस्य उपयोगं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:684
+#: dialogs/quickdocumentdialog.cpp:685
 #, kde-format
 msgid "Enables the default for an empty left page"
 msgstr "रिक्तवामपृष्ठस्य पूर्वनिर्धारितं सक्षमं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:685
+#: dialogs/quickdocumentdialog.cpp:686
 #, kde-format
 msgid "An empty left page will set with the plain-pagestyle"
 msgstr "रिक्तं वामपृष्ठं plain-pagesstyle इत्यनेन सह सेट् भविष्यति"
 
-#: dialogs/quickdocumentdialog.cpp:686
+#: dialogs/quickdocumentdialog.cpp:687
 #, kde-format
 msgid "An empty left page will set with the empty-pagestyle"
 msgstr "रिक्तं वामपृष्ठं रिक्त-पृष्ठशैल्या सह सेट् भविष्यति"
 
-#: dialogs/quickdocumentdialog.cpp:687
+#: dialogs/quickdocumentdialog.cpp:688
 #, kde-format
 msgid "Use a line to separate the header from the text body"
 msgstr "पाठशरीरात् शीर्षकं पृथक् कर्तुं रेखायाः उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:688
+#: dialogs/quickdocumentdialog.cpp:689
 #, kde-format
 msgid "Use no line to separate the header from the text body"
 msgstr "पाठशरीरात् शीर्षकं पृथक् कर्तुं कोऽपि रेखायाः उपयोगं न कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:689
+#: dialogs/quickdocumentdialog.cpp:690
 #, kde-format
 msgid "Use a line to separate the footer from the text body"
 msgstr "पाठशरीरात् पादलेखं पृथक् कर्तुं रेखायाः उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:690
+#: dialogs/quickdocumentdialog.cpp:691
 #, kde-format
 msgid "Use no line to separate the footer from the text body"
 msgstr "पाठशरीरात् पादलेखं पृथक् कर्तुं कोऽपि रेखायाः उपयोगं न कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:691
+#: dialogs/quickdocumentdialog.cpp:692
 #, kde-format
 msgid "Normal paragraph spacing of one line"
 msgstr "एकस्याः रेखायाः सामान्यं अनुच्छेदान्तरम्"
 
-#: dialogs/quickdocumentdialog.cpp:692
+#: dialogs/quickdocumentdialog.cpp:693
 #, kde-format
 msgid "Normal spacing, at least 1/3 of the last line is free"
 msgstr "सामान्यं अन्तरं, अन्तिमरेखायाः न्यूनातिन्यूनं १/३ भागः मुक्तः अस्ति"
 
-#: dialogs/quickdocumentdialog.cpp:693
+#: dialogs/quickdocumentdialog.cpp:694
 #, kde-format
 msgid "Normal spacing, at least 1/4 of the last line is free"
 msgstr "सामान्यं अन्तरं, अन्तिमरेखायाः न्यूनातिन्यूनं १/४ भागः मुक्तः अस्ति"
 
-#: dialogs/quickdocumentdialog.cpp:694
+#: dialogs/quickdocumentdialog.cpp:695
 #, kde-format
 msgid "Normal spacing, no special provision for the last line"
 msgstr "सामान्यं अन्तरं, अन्तिमरेखायाः विशेषः प्रावधानः नास्ति"
 
-#: dialogs/quickdocumentdialog.cpp:695
+#: dialogs/quickdocumentdialog.cpp:696
 #, kde-format
 msgid "Paragraph spacing of half a line"
 msgstr "अर्धरेखायाः अनुच्छेदान्तरम्"
 
-#: dialogs/quickdocumentdialog.cpp:696
+#: dialogs/quickdocumentdialog.cpp:697
 #, kde-format
 msgid "Spacing 1/2 line, at least 1/3 of the last line is free"
 msgstr "१/२ रेखायाः अन्तरं कृत्वा, अन्तिमरेखायाः न्यूनातिन्यूनं १/३ भागः मुक्तः भवति"
 
-#: dialogs/quickdocumentdialog.cpp:697
+#: dialogs/quickdocumentdialog.cpp:698
 #, kde-format
 msgid "Spacing 1/2 line, at least 1/4 of the last line is free"
 msgstr "१/२ रेखायाः अन्तरं कृत्वा अन्तिमरेखायाः न्यूनातिन्यूनं १/४ भागः मुक्तः भवति"
 
-#: dialogs/quickdocumentdialog.cpp:698
+#: dialogs/quickdocumentdialog.cpp:699
 #, kde-format
 msgid "Spacing 1/2 line, no special provision for the last line"
 msgstr "१/२ रेखायाः अन्तरं कृत्वा, अन्तिमरेखायाः विशेषः प्रावधानः नास्ति"
 
-#: dialogs/quickdocumentdialog.cpp:699
+#: dialogs/quickdocumentdialog.cpp:700
 #, kde-format
 msgid "No spacing between paragraphs, indent the first line by 1 em"
 msgstr "अनुच्छेदानां मध्ये अन्तरं नास्ति, प्रथमपङ्क्तिं 1 em द्वारा इन्डेण्ट् कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:700
+#: dialogs/quickdocumentdialog.cpp:701
 #, kde-format
 msgid "One-line captions are centered, multi-line left-justified"
 msgstr "एकपङ्क्ति-शीर्षकाणि केन्द्रीकृतानि, बहुपङ्क्ति-वाम-युक्तानि सन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:701
+#: dialogs/quickdocumentdialog.cpp:702
 #, kde-format
 msgid "No special handling of one-line captions"
 msgstr "एकपङ्क्ति-शीर्षकाणां विशेष-नियन्त्रणं नास्ति"
 
-#: dialogs/quickdocumentdialog.cpp:702
+#: dialogs/quickdocumentdialog.cpp:703
 #, kde-format
 msgid "Normal great title font sizes"
 msgstr "सामान्यं महान् शीर्षक फ़ॉन्ट आकारः"
 
-#: dialogs/quickdocumentdialog.cpp:703
+#: dialogs/quickdocumentdialog.cpp:704
 #, kde-format
 msgid "Small font sizes for titles"
 msgstr "शीर्षकाणां कृते लघु-अक्षर-आकाराः"
 
-#: dialogs/quickdocumentdialog.cpp:704
+#: dialogs/quickdocumentdialog.cpp:705
 #, kde-format
 msgid "Even smaller font sizes for titles"
 msgstr "शीर्षकाणां कृते लघुतराः अपि फन्ट् आकाराः"
 
-#: dialogs/quickdocumentdialog.cpp:705
+#: dialogs/quickdocumentdialog.cpp:706
 #, kde-format
 msgid "Include lists of figures and tables in the TOC"
 msgstr "TOC मध्ये आकृतीनां, सारणीनां च सूचीः समाविष्टाः कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:706
+#: dialogs/quickdocumentdialog.cpp:707
 #, kde-format
 msgid "Include the bibliography in the TOC"
 msgstr "TOC मध्ये ग्रन्थसूचीं समावेशयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:707
+#: dialogs/quickdocumentdialog.cpp:708
 #, kde-format
 msgid "Include the index in the TOC"
 msgstr "अनुक्रमणिकां TOC मध्ये समाविष्टं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:708
+#: dialogs/quickdocumentdialog.cpp:709
 #, kde-format
 msgid "Number the lists of figures and tables in the TOC"
 msgstr "TOC मध्ये आकृतीनां सारणीनां च सूचीनां संख्यां कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:709
+#: dialogs/quickdocumentdialog.cpp:710
 #, kde-format
 msgid "Number the bibliography in the TOC"
 msgstr "TOC मध्ये ग्रन्थसूचीं सङ्ख्यां ददातु"
 
-#: dialogs/quickdocumentdialog.cpp:710
+#: dialogs/quickdocumentdialog.cpp:711
 #, kde-format
 msgid "All numbers and titles are set in a left-justified column"
 msgstr "सर्वाणि सङ्ख्यानि शीर्षकाणि च वाम-युक्ते स्तम्भे सेट् भवन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:711
+#: dialogs/quickdocumentdialog.cpp:712
 #, kde-format
 msgid "Different sectional units have different indentations"
 msgstr "भिन्न-भिन्न-खण्ड-एककानां भिन्न-भिन्न-निक्षेपाः भवन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:712
+#: dialogs/quickdocumentdialog.cpp:713
 #, kde-format
 msgid "All numbers and captions are set in a left-justified column"
 msgstr "सर्वाणि सङ्ख्यानि, शीर्षकाणि च वाम-युक्ते स्तम्भे सेट् भवन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:713
+#: dialogs/quickdocumentdialog.cpp:714
 #, kde-format
 msgid "All Numbers uses a fixed space"
 msgstr "All Numbers इति नियतस्थानं उपयुज्यते"
 
-#: dialogs/quickdocumentdialog.cpp:714
+#: dialogs/quickdocumentdialog.cpp:715
 #, kde-format
 msgid "Numbering of sectional units have a point at the end"
 msgstr "अनुभागीय-एककानां संख्याकरणस्य अन्ते एकः बिन्दुः भवति"
 
-#: dialogs/quickdocumentdialog.cpp:715
+#: dialogs/quickdocumentdialog.cpp:716
 #, kde-format
 msgid "Numbering of sectional units have no point at the end"
 msgstr "अनुभागीय-एककानां संख्याकरणस्य अन्ते कोऽपि बिन्दुः नास्ति"
 
-#: dialogs/quickdocumentdialog.cpp:716
+#: dialogs/quickdocumentdialog.cpp:717
 #, kde-format
 msgid "Caption command acts like \\captionabove"
 msgstr "Caption आदेशः \\captionabove इव कार्यं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:717
+#: dialogs/quickdocumentdialog.cpp:718
 #, kde-format
 msgid "Caption command acts like \\captionbelow"
 msgstr "Caption आदेशः \\captionbelow इव कार्यं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:718
+#: dialogs/quickdocumentdialog.cpp:719
 #, kde-format
 msgid "Captions of the longtable package should not be redefined"
 msgstr "longtable package इत्यस्य कैप्शनं पुनः परिभाषितं न कर्तव्यम्"
 
-#: dialogs/quickdocumentdialog.cpp:724
+#: dialogs/quickdocumentdialog.cpp:725
 #, kde-format
 msgid "Use a separate line for the chapter number"
 msgstr "अध्यायसङ्ख्यायाः कृते पृथक् रेखायाः उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:725
+#: dialogs/quickdocumentdialog.cpp:726
 #, kde-format
 msgid "Use the same line for the chapter number and title"
 msgstr "अध्यायसङ्ख्यायाः शीर्षकस्य च कृते समानपङ्क्तिः उपयुज्यताम्"
 
-#: dialogs/quickdocumentdialog.cpp:726
+#: dialogs/quickdocumentdialog.cpp:727
 #, kde-format
 msgid "Use a separate line for the appendix name"
 msgstr "परिशिष्टनामस्य कृते पृथक् पङ्क्तिं प्रयोजयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:727
+#: dialogs/quickdocumentdialog.cpp:728
 #, kde-format
 msgid "No separate line for the appendix name"
 msgstr "परिशिष्टनामस्य पृथक् पङ्क्तिः नास्ति"
 
-#: dialogs/quickdocumentdialog.cpp:733
+#: dialogs/quickdocumentdialog.cpp:734
 #, kde-format
 msgid "Include the abstract's title"
 msgstr "सारस्य शीर्षकं समावेशयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:734
+#: dialogs/quickdocumentdialog.cpp:735
 #, kde-format
 msgid "Exclude the abstract's title"
 msgstr "अमूर्तस्य शीर्षकं बहिष्कृत्य"
 
-#: dialogs/quickdocumentdialog.cpp:740
+#: dialogs/quickdocumentdialog.cpp:741
 #, kde-format
 msgid "The file is compiled in draft mode"
 msgstr "सञ्चिका मसौदाविधाने संकलिता भवति"
 
-#: dialogs/quickdocumentdialog.cpp:741
+#: dialogs/quickdocumentdialog.cpp:742
 #, kde-format
 msgid "The file is compiled in final mode"
 msgstr "सञ्चिका अन्तिमविधाने संकलिता भवति"
 
-#: dialogs/quickdocumentdialog.cpp:742
+#: dialogs/quickdocumentdialog.cpp:743
 #, kde-format
 msgid "Slides will use many colors"
 msgstr "स्लाइड्स् अनेकवर्णानां उपयोगं करिष्यन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:743
+#: dialogs/quickdocumentdialog.cpp:744
 #, kde-format
 msgid "Slides will use a restricted set of colors"
 msgstr "स्लाइड्स् प्रतिबन्धितवर्णसमूहस्य उपयोगं करिष्यन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:744
+#: dialogs/quickdocumentdialog.cpp:745
 #, kde-format
 msgid "Display the number of the current slide and the total number"
 msgstr "वर्तमानस्लाइड् इत्यस्य संख्यां कुलसङ्ख्यां च प्रदर्शयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:745
+#: dialogs/quickdocumentdialog.cpp:746
 #, kde-format
 msgid "Display only the number of the current slide"
 msgstr "केवलं वर्तमानस्लाइड् इत्यस्य संख्यां प्रदर्शयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:746
+#: dialogs/quickdocumentdialog.cpp:747
 #, kde-format
 msgid "The background of the slide is always white"
 msgstr "स्लाइड् इत्यस्य पृष्ठभूमिः सर्वदा श्वेतवर्णीयः भवति"
 
-#: dialogs/quickdocumentdialog.cpp:747
+#: dialogs/quickdocumentdialog.cpp:748
 #, kde-format
 msgid "The color of the background depends on the current style"
 msgstr "पृष्ठभूमिस्य वर्णः वर्तमानशैल्याः उपरि निर्भरं भवति"
 
-#: dialogs/quickdocumentdialog.cpp:748
+#: dialogs/quickdocumentdialog.cpp:749
 #, kde-format
 msgid "The LaTeX file is compiled to produce a PostScript file"
 msgstr "LaTeX सञ्चिका PostScript सञ्चिकां उत्पादयितुं संकलितं भवति"
 
-#: dialogs/quickdocumentdialog.cpp:749
+#: dialogs/quickdocumentdialog.cpp:750
 #, kde-format
 msgid "The LaTeX file is compiled to produce a PDF file"
 msgstr "LaTeX सञ्चिका PDF सञ्चिकां निर्मातुं संकलितं भवति"
 
-#: dialogs/quickdocumentdialog.cpp:750
+#: dialogs/quickdocumentdialog.cpp:751
 #, kde-format
 msgid "Some macros interpret their argument in ps mode"
 msgstr "केचन मैक्रोस् स्वस्य तर्कस्य व्याख्यां ps मोड् मध्ये कुर्वन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:751
+#: dialogs/quickdocumentdialog.cpp:752
 #, kde-format
 msgid "Some macros do not interpret their argument in ps mode"
 msgstr "केचन मैक्रोस् ps मोड् मध्ये स्वस्य तर्कस्य व्याख्यां न कुर्वन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:752
+#: dialogs/quickdocumentdialog.cpp:753
 #, kde-format
 msgid "The PS file is to be translated into a PDF file using Adobe Distiller"
 msgstr "PS सञ्चिका Adobe Distiller इत्यस्य उपयोगेन PDF सञ्चिकायां अनुवादनीया अस्ति"
 
-#: dialogs/quickdocumentdialog.cpp:753
+#: dialogs/quickdocumentdialog.cpp:754
 #, kde-format
 msgid "The LaTeX file is to be processed with YandY LaTeX"
 msgstr "LaTeX सञ्चिका YandY LaTeX इत्यनेन सह संसाधितव्या अस्ति"
 
-#: dialogs/quickdocumentdialog.cpp:754
+#: dialogs/quickdocumentdialog.cpp:755
 #, kde-format
 msgid "The PS file is to be translated into a PDF file using ps2pdf"
 msgstr "PS सञ्चिका ps2pdf इत्यस्य उपयोगेन PDF सञ्चिकायां अनुवादनीया अस्ति"
 
-#: dialogs/quickdocumentdialog.cpp:755
+#: dialogs/quickdocumentdialog.cpp:756
 #, kde-format
 msgid "The LaTeX file is to be processed with MicroPress VTeX"
 msgstr "LaTeX सञ्चिका MicroPress VTeX इत्यनेन सह संसाधितव्या अस्ति"
 
-#: dialogs/quickdocumentdialog.cpp:756
+#: dialogs/quickdocumentdialog.cpp:757
 #, kde-format
 msgid "Do not add any caption at the bottom of the slides"
 msgstr "स्लाइड्स् इत्यस्य अधः किमपि कैप्शनं न योजयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:762
+#: dialogs/quickdocumentdialog.cpp:763
 #, kde-format
 msgid "Place text of slides at the (vertical) top of the slides"
 msgstr "स्लाइड्स् इत्यस्य पाठं स्लाइड् इत्यस्य (लंबवत) उपरि स्थापयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:763
+#: dialogs/quickdocumentdialog.cpp:764
 #, kde-format
 msgid "Place text of slides at the (vertical) center of the slides"
 msgstr "स्लाइड्स् इत्यस्य पाठं स्लाइड् इत्यस्य (लंबवत) केन्द्रे स्थापयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:764
+#: dialogs/quickdocumentdialog.cpp:765
 #, kde-format
 msgid "Headlines, footlines, and sidebars are replaced by gray rectangles"
 msgstr "शीर्षकरेखा, पादरेखा, पार्श्वपट्टिका च ग्रे आयताभिः प्रतिस्थापिताः भवन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:765
+#: dialogs/quickdocumentdialog.cpp:766
 #, kde-format
 msgid "Make all navigation bars as small as possible"
 msgstr "सर्वाणि नेविगेशन-पट्टिकाः यथाशक्ति लघु कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:766
+#: dialogs/quickdocumentdialog.cpp:767
 #, kde-format
 msgid "Suppresses generation of some entries in the pdf information"
 msgstr "pdf सूचनायां केषाञ्चन प्रविष्टीनां जननं दमति"
 
-#: dialogs/quickdocumentdialog.cpp:767
+#: dialogs/quickdocumentdialog.cpp:768
 #, kde-format
 msgid "Switches off the definition of default blocks like theorem"
 msgstr "प्रमेय इत्यादीनां पूर्वनिर्धारितखण्डानां परिभाषां निष्क्रियं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:768
+#: dialogs/quickdocumentdialog.cpp:769
 #, kde-format
 msgid "Does not load amsthm and amsmath"
 msgstr "अम्स्थम् अम्स्मथं च न भारं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:769
+#: dialogs/quickdocumentdialog.cpp:770
 #, kde-format
 msgid "Needed when using the CJK package for Asian fonts"
 msgstr "एशियाई-फॉन्ट्-कृते CJK-सङ्कुलस्य उपयोगं कुर्वन् आवश्यकम्"
 
-#: dialogs/quickdocumentdialog.cpp:770
+#: dialogs/quickdocumentdialog.cpp:771
 #, kde-format
 msgid "Use a sans-serif font during the presentation"
 msgstr "प्रस्तुतिकाले sans-serif font इत्यस्य उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:771
+#: dialogs/quickdocumentdialog.cpp:772
 #, kde-format
 msgid "Use a serif font during the presentation"
 msgstr "प्रस्तुतिकाले serif font इत्यस्य उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:772
+#: dialogs/quickdocumentdialog.cpp:773
 #, kde-format
 msgid "Override the math font to be a sans-serif font"
 msgstr "गणितस्य फ़ॉन्ट् sans-serif फ़ॉन्ट् भवितुं अधिलिखन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:773
+#: dialogs/quickdocumentdialog.cpp:774
 #, kde-format
 msgid "Override the math font to be a serif font"
 msgstr "गणितस्य फॉन्ट् सेरिफ् फॉन्ट् भवितुं अधिलिखन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:774
+#: dialogs/quickdocumentdialog.cpp:775
 #, kde-format
 msgid "Deactivate internal font replacements for math text"
 msgstr "गणितपाठस्य कृते आन्तरिक-फॉन्ट्-प्रतिस्थापनं निष्क्रियं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:775
+#: dialogs/quickdocumentdialog.cpp:776
 #, kde-format
 msgid "Create a PDF handout"
 msgstr "PDF हस्तपुस्तिका रचयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:776
+#: dialogs/quickdocumentdialog.cpp:777
 #, kde-format
 msgid "For PDF transparency"
 msgstr "PDF पारदर्शितायाः कृते"
 
-#: dialogs/quickdocumentdialog.cpp:777
+#: dialogs/quickdocumentdialog.cpp:778
 #, kde-format
 msgid "All structure elements are typeset in blue"
 msgstr "सर्वे संरचनातत्त्वानि नीलवर्णेन टङ्कितानि सन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:778
+#: dialogs/quickdocumentdialog.cpp:779
 #, kde-format
 msgid "All structure elements are typeset in red"
 msgstr "सर्वे संरचनातत्त्वानि रक्तवर्णेन टङ्कितानि सन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:779
+#: dialogs/quickdocumentdialog.cpp:780
 #, kde-format
 msgid "All structure elements are typeset in black and white"
 msgstr "सर्वे संरचनातत्त्वानि कृष्णशुक्लयोः टाइपसेट् भवन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:780
+#: dialogs/quickdocumentdialog.cpp:781
 #, kde-format
 msgid "All structure elements are typeset in brown"
 msgstr "सर्वे संरचनातत्त्वानि भूरेण टङ्कितानि सन्ति"
 
-#: dialogs/quickdocumentdialog.cpp:781
+#: dialogs/quickdocumentdialog.cpp:782
 #, kde-format
 msgid " Notes are not shown"
 msgstr " टिप्पण्याः न दर्शिताः"
 
-#: dialogs/quickdocumentdialog.cpp:782
+#: dialogs/quickdocumentdialog.cpp:783
 #, kde-format
 msgid " Include notes in the output file"
 msgstr " आउटपुट् सञ्चिकायां टिप्पण्यानि समाविष्टानि कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:783
+#: dialogs/quickdocumentdialog.cpp:784
 #, kde-format
 msgid " Include only notes and suppress frames"
 msgstr " केवलं टिप्पण्यानि समावेशयन्तु तथा च फ्रेम्स दमनं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:980
+#: dialogs/quickdocumentdialog.cpp:982
 #, kde-format
 msgid "%1 '%2' already exists."
 msgstr "%1 '%2' पूर्वमेव विद्यते ।"
 
-#: dialogs/quickdocumentdialog.cpp:1032
+#: dialogs/quickdocumentdialog.cpp:1034
 #, kde-format
 msgid "Special math environments and commands (AMS)"
 msgstr "विशेषगणितपर्यावरणानि आदेशानि च (AMS) ."
 
-#: dialogs/quickdocumentdialog.cpp:1033
+#: dialogs/quickdocumentdialog.cpp:1035
 #, kde-format
 msgid "Collection of fonts and symbols for math mode (AMS)"
 msgstr "गणितविधानस्य (AMS) कृते फन्ट्-चिह्नानां संग्रहः"
 
-#: dialogs/quickdocumentdialog.cpp:1034
+#: dialogs/quickdocumentdialog.cpp:1036
 #, kde-format
 msgid "Defines symbol names for all math symbols in MSAM and MSBM (AMS)"
 msgstr "MSAM तथा MSBM (AMS) इत्यस्मिन् सर्वेषां गणितचिह्नानां चिह्ननामानि परिभाषयति ।"
 
-#: dialogs/quickdocumentdialog.cpp:1035
+#: dialogs/quickdocumentdialog.cpp:1037
 #, kde-format
 msgid "Improved theorem setup (AMS)"
 msgstr "प्रमेयव्यवस्थापनं (AMS) उन्नतम्"
 
-#: dialogs/quickdocumentdialog.cpp:1036
+#: dialogs/quickdocumentdialog.cpp:1038
 #, kde-format
 msgid "Extends caption capabilities for figures and tables"
 msgstr "आकृतीनां सारणीनां च कृते कैप्शनक्षमतां विस्तारयति"
 
-#: dialogs/quickdocumentdialog.cpp:1038
+#: dialogs/quickdocumentdialog.cpp:1040
 #, kde-format
 msgid "Hypertext marks in LaTeX"
 msgstr "LaTeX मध्ये अतिपाठचिह्नानि"
 
-#: dialogs/quickdocumentdialog.cpp:1040
+#: dialogs/quickdocumentdialog.cpp:1042
 #, kde-format
 msgid "Use dvips as hyperref driver"
 msgstr "hyperref चालकरूपेण dvips इत्यस्य उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1042
+#: dialogs/quickdocumentdialog.cpp:1044
 #, kde-format
 msgid "Use pdftex as hyperref driver"
 msgstr "hyperref चालकरूपेण pdftex इत्यस्य उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1043
+#: dialogs/quickdocumentdialog.cpp:1045
 #, kde-format
 msgid "Make bookmarks"
 msgstr "पुस्तकचिह्नानि कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1044
+#: dialogs/quickdocumentdialog.cpp:1046
 #, kde-format
 msgid "Put section numbers in bookmarks"
 msgstr "खण्डसङ्ख्याः पुस्तकचिह्नेषु स्थापयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1045
+#: dialogs/quickdocumentdialog.cpp:1047
 #, kde-format
 msgid "Open up bookmark tree"
 msgstr "बुकमार्कवृक्षं उद्घाटयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1046
+#: dialogs/quickdocumentdialog.cpp:1048
 #, kde-format
 msgid "Text for PDF Author field"
 msgstr "PDF Author क्षेत्रस्य कृते पाठः"
 
-#: dialogs/quickdocumentdialog.cpp:1047
+#: dialogs/quickdocumentdialog.cpp:1049
 #, kde-format
 msgid "Text for PDF Creator field"
 msgstr "PDF Creator क्षेत्रस्य कृते पाठः"
 
-#: dialogs/quickdocumentdialog.cpp:1047
+#: dialogs/quickdocumentdialog.cpp:1049
 #, kde-format
 msgid "LaTeX with hyperref package"
 msgstr "hyperref संकुलेन सह LaTeX"
 
-#: dialogs/quickdocumentdialog.cpp:1048
+#: dialogs/quickdocumentdialog.cpp:1050
 #, kde-format
 msgid "Resize document window to fit document size"
 msgstr "दस्तावेजस्य आकारं अनुरूपं दस्तावेजविण्डो इत्यस्य आकारं परिवर्तयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1049
+#: dialogs/quickdocumentdialog.cpp:1051
 #, kde-format
 msgid "Text for PDF Keywords field"
 msgstr "PDF Keywords क्षेत्रस्य कृते पाठः"
 
-#: dialogs/quickdocumentdialog.cpp:1050
+#: dialogs/quickdocumentdialog.cpp:1052
 #, kde-format
 msgid "Text for PDF Producer field"
 msgstr "PDF Producer क्षेत्रस्य कृते पाठः"
 
-#: dialogs/quickdocumentdialog.cpp:1051
+#: dialogs/quickdocumentdialog.cpp:1053
 #, kde-format
 msgid "Starting view of PDF document"
 msgstr "PDF दस्तावेजस्य आरम्भदृश्यम्"
 
-#: dialogs/quickdocumentdialog.cpp:1052
+#: dialogs/quickdocumentdialog.cpp:1054
 #, kde-format
 msgid "Text for PDF Subject field"
 msgstr "PDF विषयक्षेत्रस्य कृते पाठः"
 
-#: dialogs/quickdocumentdialog.cpp:1053
+#: dialogs/quickdocumentdialog.cpp:1055
 #, kde-format
 msgid "Text for PDF Title field"
 msgstr "PDF Title क्षेत्रस्य कृते पाठः"
 
-#: dialogs/quickdocumentdialog.cpp:1055
+#: dialogs/quickdocumentdialog.cpp:1057
 #, kde-format
 msgid "Use Palatino font as roman font (both text and math mode)"
 msgstr ""
 "Palatino font इत्यस्य उपयोगं रोमन font इत्यस्य रूपेण कुर्वन्तु (पाठः गणितस्य च मोडः) ।"
 
-#: dialogs/quickdocumentdialog.cpp:1056
+#: dialogs/quickdocumentdialog.cpp:1058
 #, kde-format
 msgid "Use Times font as roman font (both text and math mode)"
 msgstr ""
 "Times font इत्यस्य उपयोगं roman font इत्यस्य रूपेण (पाठः गणितस्य च मोडः अपि) कुर्वन्तु ।"
 
-#: dialogs/quickdocumentdialog.cpp:1057
+#: dialogs/quickdocumentdialog.cpp:1059
 #, kde-format
 msgid "Enable index generation"
 msgstr "अनुक्रमणिकाजननं सक्षमं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1058
+#: dialogs/quickdocumentdialog.cpp:1060
 #, kde-format
 msgid "Enables multicolumn environments"
 msgstr "बहुस्तम्भवातावरणं सक्षमं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:1059
+#: dialogs/quickdocumentdialog.cpp:1061
 #, kde-format
 msgid "Load all pstricks packages"
 msgstr "सर्वाणि pstricks संकुलं लोड् कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1060
+#: dialogs/quickdocumentdialog.cpp:1062
 #, kde-format
 msgid "Rotates text"
 msgstr "पाठं परिभ्रमति"
 
-#: dialogs/quickdocumentdialog.cpp:1061
+#: dialogs/quickdocumentdialog.cpp:1063
 #, kde-format
 msgid "Enables subfigures inside figures"
 msgstr "आकृतीनां अन्तः उपचित्रं सक्षमं करोति"
 
-#: dialogs/quickdocumentdialog.cpp:1062
+#: dialogs/quickdocumentdialog.cpp:1064
 #, kde-format
 msgid "Typesetting capital Greek letters"
 msgstr "कैपिटल ग्रीक अक्षर टङ्कन"
 
-#: dialogs/quickdocumentdialog.cpp:1063
+#: dialogs/quickdocumentdialog.cpp:1065
 #, kde-format
 msgid "Extending LaTeX's color facilities"
 msgstr "LaTeX इत्यस्य वर्णसुविधानां विस्तारः"
 
-#: dialogs/quickdocumentdialog.cpp:1065
+#: dialogs/quickdocumentdialog.cpp:1067
 #, kde-format
 msgid "Adds language specific support"
 msgstr "भाषाविशिष्टसमर्थनं योजयति"
 
-#: dialogs/quickdocumentdialog.cpp:1132
+#: dialogs/quickdocumentdialog.cpp:1134
 #, kde-format
 msgid "Use a font encoding scheme"
 msgstr "फॉन्ट् एन्कोडिंग् योजनायाः उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1162
+#: dialogs/quickdocumentdialog.cpp:1164
 #, kde-format
 msgid "Support for including graphics"
 msgstr "चित्राणि समाविष्टुं समर्थनम्"
 
-#: dialogs/quickdocumentdialog.cpp:1165
+#: dialogs/quickdocumentdialog.cpp:1167
 #, kde-format
 msgid "Specialize on graphic inclusion for dvips"
 msgstr "dvips कृते ग्राफिक समावेशस्य विशेषज्ञतां प्राप्नुवन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1166
+#: dialogs/quickdocumentdialog.cpp:1168
 #, kde-format
 msgid "Specialize on graphic inclusion for pdftex"
 msgstr "pdftex कृते चित्रात्मकसमावेशस्य विशेषज्ञतां प्राप्नुवन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1167
+#: dialogs/quickdocumentdialog.cpp:1169
 #, kde-format
 msgid "Show only frames of graphics"
 msgstr "केवलं चित्राणां फ्रेम्स दर्शयतु"
 
-#: dialogs/quickdocumentdialog.cpp:1363 dialogs/quickdocumentdialog.cpp:1372
-#: dialogs/quickdocumentdialog.cpp:1557 dialogs/quickdocumentdialog.cpp:1573
-#: dialogs/quickdocumentdialog.cpp:2018
+#: dialogs/quickdocumentdialog.cpp:1366 dialogs/quickdocumentdialog.cpp:1375
+#: dialogs/quickdocumentdialog.cpp:1561 dialogs/quickdocumentdialog.cpp:1577
+#: dialogs/quickdocumentdialog.cpp:2023
 #, kde-format
 msgid "<default>"
 msgstr "<पूर्वनिर्धारित>"
 
-#: dialogs/quickdocumentdialog.cpp:1365 dialogs/quickdocumentdialog.cpp:1372
+#: dialogs/quickdocumentdialog.cpp:1368 dialogs/quickdocumentdialog.cpp:1375
 #, kde-format
 msgid "<empty>"
 msgstr "<रिक्त>"
 
-#: dialogs/quickdocumentdialog.cpp:1658 kilestdactions.cpp:31
+#: dialogs/quickdocumentdialog.cpp:1663 kilestdactions.cpp:31
 #, kde-format
 msgid "Document Class"
 msgstr "दस्तावेज वर्ग"
 
-#: dialogs/quickdocumentdialog.cpp:1660
+#: dialogs/quickdocumentdialog.cpp:1665
 #, kde-format
 msgid "Please enter the new document &class:"
 msgstr "कृपया नूतनं दस्तावेजं प्रविशतु &class:"
 
-#: dialogs/quickdocumentdialog.cpp:1662
+#: dialogs/quickdocumentdialog.cpp:1667
 #, kde-format
 msgid "&Set all options from this standard class (optional):"
 msgstr "&अस्मात् मानकवर्गात् सर्वान् विकल्पान् सेट् कुर्वन्तु (वैकल्पिकम्):"
 
-#: dialogs/quickdocumentdialog.cpp:1664
+#: dialogs/quickdocumentdialog.cpp:1669
 #, kde-format
 msgid "Use standard &fontsizes"
 msgstr "मानक &fontsizes इत्यस्य उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1665
+#: dialogs/quickdocumentdialog.cpp:1670
 #, kde-format
 msgid "Use standard &papersizes"
 msgstr "मानक &papersizes इत्यस्य उपयोगं कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1715
+#: dialogs/quickdocumentdialog.cpp:1720
 #, kde-format
 msgid "Do you want to remove \"%1\" from the document class list?"
 msgstr "किं भवान् दस्तावेजवर्गसूचिकातः \"%1\" अपसारयितुम् इच्छति?"
 
-#: dialogs/quickdocumentdialog.cpp:1716
+#: dialogs/quickdocumentdialog.cpp:1721
 #, kde-format
 msgid "Remove Document Class"
 msgstr "दस्तावेजवर्गं निष्कासयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1766
+#: dialogs/quickdocumentdialog.cpp:1771
 #, kde-format
 msgid "Add Fontsize"
 msgstr "Fontsize योजयतु"
 
-#: dialogs/quickdocumentdialog.cpp:1768
+#: dialogs/quickdocumentdialog.cpp:1773
 #, kde-format
 msgid "Please enter the &fontsizes (comma-separated list):"
 msgstr "कृपया &fontsizes (अल्पविरामेन पृथक्कृता सूची) प्रविशन्तु:"
 
-#: dialogs/quickdocumentdialog.cpp:1786
+#: dialogs/quickdocumentdialog.cpp:1791
 #, kde-format
 msgid "Do you want to remove \"%1\" from the fontsize list?"
 msgstr "किं भवान् \"%1\" इत्येतत् fontsize सूचीतः हर्तुं इच्छति?"
 
-#: dialogs/quickdocumentdialog.cpp:1786
+#: dialogs/quickdocumentdialog.cpp:1791
 #, kde-format
 msgid "Remove Fontsize"
 msgstr "Fontsize निष्कासयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1803
+#: dialogs/quickdocumentdialog.cpp:1808
 #, kde-format
 msgid "Add Papersize"
 msgstr "पेपरसाइज् योजयतु"
 
-#: dialogs/quickdocumentdialog.cpp:1805
+#: dialogs/quickdocumentdialog.cpp:1810
 #, kde-format
 msgid "Please enter the &papersizes (comma-separated list):"
 msgstr "कृपया &papersizes (अल्पविरामेन पृथक्कृता सूची) प्रविशन्तु:"
 
-#: dialogs/quickdocumentdialog.cpp:1823
+#: dialogs/quickdocumentdialog.cpp:1828
 #, kde-format
 msgid "Do you want to remove \"%1\" from the papersize list?"
 msgstr "कागदाकारसूचिकातः \"%1\" अपसारयितुम् इच्छति वा?"
 
-#: dialogs/quickdocumentdialog.cpp:1823
+#: dialogs/quickdocumentdialog.cpp:1828
 #, kde-format
 msgid "Remove Papersize"
 msgstr "पेपरसाइज निष्कासयन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:1842 dialogs/quickdocumentdialog.cpp:1954
+#: dialogs/quickdocumentdialog.cpp:1847 dialogs/quickdocumentdialog.cpp:1959
 #, kde-format
 msgid "Add Option"
 msgstr "विकल्पं योजयतु"
 
-#: dialogs/quickdocumentdialog.cpp:1844 dialogs/quickdocumentdialog.cpp:1879
+#: dialogs/quickdocumentdialog.cpp:1849 dialogs/quickdocumentdialog.cpp:1884
 #, kde-format
 msgid "Name of &option:"
 msgstr "&विकल्पस्य नाम:"
 
-#: dialogs/quickdocumentdialog.cpp:1846 dialogs/quickdocumentdialog.cpp:1881
-#: dialogs/quickdocumentdialog.cpp:1932 dialogs/quickdocumentdialog.cpp:1963
-#: dialogs/quickdocumentdialog.cpp:2028 dialogs/quickdocumentdialog.cpp:2035
+#: dialogs/quickdocumentdialog.cpp:1851 dialogs/quickdocumentdialog.cpp:1886
+#: dialogs/quickdocumentdialog.cpp:1937 dialogs/quickdocumentdialog.cpp:1968
+#: dialogs/quickdocumentdialog.cpp:2033 dialogs/quickdocumentdialog.cpp:2040
 #, kde-format
 msgid "&Description:"
 msgstr "&वर्णनम्‌:"
 
-#: dialogs/quickdocumentdialog.cpp:1848 dialogs/quickdocumentdialog.cpp:1965
+#: dialogs/quickdocumentdialog.cpp:1853 dialogs/quickdocumentdialog.cpp:1970
 #, kde-format
 msgid "&Select this option"
 msgstr "&एतत् विकल्पं चिनोतु"
 
-#: dialogs/quickdocumentdialog.cpp:1877 dialogs/quickdocumentdialog.cpp:1999
+#: dialogs/quickdocumentdialog.cpp:1882 dialogs/quickdocumentdialog.cpp:2004
 #, kde-format
 msgid "Edit Option"
 msgstr "सम्पादन विकल्प"
 
-#: dialogs/quickdocumentdialog.cpp:1904
+#: dialogs/quickdocumentdialog.cpp:1909
 #, kde-format
 msgid "Do you want to delete this class option?"
 msgstr "किं भवान् एतत् वर्गविकल्पं विलोपयितुम् इच्छति ?"
 
-#: dialogs/quickdocumentdialog.cpp:1928
+#: dialogs/quickdocumentdialog.cpp:1933
 #, kde-format
 msgid "Add Package"
 msgstr "संकुलं योजयतु"
 
-#: dialogs/quickdocumentdialog.cpp:1930 dialogs/quickdocumentdialog.cpp:2006
+#: dialogs/quickdocumentdialog.cpp:1935 dialogs/quickdocumentdialog.cpp:2011
 #, kde-format
 msgid "&Package:"
 msgstr "&सम्पुट:"
 
-#: dialogs/quickdocumentdialog.cpp:1934
+#: dialogs/quickdocumentdialog.cpp:1939
 #, kde-format
 msgid "&Select this package"
 msgstr "&एतत् संकुलं चिनोतु"
 
-#: dialogs/quickdocumentdialog.cpp:1956
+#: dialogs/quickdocumentdialog.cpp:1961
 #, kde-format
 msgid "&Option:"
 msgstr "&विकल्प:"
 
-#: dialogs/quickdocumentdialog.cpp:1956 dialogs/quickdocumentdialog.cpp:2000
-#: dialogs/quickdocumentdialog.cpp:2276
+#: dialogs/quickdocumentdialog.cpp:1961 dialogs/quickdocumentdialog.cpp:2005
+#: dialogs/quickdocumentdialog.cpp:2281
 #, kde-format
 msgid "package:"
 msgstr "सम्पुट:"
 
-#: dialogs/quickdocumentdialog.cpp:1958
+#: dialogs/quickdocumentdialog.cpp:1963
 #, kde-format
 msgid "&Editable"
 msgstr "&सम्पादनयोग्य"
 
-#: dialogs/quickdocumentdialog.cpp:1959 dialogs/quickdocumentdialog.cpp:2024
+#: dialogs/quickdocumentdialog.cpp:1964 dialogs/quickdocumentdialog.cpp:2029
 #, kde-format
 msgid "De&fault value:"
 msgstr "पूर्वनिर्धारित&पूर्वनिर्धारितमूल्यम् :"
 
-#: dialogs/quickdocumentdialog.cpp:1961 dialogs/quickdocumentdialog.cpp:2026
+#: dialogs/quickdocumentdialog.cpp:1966 dialogs/quickdocumentdialog.cpp:2031
 #, kde-format
 msgid "&Value:"
 msgstr "&मूल्यम्‌:"
 
-#: dialogs/quickdocumentdialog.cpp:2000
+#: dialogs/quickdocumentdialog.cpp:2005
 #, kde-format
 msgid "Op&tion:"
 msgstr "विकल्पाः :"
 
-#: dialogs/quickdocumentdialog.cpp:2005
+#: dialogs/quickdocumentdialog.cpp:2010
 #, kde-format
 msgid "Edit Package"
 msgstr "संकुल सम्पादयतु"
 
-#: dialogs/quickdocumentdialog.cpp:2069
+#: dialogs/quickdocumentdialog.cpp:2074
 #, kde-format
 msgid "Do you want to delete this package option?"
 msgstr "किं भवान् एतत् संकुलविकल्पं विलोपयितुम् इच्छति?"
 
-#: dialogs/quickdocumentdialog.cpp:2073
+#: dialogs/quickdocumentdialog.cpp:2078
 #, kde-format
 msgid "Do you want to delete this package?"
 msgstr "किं भवान् एतत् संकुलं विलोपयितुम् इच्छति ?"
 
-#: dialogs/quickdocumentdialog.cpp:2094
+#: dialogs/quickdocumentdialog.cpp:2099
 #, kde-format
 msgid "Do you want to reset this package list?"
 msgstr "किं भवान् एतां संकुलसूचीं पुनः सेट् कर्तुम् इच्छति?"
 
-#: dialogs/quickdocumentdialog.cpp:2094
+#: dialogs/quickdocumentdialog.cpp:2099
 #, kde-format
 msgid "Reset Package List"
 msgstr "संकुलसूचीं पुनः सेट् कुर्वन्तु"
 
-#: dialogs/quickdocumentdialog.cpp:2291
+#: dialogs/quickdocumentdialog.cpp:2297
 #, kde-format
 msgid "%1 '%2' is not allowed."
 msgstr "%1 '%2' इत्यस्य अनुमतिः नास्ति ।"
 
-#: dialogs/quickdocumentdialog.cpp:2315
+#: dialogs/quickdocumentdialog.cpp:2321
 #, kde-format
 msgid "This document class already exists."
 msgstr "एषः दस्तावेजवर्गः पूर्वमेव अस्ति ।"
 
-#: dialogs/quickdocumentdialog.cpp:2321
+#: dialogs/quickdocumentdialog.cpp:2327
 #, kde-format
 msgid "This name is not allowed for a document class."
 msgstr "दस्तावेजवर्गस्य कृते एतत् नाम अनुमतं नास्ति ।"
 
-#: dialogs/quickdocumentdialog.cpp:2328
+#: dialogs/quickdocumentdialog.cpp:2334
 #, kde-format
 msgid "This document class option already exists."
 msgstr "एषः दस्तावेजवर्गविकल्पः पूर्वमेव अस्ति ।"
 
-#: dialogs/quickdocumentdialog.cpp:2334
+#: dialogs/quickdocumentdialog.cpp:2340
 #, kde-format
 msgid "This package already exists."
 msgstr "एतत् संकुलं पूर्वमेव अस्ति ।"
 
-#: dialogs/quickdocumentdialog.cpp:2342
+#: dialogs/quickdocumentdialog.cpp:2348
 #, kde-format
 msgid "Could not identify the package name."
 msgstr "संकुलनाम परिचयितुं न शक्तवान् ।"
 
-#: dialogs/quickdocumentdialog.cpp:2346
+#: dialogs/quickdocumentdialog.cpp:2352
 #, kde-format
 msgid "This package option already exists."
 msgstr "एषः संकुलविकल्पः पूर्वमेव अस्ति ।"
@@ -4666,7 +4666,7 @@ msgstr "क्लिप्बोर्ड् रिक्तत्वात् �
 msgid "Empty Clipboard"
 msgstr "रिक्त क्लिपबोर्ड"
 
-#: dialogs/texdocumentationdialog.cpp:58 kile.cpp:1121
+#: dialogs/texdocumentationdialog.cpp:58 kile.cpp:1125
 #, kde-format
 msgid "Documentation Browser"
 msgstr "दस्तावेजीकरण ब्राउज़र"
@@ -4773,7 +4773,7 @@ msgid "Configure User Help"
 msgstr "उपयोक्तृसहायतां विन्यस्यताम्"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_gbUserHelp)
-#: dialogs/userhelpdialog.cpp:57 dialogs/userhelpdialog.cpp:378 kile.cpp:1135
+#: dialogs/userhelpdialog.cpp:57 dialogs/userhelpdialog.cpp:378 kile.cpp:1139
 #: widgets/helpconfigwidget.ui:86
 #, kde-format
 msgid "User Help"
@@ -4858,7 +4858,7 @@ msgstr ""
 "वेबसाइट् (HTML) (*.html *.htm);;दस्तावेज (PDF, PS, DVI, EPUB) (*.ps *.pdf *.dvi "
 "*.epub);;सर्व सञ्चिकाः (*)"
 
-#: dialogs/userhelpdialog.cpp:434 kileactions.cpp:378 kiledocmanager.cpp:2115
+#: dialogs/userhelpdialog.cpp:434 kileactions.cpp:378 kiledocmanager.cpp:2123
 #, kde-format
 msgid "Select File"
 msgstr "सञ्चिकां चिनोतु"
@@ -5643,19 +5643,19 @@ msgstr "चेक उद्धरण: \\uv{}"
 msgid "csquotes package:   \\enquote{}"
 msgstr "csquotes संकुलम्: \\enquote{}"
 
-#: editorextension.cpp:3241
+#: editorextension.cpp:3251
 #, kde-format
 msgid "You have to include the package %1 to use %2."
 msgstr "%2 इत्यस्य उपयोगाय भवद्भिः %1 इति संकुलं समाविष्टं कर्तव्यम् ।"
 
-#: editorextension.cpp:3497
+#: editorextension.cpp:3507
 #, kde-format
 msgid ""
 "The document was modified and the structure view should be updated, before "
 "starting such an operation."
 msgstr "दस्तावेजं परिवर्तितं तथा च संरचनादृश्यं अद्यतनं कर्तव्यम्, एतादृशं कार्यं आरभ्यतुं पूर्वं ।"
 
-#: editorextension.cpp:3498
+#: editorextension.cpp:3508
 #, kde-format
 msgid "Structure View Error"
 msgstr "संरचना दृश्य त्रुटि"
@@ -5801,78 +5801,78 @@ msgstr "सञ्चिकां उद्घाटयन्तु"
 msgid "Files and Projects"
 msgstr "सञ्चिकाः परियोजनाश्च"
 
-#: kile.cpp:566 widgets/structurewidget.cpp:142
+#: kile.cpp:570 widgets/structurewidget.cpp:142
 #, kde-format
 msgid "Structure"
 msgstr "संरचना"
 
-#: kile.cpp:589
+#: kile.cpp:593
 #, kde-format
 msgid "Scripts"
 msgstr "स्क्रिप्ट्"
 
-#: kile.cpp:628
+#: kile.cpp:632
 #, kde-format
 msgid "Symbols"
 msgstr "प्रतीकाः"
 
-#: kile.cpp:631
+#: kile.cpp:635
 #, kde-format
 msgid "Most Frequently Used"
 msgstr "सर्वाधिकं प्रयुक्तम्"
 
-#: kile.cpp:637
+#: kile.cpp:641
 #, kde-format
 msgid "Relation"
 msgstr "सम्बन्ध"
 
-#: kile.cpp:642
+#: kile.cpp:646
 #, kde-format
 msgid "Operators"
 msgstr "संचालकाः"
 
-#: kile.cpp:647
+#: kile.cpp:651
 #, kde-format
 msgid "Arrows"
 msgstr "बाणाः"
 
-#: kile.cpp:652
+#: kile.cpp:656
 #, kde-format
 msgid "Miscellaneous Math"
 msgstr "विविध गणित"
 
-#: kile.cpp:657
+#: kile.cpp:661
 #, kde-format
 msgid "Miscellaneous Text"
 msgstr "विविधः पाठः"
 
-#: kile.cpp:662
+#: kile.cpp:666
 #, kde-format
 msgid "Delimiters"
 msgstr "परिसीमकाः"
 
-#: kile.cpp:667
+#: kile.cpp:671
 #, kde-format
 msgid "Greek"
 msgstr "ग्रीकभाषा"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: kile.cpp:672 widgets/latexconfigwidget.ui:133
+#: kile.cpp:676 widgets/latexconfigwidget.ui:133
 #, kde-format
 msgid "Special Characters"
 msgstr "विशेषवर्णाः"
 
-#: kile.cpp:677
+#: kile.cpp:681
 #, kde-format
 msgid "Cyrillic Characters"
 msgstr "सिरिलिक वर्ण"
 
-#: kile.cpp:682
+#: kile.cpp:686
 #, kde-format
 msgid "User Defined"
 msgstr "उपयोक्ता परिभाषितम्"
 
-#: kile.cpp:687
+#: kile.cpp:691
 #, kde-format
 msgid ""
 "<p>Move the mouse over the icons to see the corresponding LaTeX commands.<br/"
@@ -5884,468 +5884,468 @@ msgstr ""
 "सम्मिलितुं चित्रे क्लिक् कुर्वन्तु, अतिरिक्तं &quot;Shift&quot; नुदन् गणितविधाने सम्मिलितं "
 "भवति, कुञ्चितकोष्ठकेषु &quot;Ctrl&quot; नुदन् ।</p>"
 
-#: kile.cpp:707 widgets/codecompletionconfigwidget.cpp:57
+#: kile.cpp:711 widgets/codecompletionconfigwidget.cpp:57
 #, kde-format
 msgid "Abbreviation"
 msgstr "संक्षेपः"
 
-#: kile.cpp:738
+#: kile.cpp:742
 #, kde-format
 msgid "Log and Messages"
 msgstr "लॉग एवं सन्देश"
 
-#: kile.cpp:744
+#: kile.cpp:748
 #, kde-format
 msgid "Output"
 msgstr "उत्पादनम्"
 
-#: kile.cpp:747
+#: kile.cpp:751
 #, kde-format
 msgid "Konsole"
 msgstr "सान्त्वनम्"
 
-#: kile.cpp:849
+#: kile.cpp:853
 #, kde-format
 msgid "Save All"
 msgstr "सर्वं रक्षतु"
 
-#: kile.cpp:851
+#: kile.cpp:855
 #, kde-format
 msgid "Create Template From Document..."
 msgstr "दस्तावेजात् टेम्पलेट् रचयन्तु..."
 
-#: kile.cpp:852
+#: kile.cpp:856
 #, kde-format
 msgid "&Remove Template..."
 msgstr "&टेम्पलेट हटाएँ..."
 
-#: kile.cpp:854 kile.cpp:1005
+#: kile.cpp:858 kile.cpp:1009
 #, kde-format
 msgid "Close All"
 msgstr "सर्वं बन्दं कुर्वन्तु"
 
-#: kile.cpp:855
+#: kile.cpp:859
 #, kde-format
 msgid "Close All Ot&hers"
 msgstr "Close All Ot&hers"
 
-#: kile.cpp:856
+#: kile.cpp:860
 #, kde-format
 msgid "S&tatistics"
 msgstr "S&statistics"
 
-#: kile.cpp:857
+#: kile.cpp:861
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open Containing Folder"
 msgstr "&Open Containing Folder"
 
-#: kile.cpp:858
+#: kile.cpp:862
 #, kde-format
 msgid "&ASCII"
 msgstr "&ASCII"
 
-#: kile.cpp:859
+#: kile.cpp:863
 #, kde-format
 msgid "Latin-&1 (iso 8859-1)"
 msgstr "लैटिन-&1 (iso 8859-1)"
 
-#: kile.cpp:860
+#: kile.cpp:864
 #, kde-format
 msgid "Latin-&2 (iso 8859-2)"
 msgstr "लैटिन-&2 (iso 8859-2)"
 
-#: kile.cpp:861
+#: kile.cpp:865
 #, kde-format
 msgid "Latin-&3 (iso 8859-3)"
 msgstr "लैटिन-&3 (iso 8859-3)"
 
-#: kile.cpp:862
+#: kile.cpp:866
 #, kde-format
 msgid "Latin-&4 (iso 8859-4)"
 msgstr "लैटिन-&4 (iso 8859-4)"
 
-#: kile.cpp:863
+#: kile.cpp:867
 #, kde-format
 msgid "Latin-&5 (iso 8859-5)"
 msgstr "लैटिन-&5 (iso 8859-5)"
 
-#: kile.cpp:864
+#: kile.cpp:868
 #, kde-format
 msgid "Latin-&9 (iso 8859-9)"
 msgstr "लैटिन-&9 (iso 8859-9)"
 
-#: kile.cpp:865
+#: kile.cpp:869
 #, kde-format
 msgid "&Central European (cp-1250)"
 msgstr "&मध्य यूरोपीय (cp-1250)"
 
-#: kile.cpp:866
+#: kile.cpp:870
 #, kde-format
 msgid "&Western European (cp-1252)"
 msgstr "&पश्चिमी यूरोपीय (cp-1252)"
 
-#: kile.cpp:869
+#: kile.cpp:873
 #, kde-format
 msgid "Move Tab Left"
 msgstr "ट्याब् वामभागे चालयन्तु"
 
-#: kile.cpp:870
+#: kile.cpp:874
 #, kde-format
 msgid "Move Tab Right"
 msgstr "ट्याब् राइट् चालयन्तु"
 
-#: kile.cpp:872
+#: kile.cpp:876
 #, kde-format
 msgid "Next section"
 msgstr "अग्रिमः खण्डः"
 
-#: kile.cpp:874
+#: kile.cpp:878
 #, kde-format
 msgid "Prev section"
 msgstr "पूर्व खण्ड"
 
-#: kile.cpp:876
+#: kile.cpp:880
 #, kde-format
 msgid "Next paragraph"
 msgstr "अग्रिमः अनुच्छेदः"
 
-#: kile.cpp:878
+#: kile.cpp:882
 #, kde-format
 msgid "Prev paragraph"
 msgstr "पूर्वपरिच्छेदः"
 
-#: kile.cpp:881
+#: kile.cpp:885
 #, kde-format
 msgid "Find &in Files..."
 msgstr "Find &in सञ्चिकाः..."
 
-#: kile.cpp:883
+#: kile.cpp:887
 #, kde-format
 msgid "Refresh Str&ucture"
 msgstr "ताजगी Str&ucture"
 
-#: kile.cpp:886
+#: kile.cpp:890
 #, kde-format
 msgid "&New Project..."
 msgstr "&नवीन परियोजना..."
 
-#: kile.cpp:887
+#: kile.cpp:891
 #, kde-format
 msgid "&Open Project..."
 msgstr "&Open Project..."
 
-#: kile.cpp:889
+#: kile.cpp:893
 #, kde-format
 msgid "Open &Recent Project"
 msgstr "Open &Recent Project"
 
-#: kile.cpp:896
+#: kile.cpp:900
 #, kde-format
 msgid "A&dd Files to Project..."
 msgstr "A&dd Files to Project..."
 
-#: kile.cpp:897 widgets/projectview.cpp:870
+#: kile.cpp:901 widgets/projectview.cpp:870
 #, kde-format
 msgid "Refresh Project &Tree"
 msgstr "परियोजना &वृक्ष ताजगी"
 
-#: kile.cpp:898 widgets/projectview.cpp:872
+#: kile.cpp:902 widgets/projectview.cpp:872
 #, kde-format
 msgid "&Archive"
 msgstr "&लेखागार"
 
-#: kile.cpp:899 widgets/projectview.cpp:871
+#: kile.cpp:903 widgets/projectview.cpp:871
 #, kde-format
 msgid "Project &Options"
 msgstr "परियोजना &विकल्प"
 
-#: kile.cpp:900
+#: kile.cpp:904
 #, kde-format
 msgid "&Close Project"
 msgstr "&परियोजना बन्द करो"
 
-#: kile.cpp:903
+#: kile.cpp:907
 #, kde-format
 msgid "&Show Projects..."
 msgstr "&प्रकल्पान् प्रदर्शयतु..."
 
-#: kile.cpp:904
+#: kile.cpp:908
 #, kde-format
 msgid "Re&move Files From Project..."
 msgstr "परियोजनातः सञ्चिकाः पुनः&निष्कासनं कुर्वन्तु..."
 
-#: kile.cpp:905
+#: kile.cpp:909
 #, kde-format
 msgid "Show Project &Files..."
 msgstr "परियोजना &सञ्चिकाः दर्शयतु..."
 
-#: kile.cpp:907 widgets/projectview.cpp:868
+#: kile.cpp:911 widgets/projectview.cpp:868
 #, kde-format
 msgid "Open All &Project Files"
 msgstr "All &Project Files उद्घाटयन्तु"
 
-#: kile.cpp:908
+#: kile.cpp:912
 #, kde-format
 msgid "Find in &Project..."
 msgstr "&Project इत्यत्र अन्वेष्टुम्..."
 
-#: kile.cpp:911 kile.cpp:1042 kile.cpp:2194 kiledocmanager.cpp:1969
-#: kiledocmanager.cpp:1979
+#: kile.cpp:915 kile.cpp:1046 kile.cpp:2205 kiledocmanager.cpp:1975
+#: kiledocmanager.cpp:1985
 #, kde-format
 msgid "Clean"
 msgstr "स्वच्छम्‌"
 
-#: kile.cpp:916
+#: kile.cpp:920
 #, kde-format
 msgid "Next Document"
 msgstr "अग्रिमः दस्तावेजः"
 
-#: kile.cpp:922
+#: kile.cpp:926
 #, kde-format
 msgid "Previous Document"
 msgstr "पूर्व दस्तावेज"
 
-#: kile.cpp:925
+#: kile.cpp:929
 #, kde-format
 msgid "Focus Log/Messages View"
 msgstr "फोकस लॉग/सन्देशदृश्यम्"
 
-#: kile.cpp:926
+#: kile.cpp:930
 #, kde-format
 msgid "Focus Output View"
 msgstr "फोकस आउटपुट व्यू"
 
-#: kile.cpp:927
+#: kile.cpp:931
 #, kde-format
 msgid "Focus Konsole View"
 msgstr "फोकस कन्सोल व्यू"
 
-#: kile.cpp:928
+#: kile.cpp:932
 #, kde-format
 msgid "Focus Editor View"
 msgstr "फोकस सम्पादक दृश्य"
 
-#: kile.cpp:930
+#: kile.cpp:934
 #, kde-format
 msgctxt "@action: Starts the completion of the current LaTeX command"
 msgid "Complete (La)TeX Command"
 msgstr "सम्पूर्ण (La)TeX आदेश"
 
-#: kile.cpp:932
+#: kile.cpp:936
 #, kde-format
 msgctxt "@action: Starts the input (and completion) of a LaTeX environment"
 msgid "Complete LaTeX Environment"
 msgstr "सम्पूर्ण LaTeX वातावरण"
 
-#: kile.cpp:934
+#: kile.cpp:938
 #, kde-format
 msgctxt "@action: Starts the completion of the current abbreviation"
 msgid "Complete Abbreviation"
 msgstr "सम्पूर्ण संक्षिप्त नाम"
 
-#: kile.cpp:937
+#: kile.cpp:941
 #, kde-format
 msgid "Next Bullet"
 msgstr "अग्रिमः गोली"
 
-#: kile.cpp:939
+#: kile.cpp:943
 #, kde-format
 msgid "Prev Bullet"
 msgstr "पूर्व बुलेट"
 
-#: kile.cpp:943 kile.cpp:968
+#: kile.cpp:947 kile.cpp:972
 #, kde-format
 msgid "Environment (inside)"
 msgstr "पर्यावरणम् (अन्तः)"
 
-#: kile.cpp:946 kile.cpp:971
+#: kile.cpp:950 kile.cpp:975
 #, kde-format
 msgid "Environment (outside)"
 msgstr "पर्यावरणम् (बहिः)"
 
-#: kile.cpp:949 kile.cpp:974
+#: kile.cpp:953 kile.cpp:978
 #, kde-format
 msgid "TeX Group (inside)"
 msgstr "TeX Group (अन्तः)"
 
-#: kile.cpp:952 kile.cpp:977
+#: kile.cpp:956 kile.cpp:981
 #, kde-format
 msgid "TeX Group (outside)"
 msgstr "TeX Group (बहिः)"
 
-#: kile.cpp:955 kile.cpp:980
+#: kile.cpp:959 kile.cpp:984
 #, kde-format
 msgid "Math Group"
 msgstr "गणित समूह"
 
-#: kile.cpp:958 kile.cpp:983
+#: kile.cpp:962 kile.cpp:987
 #, kde-format
 msgid "Paragraph"
 msgstr "अनुच्छेदः"
 
-#: kile.cpp:961
+#: kile.cpp:965
 #, kde-format
 msgid "Line"
 msgstr "पंक्ति"
 
-#: kile.cpp:964 kile.cpp:989
+#: kile.cpp:968 kile.cpp:993
 #, kde-format
 msgid "TeX Word"
 msgstr "TeX Word"
 
-#: kile.cpp:986
+#: kile.cpp:990
 #, kde-format
 msgid "To End of Line"
 msgstr "To End of Line इति"
 
-#: kile.cpp:993 kile.cpp:1009
+#: kile.cpp:997 kile.cpp:1013
 #, kde-format
 msgid "Go to Begin"
 msgstr "Begin इति गच्छन्तु"
 
-#: kile.cpp:996 kile.cpp:1012
+#: kile.cpp:1000 kile.cpp:1016
 #, kde-format
 msgid "Go to End"
 msgstr "End इति गच्छतु"
 
-#: kile.cpp:999 kile.cpp:1015
+#: kile.cpp:1003 kile.cpp:1019
 #, kde-format
 msgid "Match"
 msgstr "मेलनम्‌"
 
-#: kile.cpp:1002 kile.cpp:1018
+#: kile.cpp:1006 kile.cpp:1022
 #, kde-format
 msgid "Close"
 msgstr "पिधानं करोतु"
 
-#: kile.cpp:1022
+#: kile.cpp:1026
 #, kde-format
 msgid "Selection"
 msgstr "चयनम्"
 
-#: kile.cpp:1028
+#: kile.cpp:1032
 #, kde-format
 msgid "Subdocument"
 msgstr "उपदस्तावेज"
 
-#: kile.cpp:1031
+#: kile.cpp:1035
 #, kde-format
 msgid "Mathgroup"
 msgstr "गणितसमूहः"
 
-#: kile.cpp:1038
+#: kile.cpp:1042
 #, kde-format
 msgid "&Bibliography"
 msgstr "&ग्रन्थसूची"
 
 #. i18n: ectx: Menu (settings)
-#: kile.cpp:1044 kileui.rc:517
+#: kile.cpp:1048 kileui.rc:517
 #, kde-format
 msgid "&Settings"
 msgstr "&सेटिंग्स"
 
-#: kile.cpp:1047
+#: kile.cpp:1051
 #, kde-format
 msgid "Settings for BibTeX"
 msgstr "BibTeX कृते सेटिंग्स्"
 
-#: kile.cpp:1051
+#: kile.cpp:1055
 #, kde-format
 msgid "Settings for Biblatex"
 msgstr "Biblatex कृते सेटिंग्स्"
 
-#: kile.cpp:1058 kile.cpp:2299
+#: kile.cpp:1062 kile.cpp:2310
 #, kde-format
 msgid "Quick Start"
 msgstr "त्वरित आरम्भ"
 
-#: kile.cpp:1061 kilestdactions.cpp:714
+#: kile.cpp:1065 kilestdactions.cpp:711
 #, kde-format
 msgid "Array"
 msgstr "सरणी"
 
-#: kile.cpp:1062 kile.cpp:2351 kilestdactions.cpp:151
+#: kile.cpp:1066 kile.cpp:2362 kilestdactions.cpp:151
 #, kde-format
 msgid "Tabbing"
 msgstr "टैबिंग्"
 
-#: kile.cpp:1063
+#: kile.cpp:1067
 #, kde-format
 msgid "Floats"
 msgstr "प्लवते"
 
-#: kile.cpp:1068
+#: kile.cpp:1072
 #, kde-format
 msgid "Define Current Document as '&Master Document'"
 msgstr "वर्तमान दस्तावेजं '&Master Document' इति परिभाषयन्तु।"
 
-#: kile.cpp:1073
+#: kile.cpp:1077
 #, kde-format
 msgid "Show Document Viewer"
 msgstr "दस्तावेजदर्शकं दर्शयतु"
 
-#: kile.cpp:1080
+#: kile.cpp:1084
 #, kde-format
 msgid "Show S&ide Bar"
 msgstr "S&ide Bar इति दर्शयतु"
 
-#: kile.cpp:1086
+#: kile.cpp:1090
 #, kde-format
 msgid "Show Mess&ages Bar"
 msgstr "Mess&ages Bar इति दर्शयतु"
 
-#: kile.cpp:1098
+#: kile.cpp:1102
 #, kde-format
 msgid "Watch File Mode"
 msgstr "Watch File Mode इति"
 
-#: kile.cpp:1118
+#: kile.cpp:1122
 #, kde-format
 msgid "Context Help"
 msgstr "सन्दर्भ सहायता"
 
-#: kile.cpp:1125
+#: kile.cpp:1129
 #, kde-format
 msgid "&About Editor Component"
 msgstr "&सम्पादक घटकस्य विषये"
 
-#: kile.cpp:1133
+#: kile.cpp:1137
 #, kde-format
 msgid "&System Check..."
 msgstr "&प्रणाली जाँच..."
 
-#: kile.cpp:1151 kileinfo.cpp:357
+#: kile.cpp:1155 kileinfo.cpp:357
 #, kde-format
 msgid "BibTeX"
 msgstr "BibTeX"
 
-#: kile.cpp:1154
+#: kile.cpp:1158
 #, kde-format
 msgid "Biblatex"
 msgstr "बिब्लेटेक्स"
 
-#: kile.cpp:1299 widgets/toolconfigwidget.cpp:77
+#: kile.cpp:1310 widgets/toolconfigwidget.cpp:77
 #, kde-format
 msgid "Compile"
 msgstr "संकलनम्"
 
-#: kile.cpp:1300 widgets/toolconfigwidget.cpp:79
+#: kile.cpp:1311 widgets/toolconfigwidget.cpp:79
 #, kde-format
 msgid "View"
 msgstr "दृश्यं"
 
-#: kile.cpp:1301 widgets/toolconfigwidget.cpp:78
+#: kile.cpp:1312 widgets/toolconfigwidget.cpp:78
 #, kde-format
 msgid "Convert"
 msgstr "रैकृ"
 
-#: kile.cpp:1302 widgets/toolconfigwidget.cpp:76
+#: kile.cpp:1313 widgets/toolconfigwidget.cpp:76
 #, kde-format
 msgid "Quick"
 msgstr "तीव्र"
 
-#: kile.cpp:1481
+#: kile.cpp:1492
 #, kde-format
 msgid ""
 "It was impossible to create the \"Archive\" tool.\n"
@@ -6356,235 +6356,235 @@ msgstr ""
 "\n"
 "कृपया किले इत्यस्य संस्थापनस्य जाँचं कृत्वा मरम्मतं कुर्वन्तु।"
 
-#: kile.cpp:1483
+#: kile.cpp:1494
 #, kde-format
 msgid "Unable to Create Archive Tool"
 msgstr "संग्रहसाधनं निर्मातुं असमर्थः"
 
-#: kile.cpp:1548
+#: kile.cpp:1559
 #, kde-format
 msgid "Project: %1"
 msgstr "परियोजना: %1"
 
-#: kile.cpp:1551
+#: kile.cpp:1562
 #, kde-format
 msgid "Project: %1 (Master document: %2)"
 msgstr "परियोजना: %1 (मास्टर दस्तावेज: %2)"
 
-#: kile.cpp:1556
+#: kile.cpp:1567
 #, kde-format
 msgid "Normal mode"
 msgstr "सामान्य मोड"
 
-#: kile.cpp:1559
+#: kile.cpp:1570
 #, kde-format
 msgid "Master document: %1"
 msgstr "मुख्यदस्तावेजः %1"
 
-#: kile.cpp:1564 kile.cpp:2708
+#: kile.cpp:1575 kile.cpp:2719
 #, kde-format
 msgid "Define Current Document as 'Master Document'"
 msgstr "वर्तमान दस्तावेजं 'मास्टर दस्तावेजम्' इति परिभाषयन्तु।"
 
-#: kile.cpp:1568 kile.cpp:2698
+#: kile.cpp:1579 kile.cpp:2709
 #, kde-format
 msgid "Normal mode (current master document: %1)"
 msgstr "सामान्यविधिः (वर्तमानः मुख्यदस्तावेजः: %1)"
 
-#: kile.cpp:1808
+#: kile.cpp:1819
 #, kde-format
 msgctxt "Window caption in read-only mode: <file name> [Read-Only]"
 msgid "%1 [Read-Only]"
 msgstr "%1 [केवलं पठनीयम्] ।"
 
-#: kile.cpp:2187
+#: kile.cpp:2198
 #, kde-format
 msgid "There is no active document or it is not saved."
 msgstr "सक्रियदस्तावेजं नास्ति अथवा न रक्षितम्।"
 
-#: kile.cpp:2270
+#: kile.cpp:2281
 #, kde-format
 msgid "You have to include the package %1."
 msgstr "भवद्भिः %1 संकुलं समाविष्टं कर्तव्यम् ।"
 
-#: kile.cpp:2270 kile.cpp:2273
+#: kile.cpp:2281 kile.cpp:2284
 #, kde-format
 msgid "Insert text"
 msgstr "पाठं सम्मिलितं कुर्वन्तु"
 
-#: kile.cpp:2273
+#: kile.cpp:2284
 #, kde-format
 msgid "You have to include the packages %1."
 msgstr "भवद्भिः %1 संकुलं समाविष्टं कर्तव्यम् ।"
 
-#: kile.cpp:2494
+#: kile.cpp:2505
 #, kde-format
 msgid "No Name"
 msgstr "न नाम"
 
-#: kile.cpp:2530
+#: kile.cpp:2541
 #, kde-format
 msgid "no name"
 msgstr "न नाम"
 
-#: kile.cpp:2726
+#: kile.cpp:2737
 #, kde-format
 msgid ""
 "In order to define the current document as a master document, it has to be "
 "saved first."
 msgstr "वर्तमानदस्तावेजं मुख्यदस्तावेजरूपेण परिभाषितुं प्रथमं तस्य रक्षणं कर्तव्यम् ।"
 
-#: kile.cpp:3068
+#: kile.cpp:3080
 #, kde-format
 msgctxt "@info:status status bar label for block selection mode"
 msgid "BLOCK"
 msgstr "मृदुवस्तु"
 
-#: kile.cpp:3069
+#: kile.cpp:3081
 #, kde-format
 msgctxt "@info:status status bar label for line selection mode"
 msgid "LINE"
 msgstr "पंक्ति"
 
-#: kile.cpp:3076
+#: kile.cpp:3088
 #, kde-format
 msgid "Refreshing structure..."
 msgstr "ताज़ा संरचना..."
 
-#: kile.cpp:3094
+#: kile.cpp:3106
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr ""
 "एतेन मेनू-पट्टिका पूर्णतया गोपिता भविष्यति । %1 इति टङ्कयित्वा पुनः दर्शयितुं शक्नुवन्ति ।"
 
-#: kile.cpp:3097
+#: kile.cpp:3109
 #, kde-format
 msgid "Hide menu bar"
 msgstr "मेनू-पट्टिकां गोपयन्तु"
 
 #. i18n: ectx: label, entry (RCVersion), group (VersionInfo)
-#: kile.kcfg:17
+#: kile.kcfg:16
 #, kde-format
 msgid "The resource file version."
 msgstr "संसाधनसञ्चिकासंस्करणम् ।"
 
 #. i18n: ectx: label, entry (MainwindowWidth), group (Geometries)
-#: kile.kcfg:39
+#: kile.kcfg:38
 #, kde-format
 msgid "The main window's width."
 msgstr "मुख्यजालकस्य विस्तारः ।"
 
 #. i18n: ectx: label, entry (MainwindowHeight), group (Geometries)
-#: kile.kcfg:45
+#: kile.kcfg:44
 #, kde-format
 msgid "The main window's height."
 msgstr "मुख्यजालकस्य ऊर्ध्वता।"
 
 #. i18n: ectx: label, entry (DefaultLevel), group (Structure)
-#: kile.kcfg:53
+#: kile.kcfg:52
 #, kde-format
 msgid "The expansion level for the structure view."
 msgstr "संरचनादृश्यस्य कृते विस्तारस्तरः ।"
 
 #. i18n: ectx: label, entry (SvShowLabels), group (Structure)
-#: kile.kcfg:57
+#: kile.kcfg:56
 #, kde-format
 msgid "Show label commands in the structure view"
 msgstr "संरचनादृश्ये लेबल आदेशान् दर्शयतु"
 
 #. i18n: ectx: label, entry (SvShowReferences), group (Structure)
-#: kile.kcfg:61
+#: kile.kcfg:60
 #, kde-format
 msgid "Show undefined references in the structure view"
 msgstr "संरचनादृश्ये अपरिभाषितसन्दर्भान् दर्शयतु"
 
 #. i18n: ectx: label, entry (SvShowBibitems), group (Structure)
-#: kile.kcfg:65
+#: kile.kcfg:64
 #, kde-format
 msgid "Show bibitems commands in the structure view"
 msgstr "संरचनादृश्ये bibitems आदेशान् दर्शयतु"
 
 #. i18n: ectx: label, entry (SvShowGraphics), group (Structure)
-#: kile.kcfg:69
+#: kile.kcfg:68
 #, kde-format
 msgid "Show includegraphics commands in the structure view"
 msgstr "संरचनादृश्ये includegraphics आदेशान् दर्शयतु"
 
 #. i18n: ectx: label, entry (SvShowFloats), group (Structure)
-#: kile.kcfg:73
+#: kile.kcfg:72
 #, kde-format
 msgid "Show float environments in the structure view"
 msgstr "संरचनादृश्ये फ्लोट् वातावरणानि दर्शयन्तु"
 
 #. i18n: ectx: label, entry (SvShowInputFiles), group (Structure)
-#: kile.kcfg:77
+#: kile.kcfg:76
 #, kde-format
 msgid "Show file input commands in the structure view"
 msgstr "संरचनादृश्ये सञ्चिकानिवेशादेशान् दर्शयतु"
 
 #. i18n: ectx: label, entry (SvShowSectioningLabels), group (Structure)
-#: kile.kcfg:81
+#: kile.kcfg:80
 #, kde-format
 msgid "Show labels as child of sectioning items in the structure view"
 msgstr "संरचनादृश्ये खण्डीकरणवस्तूनाम् बालरूपेण लेबल् दर्शयतु"
 
 #. i18n: ectx: label, entry (SvShowTodo), group (Structure)
-#: kile.kcfg:85
+#: kile.kcfg:84
 #, kde-format
 msgid "Show TODO and FIXME comments"
 msgstr "TODO तथा FIXME टिप्पणीं दर्शयतु"
 
 #. i18n: ectx: label, entry (SvOpenLabels), group (Structure)
-#: kile.kcfg:89
+#: kile.kcfg:88
 #, kde-format
 msgid "Open the parent item for all labels in the structure view as default"
 msgstr "संरचनादृश्ये सर्वेषां लेबलानां कृते मूलद्रव्यं पूर्वनिर्धारितरूपेण उद्घाटयन्तु"
 
 #. i18n: ectx: label, entry (SvOpenReferences), group (Structure)
-#: kile.kcfg:93
+#: kile.kcfg:92
 #, kde-format
 msgid "Open the parent item for all undefined references in the structure view"
 msgstr "संरचनादृश्ये सर्वेषां अपरिभाषितसन्दर्भाणां कृते मातापितृवस्तु उद्घाटयन्तु"
 
 #. i18n: ectx: label, entry (SvOpenBibitems), group (Structure)
-#: kile.kcfg:97
+#: kile.kcfg:96
 #, kde-format
 msgid "Open the parent item for all bibitems in the structure view as default"
 msgstr "संरचनादृश्ये सर्वेषां बिबिटेम्स् कृते मातापितृवस्तुं पूर्वनिर्धारितरूपेण उद्घाटयन्तु"
 
 #. i18n: ectx: label, entry (SvOpenTodo), group (Structure)
-#: kile.kcfg:101
+#: kile.kcfg:100
 #, kde-format
 msgid "Open the parent item for all TODO and FIXME comments as default"
 msgstr "सर्वेषां TODO तथा FIXME टिप्पणीनां कृते मूलद्रव्यं पूर्वनिर्धारितरूपेण उद्घाटयन्तु"
 
 #. i18n: ectx: label, entry (SvDefaultGraphicExt), group (Structure)
-#: kile.kcfg:105
+#: kile.kcfg:104
 #, kde-format
 msgid "Default extension to use when opening graphic files with no extension"
 msgstr "विस्ताररहितं चित्रसञ्चिकां उद्घाटयति समये उपयोक्तुं पूर्वनिर्धारितं विस्तारः"
 
 #. i18n: ectx: label, entry (BibliographyType), group (BibliographyMenu)
-#: kile.kcfg:111
+#: kile.kcfg:110
 #, kde-format
 msgid "What type of bibliography (bibtex or biblatex) kile should show."
 msgstr "किले कीदृशं ग्रन्थसूचीं (bibtex or biblatex) दर्शयितव्यम्।"
 
 #. i18n: ectx: label, entry (RunLyxServer), group (Tools)
-#: kile.kcfg:117
+#: kile.kcfg:116
 #, kde-format
 msgid "Whether to run the Lyx server."
 msgstr "Lyx सर्वरं चालयितुं वा।"
 
 #. i18n: ectx: label, entry (TeXPaths), group (Tools)
-#: kile.kcfg:121
+#: kile.kcfg:120
 #, kde-format
 msgid "Holds the TEXINPUTS environment variable."
 msgstr "TEXINPUTS वातावरणचरं धारयति ।"
 
 #. i18n: ectx: whatsthis, entry (TeXPaths), group (Tools)
-#: kile.kcfg:122
+#: kile.kcfg:121
 #, kde-format
 msgid ""
 "Set the TEXINPUTS environment variable here. TEXINPUTS should be a colon-"
@@ -6596,13 +6596,13 @@ msgstr ""
 "$TEXINPUTS योजयितुं न प्रयोजनम् ।"
 
 #. i18n: ectx: label, entry (PreviewTeXPaths), group (Tools)
-#: kile.kcfg:126
+#: kile.kcfg:125
 #, kde-format
 msgid "Holds the TEXINPUTS environment variable for QuickPreview tools."
 msgstr "QuickPreview उपकरणानां कृते TEXINPUTS वातावरणचरं धारयति ।"
 
 #. i18n: ectx: whatsthis, entry (PreviewTeXPaths), group (Tools)
-#: kile.kcfg:127
+#: kile.kcfg:126
 #, kde-format
 msgid ""
 "Set the TEXINPUTS environment variable for QuickPreview tools here. "
@@ -6615,13 +6615,13 @@ msgstr ""
 "अन्वेष्टव्याः । अन्ते भवद्भिः :$TEXINPUTS योजयितुं न प्रयोजनम् ।"
 
 #. i18n: ectx: label, entry (BibInputPaths), group (Tools)
-#: kile.kcfg:131
+#: kile.kcfg:130
 #, kde-format
 msgid "Holds the BIBINPUTS environment variable."
 msgstr "BIBINPUTS वातावरणचरं धारयति ।"
 
 #. i18n: ectx: whatsthis, entry (BibInputPaths), group (Tools)
-#: kile.kcfg:132
+#: kile.kcfg:131
 #, kde-format
 msgid ""
 "Set the BIBINPUTS environment variable here. BIBINPUTS should be a colon-"
@@ -6633,13 +6633,13 @@ msgstr ""
 "$BIBINPUTS योजयितुं न प्रयोजनम् ।"
 
 #. i18n: ectx: label, entry (PreviewBibInputPaths), group (Tools)
-#: kile.kcfg:136
+#: kile.kcfg:135
 #, kde-format
 msgid "Holds the BIBINPUTS environment variable for QuickPreview tools."
 msgstr "QuickPreview उपकरणानां कृते BIBINPUTS वातावरणचरं धारयति ।"
 
 #. i18n: ectx: whatsthis, entry (PreviewBibInputPaths), group (Tools)
-#: kile.kcfg:137
+#: kile.kcfg:136
 #, kde-format
 msgid ""
 "Set the BIBINPUTS environment variable for QuickPreview tools here. "
@@ -6653,13 +6653,13 @@ msgstr ""
 "प्रयोजनम् ।"
 
 #. i18n: ectx: label, entry (BstInputPaths), group (Tools)
-#: kile.kcfg:141
+#: kile.kcfg:140
 #, kde-format
 msgid "Holds the BSTINPUTS environment variable."
 msgstr "BSTINPUTS वातावरणचरं धारयति ।"
 
 #. i18n: ectx: whatsthis, entry (BstInputPaths), group (Tools)
-#: kile.kcfg:142
+#: kile.kcfg:141
 #, kde-format
 msgid ""
 "Set the BSTINPUTS environment variable here. BSTINPUTS should be a colon-"
@@ -6671,301 +6671,301 @@ msgstr ""
 "$BSTINPUTS योजयितुं न प्रयोजनम् ।"
 
 #. i18n: ectx: label, entry (BottomBar), group (Show)
-#: kile.kcfg:148
+#: kile.kcfg:147
 #, kde-format
 msgid "Whether to show the bottom bar."
 msgstr "अधः पट्टिकां दर्शयितव्यम् वा।"
 
 #. i18n: ectx: label, entry (BottomBarSize), group (Show)
-#: kile.kcfg:152
+#: kile.kcfg:151
 #, kde-format
 msgid "Height of the bottom bar."
 msgstr "अधः पट्टिकायाः ऊर्ध्वता ।"
 
 #. i18n: ectx: label, entry (BottomBarIndex), group (Show)
-#: kile.kcfg:156
+#: kile.kcfg:155
 #, kde-format
 msgid "Which tab of the bottom bar to show."
 msgstr "अधः पट्टिकायाः कः ट्याब् दर्शयितव्यम् ।"
 
 #. i18n: ectx: label, entry (SideBarSize), group (Show)
-#: kile.kcfg:160
+#: kile.kcfg:159
 #, kde-format
 msgid "Width of the sidebar."
 msgstr "पार्श्वपट्टिकायाः विस्तारः ।"
 
 #. i18n: ectx: label, entry (SideBar), group (Show)
-#: kile.kcfg:164
+#: kile.kcfg:163
 #, kde-format
 msgid "Whether to show the side bar."
 msgstr "पार्श्वपट्टिकां दर्शयितव्यम् वा।"
 
 #. i18n: ectx: label, entry (ShowDocumentViewer), group (Show)
-#: kile.kcfg:168
+#: kile.kcfg:167
 #, kde-format
 msgid "Whether to show the document viewer."
 msgstr "दस्तावेजदर्शकं दर्शयितव्यम् वा।"
 
 #. i18n: ectx: label, entry (ShowDocumentViewerInExternalWindow), group (Show)
-#: kile.kcfg:172
+#: kile.kcfg:171
 #, kde-format
 msgid "Whether to show the document viewer in a separate external window."
 msgstr "दस्तावेजदर्शकं पृथक् बाह्यविण्डो मध्ये दर्शयितव्यम् वा ।"
 
 #. i18n: ectx: label, entry (HideProblemBadBox), group (Show)
-#: kile.kcfg:176
+#: kile.kcfg:175
 #, kde-format
 msgid "Whether to show Bad Box warnings in the LogMsg view."
 msgstr "LogMsg दृश्ये Bad Box चेतावनीः दर्शयितव्याः वा इति ।"
 
 #. i18n: ectx: label, entry (HideProblemWarning), group (Show)
-#: kile.kcfg:180
+#: kile.kcfg:179
 #, kde-format
 msgid "Whether to show (La)TeX warnings in the LogMsg view."
 msgstr "LogMsg दृश्ये (La)TeX चेतावनीः दर्शयितव्याः वा।"
 
 #. i18n: ectx: label, entry (SelectedLeftView), group (Show)
-#: kile.kcfg:184
+#: kile.kcfg:183
 #, kde-format
 msgid "The identifier of the selected view in the left pane."
 msgstr "वामफलके चयनितदृश्यस्य परिचयकः ।"
 
 #. i18n: ectx: label, entry (ShowSplashScreen), group (Show)
-#: kile.kcfg:188
+#: kile.kcfg:187
 #, kde-format
 msgid "Whether to show the splash screen on startup."
 msgstr "स्टार्टअप इत्यत्र splash screen दर्शयितव्यम् वा।"
 
 #. i18n: ectx: label, entry (SystemCheckLastVersionRunForAtStartUp), group (Show)
-#: kile.kcfg:192
+#: kile.kcfg:191
 #, kde-format
 msgid "Last version of Kile for which the system check was run at start up"
 msgstr "किले इत्यस्य अन्तिमसंस्करणं यस्य कृते आरम्भे प्रणालीपरीक्षा चालिता आसीत्"
 
 #. i18n: ectx: label, entry (CompleteEnvironment), group (Editor Ext)
-#: kile.kcfg:198
+#: kile.kcfg:197
 #, kde-format
 msgid "Automatic completion \\begin{env} with \\end{env}."
 msgstr "\\end{env} इत्यनेन सह \\begin{env} स्वचालितं समाप्तिः ।"
 
 #. i18n: ectx: label, entry (envIndentation), group (Editor Ext)
-#: kile.kcfg:202
+#: kile.kcfg:201
 #, kde-format
 msgid "Enable auto indentation of environments"
 msgstr "वातावरणानां स्वयमेव इण्डेन्टेशनं सक्षमं कुर्वन्तु"
 
 #. i18n: ectx: label, entry (envIndentSpaces), group (Editor Ext)
-#: kile.kcfg:206
+#: kile.kcfg:205
 #, kde-format
 msgid "Use spaces instead of a tabulator to autoindent environments"
 msgstr "स्वयम्-इण्डेन्ट्-वातावरणानां कृते सारणीकर्तुः स्थाने रिक्तस्थानानां उपयोगं कुर्वन्तु"
 
 #. i18n: ectx: label, entry (envIndentNumSpaces), group (Editor Ext)
-#: kile.kcfg:210
+#: kile.kcfg:209
 #, kde-format
 msgid "Use this number of spaces to autoindent environments"
 msgstr "स्वयम्-इण्डेन्ट्-वातावरणानां कृते एतां संख्यां रिक्तस्थानानां उपयोगं कुर्वन्तु"
 
 #. i18n: ectx: label, entry (envEventSelectModifier), group (Editor Ext)
-#: kile.kcfg:214
+#: kile.kcfg:213
 #, kde-format
 msgid "Click in editor to select from cursor"
 msgstr "कर्सरतः चयनं कर्तुं editor इत्यत्र क्लिक् कुर्वन्तु"
 
 #. i18n: ectx: label, entry (envEventSearchModifier), group (Editor Ext)
-#: kile.kcfg:218
+#: kile.kcfg:217
 #, kde-format
 msgid "Click in editor to search in viewer"
 msgstr "viewer इत्यत्र अन्वेषणार्थं editor इत्यत्र क्लिक् कुर्वन्तु"
 
 #. i18n: ectx: label, entry (InsertDoubleQuotes), group (Editor Ext)
-#: kile.kcfg:226
+#: kile.kcfg:225
 #, kde-format
 msgid "Automatic insertion of double quotes."
 msgstr "द्विगुण उद्धरणस्य स्वचालितं सम्मिलनम्।"
 
 #. i18n: ectx: label, entry (DoubleQuotes), group (Editor Ext)
-#: kile.kcfg:230
+#: kile.kcfg:229
 #, kde-format
 msgid "Language dependent type of double quotes."
 msgstr "भाषा आश्रित प्रकार द्विगुण उद्धरण।"
 
 #. i18n: ectx: label, entry (InsertSpecialCharacters), group (Editor Ext)
-#: kile.kcfg:234
+#: kile.kcfg:233
 #, kde-format
 msgid "Automatic insertion of special characters."
 msgstr "विशेषवर्णानां स्वचालितं निवेशनम्।"
 
 #. i18n: ectx: label, entry (igCenter), group (IncludeGraphics)
-#: kile.kcfg:240
+#: kile.kcfg:239
 #, kde-format
 msgid "Center the graphics."
 msgstr "चित्राणि केन्द्रीकृत्य।"
 
 #. i18n: ectx: label, entry (igBoundingBox), group (IncludeGraphics)
-#: kile.kcfg:244
+#: kile.kcfg:243
 #, kde-format
 msgid "Insert the bounding box as an option for the includegraphics command."
 msgstr "includegraphics आदेशस्य विकल्परूपेण bounding box इत्येतत् सम्मिलितं कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igGraphicspath), group (IncludeGraphics)
-#: kile.kcfg:248
+#: kile.kcfg:247
 #, kde-format
 msgid "Filename is relative to a path given in graphicspath command."
 msgstr "सञ्चिकानाम graphicspath आदेशे दत्तस्य मार्गस्य सापेक्षम् अस्ति ।"
 
 #. i18n: ectx: label, entry (igFigure), group (IncludeGraphics)
-#: kile.kcfg:252
+#: kile.kcfg:251
 #, kde-format
 msgid "Embed the graphics in a figure environment."
 msgstr "चित्राणि आकृतिवातावरणे एम्बेड् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igTop), group (IncludeGraphics)
-#: kile.kcfg:256
+#: kile.kcfg:255
 #, kde-format
 msgid "Set preferred figure position to top of page."
 msgstr "पृष्ठस्य उपरि प्राधान्यं आकृतिस्थानं सेट् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igBottom), group (IncludeGraphics)
-#: kile.kcfg:260
+#: kile.kcfg:259
 #, kde-format
 msgid "Set preferred figure position to bottom of page."
 msgstr "पृष्ठस्य अधः प्राधान्यं आकृतिस्थानं सेट् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igHere), group (IncludeGraphics)
-#: kile.kcfg:264
+#: kile.kcfg:263
 #, kde-format
 msgid "Set preferred figure position to \"exactly here\" on page."
 msgstr "पृष्ठे \"समीचीनतया अत्र\" इति प्राधान्यं आकृतिस्थानं सेट् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igPage), group (IncludeGraphics)
-#: kile.kcfg:268
+#: kile.kcfg:267
 #, kde-format
 msgid "Set preferred figure position to be on separate page."
 msgstr "प्राधान्यं आकृतिस्थानं पृथक् पृष्ठे भवितुं सेट् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igForce), group (IncludeGraphics)
-#: kile.kcfg:272
+#: kile.kcfg:271
 #, kde-format
 msgid "Force figure position."
 msgstr "बल आकृति स्थिति।"
 
 #. i18n: ectx: label, entry (igWrapFigure), group (IncludeGraphics)
-#: kile.kcfg:276
+#: kile.kcfg:275
 #, kde-format
 msgid "Enable the wrapfigure environment."
 msgstr "wrapfiguur वातावरणं सक्षमं कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igWrapRight), group (IncludeGraphics)
-#: kile.kcfg:280
+#: kile.kcfg:279
 #, kde-format
 msgid "Set preferred wrapfigure position to the right of text."
 msgstr "पाठस्य दक्षिणभागे प्राधान्यं wrapfigure स्थानं सेट् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igWrapLeft), group (IncludeGraphics)
-#: kile.kcfg:284
+#: kile.kcfg:283
 #, kde-format
 msgid "Set preferred wrapfigure position to the left of text."
 msgstr "पाठस्य वामभागे प्राधान्यं wrapfigure स्थानं सेट् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igWrapInside), group (IncludeGraphics)
-#: kile.kcfg:288
+#: kile.kcfg:287
 #, kde-format
 msgid "Set preferred wrapfigure position to the inside of the page."
 msgstr "पृष्ठस्य अन्तः प्राधान्यं wrapfigure स्थानं सेट् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igWrapOutside), group (IncludeGraphics)
-#: kile.kcfg:292
+#: kile.kcfg:291
 #, kde-format
 msgid "Set preferred wrapfigure position to the outside of the page."
 msgstr "पृष्ठस्य बहिः प्राधान्यं wrapfigure स्थानं सेट् कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (igWrapFloat), group (IncludeGraphics)
-#: kile.kcfg:296
+#: kile.kcfg:295
 #, kde-format
 msgid "Allow wrapped figures to float."
 msgstr "वेष्टितानि आकृतयः प्लवितुं ददतु।"
 
 #. i18n: ectx: label, entry (imagemagick), group (IncludeGraphics)
-#: kile.kcfg:300
+#: kile.kcfg:299
 #, kde-format
 msgid "Whether ImageMagick is installed."
 msgstr "ImageMagick संस्थापितम् अस्ति वा।"
 
 #. i18n: ectx: label, entry (boundingbox), group (IncludeGraphics)
-#: kile.kcfg:304
+#: kile.kcfg:303
 #, kde-format
 msgid "Try to determine the bounding box from the picture."
 msgstr "चित्रात् सीमापेटिकां निर्धारयितुं प्रयतध्वम् ।"
 
 #. i18n: ectx: label, entry (resolution), group (IncludeGraphics)
-#: kile.kcfg:308
+#: kile.kcfg:307
 #, kde-format
 msgid "The default image resolution."
 msgstr "पूर्वनिर्धारितं चित्रसंकल्पः ।"
 
 #. i18n: ectx: label, entry (kilerefs), group (Help)
-#: kile.kcfg:314
+#: kile.kcfg:313
 #, kde-format
 msgid "Use the Kile LaTeX reference for the contextual help."
 msgstr "सन्दर्भसहायार्थं Kile LaTeX सन्दर्भस्य उपयोगं कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (latex2erefs), group (Help)
-#: kile.kcfg:318
+#: kile.kcfg:317
 #, kde-format
 msgid "Use the system's TexLive LaTeX2e reference for the contextual help."
 msgstr "सन्दर्भसहायार्थं प्रणाल्याः TexLive LaTeX2e सन्दर्भस्य उपयोगं कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (Restore), group (Files)
-#: kile.kcfg:324
+#: kile.kcfg:323
 #, kde-format
 msgid "Reopen files and projects on startup."
 msgstr "स्टार्टअप इत्यत्र सञ्चिकाः परियोजनाश्च पुनः उद्घाटयन्तु ।"
 
 #. i18n: ectx: label, entry (CleanUpAfterClose), group (Files)
-#: kile.kcfg:328
+#: kile.kcfg:327
 #, kde-format
 msgid "Automatically clean-up files after close."
 msgstr "बन्दस्य अनन्तरं स्वयमेव सञ्चिकाः स्वच्छं कुर्वन्तु।"
 
 #. i18n: ectx: label, entry (CleanUpFileExtensions), group (Files)
-#: kile.kcfg:332
+#: kile.kcfg:331
 #, kde-format
 msgid "The file extensions to clean on exit."
 msgstr "निर्गमनसमये स्वच्छं कर्तुं सञ्चिकाविस्ताराः ।"
 
 #. i18n: ectx: label, entry (showLaTeXFilesOnly), group (Files)
-#: kile.kcfg:344
+#: kile.kcfg:343
 #, kde-format
 msgid "Only show LaTeX files in the file browser widget"
 msgstr "केवलं सञ्चिकाब्राउजर् विजेट् मध्ये LaTeX सञ्चिकाः दर्शयन्तु"
 
 #. i18n: ectx: label, entry (Author), group (User)
-#: kile.kcfg:354
+#: kile.kcfg:353
 #, kde-format
 msgid "The Author template variable."
 msgstr "Author टेम्पलेट चरः ।"
 
 #. i18n: ectx: label, entry (DocumentClassOptions), group (User)
-#: kile.kcfg:358
+#: kile.kcfg:357
 #, kde-format
 msgid "The Documentclass template variable."
 msgstr "Documentclass टेम्पलेट् चरः ।"
 
 #. i18n: ectx: label, entry (TemplateEncoding), group (User)
-#: kile.kcfg:362
+#: kile.kcfg:361
 #, kde-format
 msgid "The Input encoding template variable."
 msgstr "Input एन्कोडिंग् टेम्पलेट् चरः ।"
 
 #. i18n: ectx: label, entry (DefaultProjectLocation), group (User)
-#: kile.kcfg:366
+#: kile.kcfg:365
 #, kde-format
 msgid "The default location where the projects must be created."
 msgstr "पूर्वनिर्धारितं स्थानं यत्र परियोजनानि निर्मातव्यानि।"
 
 #. i18n: ectx: label, entry (SyncConsoleDirWithTabs), group (User)
-#: kile.kcfg:372
+#: kile.kcfg:371
 #, kde-format
 msgid ""
 "Whether the current directory shown in the console is kept synchronized with "
@@ -6973,91 +6973,91 @@ msgid ""
 msgstr "कन्सोल् मध्ये दर्शिता वर्तमाननिर्देशिका मुक्तट्याब्भिः सह समन्वयिता भवति वा"
 
 #. i18n: ectx: label, entry (WatchFileForDocumentViewer), group (User)
-#: kile.kcfg:376
+#: kile.kcfg:375
 #, kde-format
 msgid "Whether the watch-file mode is enabled for the document viewer"
 msgstr "दस्तावेजदर्शकस्य कृते watch-file मोडः सक्षमः अस्ति वा"
 
 #. i18n: ectx: label, entry (ShowFullPathInWindowTitle), group (User)
-#: kile.kcfg:380
+#: kile.kcfg:379
 #, kde-format
 msgid "Whether to show the full path of file names in the window title."
 msgstr "विण्डो शीर्षके सञ्चिकानामानां पूर्णमार्गं दर्शयितव्यम् वा ।"
 
 #. i18n: ectx: label, entry (dvipng), group (QuickPreview)
-#: kile.kcfg:448
+#: kile.kcfg:447
 #, kde-format
 msgid "Whether Dvipng is installed."
 msgstr "Dvipng संस्थापितम् अस्ति वा।"
 
 #. i18n: ectx: label, entry (convert), group (QuickPreview)
-#: kile.kcfg:452
+#: kile.kcfg:451
 #, kde-format
 msgid "Whether Convert is installed."
 msgstr "Convert संस्थापितम् अस्ति वा।"
 
 #. i18n: ectx: label, entry (envPreviewInWidget), group (QuickPreview)
-#: kile.kcfg:460
+#: kile.kcfg:459
 #, kde-format
 msgid "Show preview of environments in bottom bar."
 msgstr "अधः पट्टिकायां वातावरणानां पूर्वावलोकनं दर्शयतु ।"
 
 #. i18n: ectx: label, entry (selPreviewInWidget), group (QuickPreview)
-#: kile.kcfg:464
+#: kile.kcfg:463
 #, kde-format
 msgid "Show preview of selected text in bottom bar."
 msgstr "चयनितपाठस्य पूर्वावलोकनं अधः पट्टिकायां दर्शयतु ।"
 
 #. i18n: ectx: label, entry (mathgroupPreviewInWidget), group (QuickPreview)
-#: kile.kcfg:468
+#: kile.kcfg:467
 #, kde-format
 msgid "Show preview of mathgroups in bottom bar."
 msgstr "अधः पट्टिकायां गणितसमूहानां पूर्वावलोकनं दर्शयतु ।"
 
 #. i18n: ectx: label, entry (envPreviewTool), group (QuickPreview)
-#: kile.kcfg:472
+#: kile.kcfg:471
 #, kde-format
 msgid "Conversion tool for preview of environments in bottom bar."
 msgstr "अधः पट्टिकायां वातावरणानां पूर्वावलोकनार्थं रूपान्तरणसाधनम् ।"
 
 #. i18n: ectx: label, entry (selPreviewTool), group (QuickPreview)
-#: kile.kcfg:476
+#: kile.kcfg:475
 #, kde-format
 msgid "Conversion tool for preview of selected text in bottom bar."
 msgstr "अधः पट्टिकायां चयनितपाठस्य पूर्वावलोकनार्थं रूपान्तरणसाधनम् ।"
 
 #. i18n: ectx: label, entry (mathgroupPreviewTool), group (QuickPreview)
-#: kile.kcfg:480
+#: kile.kcfg:479
 #, kde-format
 msgid "Conversion tool for preview of mathgroups in bottom bar."
 msgstr "अधः पट्टिकायां गणितसमूहानां पूर्वावलोकनार्थं रूपान्तरणसाधनम् ।"
 
 #. i18n: ectx: label, entry (previewPaneBackgroundColor), group (QuickPreview)
-#: kile.kcfg:484
+#: kile.kcfg:483
 #, kde-format
 msgid "The background color of the quick preview pane."
 msgstr "द्रुतपूर्वावलोकनफलकस्य पृष्ठभूमिवर्णः ।"
 
 #. i18n: ectx: label, entry (ScriptingEnabled), group (Scripting)
-#: kile.kcfg:564
+#: kile.kcfg:563
 #, kde-format
 msgid "Enable the scripting support."
 msgstr "स्क्रिप्टिङ्ग् समर्थनं सक्षमं कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (TimeLimitEnabled), group (Scripting)
-#: kile.kcfg:568
+#: kile.kcfg:567
 #, kde-format
 msgid "Set a time limit for the execution of scripts."
 msgstr "स्क्रिप्ट्-निष्पादनार्थं समयसीमा निर्धारयन्तु ।"
 
 #. i18n: ectx: label, entry (TimeLimit), group (Scripting)
-#: kile.kcfg:572
+#: kile.kcfg:571
 #, kde-format
 msgid "Time limit for the execution of scripts."
 msgstr "स्क्रिप्ट्-निष्पादनस्य समयसीमा ।"
 
 #. i18n: ectx: label, entry (ScriptNameColumnWidth), group (Scripting)
-#: kile.kcfg:576
+#: kile.kcfg:575
 #, kde-format
 msgid ""
 "Width of the column containing the script name in the scripts management "
@@ -7065,43 +7065,43 @@ msgid ""
 msgstr "स्क्रिप्ट् प्रबन्धन विजेट् मध्ये स्क्रिप्ट् नाम युक्तस्य स्तम्भस्य विस्तारः ।"
 
 #. i18n: ectx: label, entry (pdfWizardLastTask), group (PdfWizard)
-#: kile.kcfg:582
+#: kile.kcfg:581
 #, kde-format
 msgid "Last task used by the PdfWizard."
 msgstr "PdfWizard द्वारा प्रयुक्तं अन्तिमं कार्यं ।"
 
 #. i18n: ectx: label, entry (numSymbolsMFUS), group (MostUsedSymbols)
-#: kile.kcfg:588
+#: kile.kcfg:587
 #, kde-format
 msgid "Number of symbols to store in the Most Frequently Used Symbols view."
 msgstr "Most Frequently Used Symbols दृश्ये संग्रहीतुं चिह्नानां संख्या ।"
 
 #. i18n: ectx: label, entry (displayMFUS), group (MostUsedSymbols)
-#: kile.kcfg:592
+#: kile.kcfg:591
 #, kde-format
 msgid "Display the Most Frequently Used Symbols view."
 msgstr "सर्वाधिकं प्रयुक्तानि चिह्नानि दृश्यं प्रदर्शयन्तु ।"
 
 #. i18n: ectx: label, entry (clearMFUS), group (MostUsedSymbols)
-#: kile.kcfg:596
+#: kile.kcfg:595
 #, kde-format
 msgid "Clear the list of the most frequently used symbols whilst closing Kile."
 msgstr "किले बन्दं कुर्वन् सर्वाधिकं प्रयुक्तानां चिह्नानां सूचीं स्वच्छं कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (symbolViewUTF8), group (MostUsedSymbols)
-#: kile.kcfg:600
+#: kile.kcfg:599
 #, kde-format
 msgid "Should UTF-8 characters instead of commands be inserted"
 msgstr "आदेशानां स्थाने UTF-8 वर्णाः सम्मिलिताः भवेयुः वा"
 
 #. i18n: ectx: label, entry (userMenuFile), group (UserMenu)
-#: kile.kcfg:606
+#: kile.kcfg:605
 #, kde-format
 msgid "XML file for the user menu"
 msgstr "उपयोक्तृमेनू कृते XML सञ्चिका"
 
 #. i18n: ectx: label, entry (userMenuLocation), group (UserMenu)
-#: kile.kcfg:610
+#: kile.kcfg:609
 #, kde-format
 msgid ""
 "Use the main menubar (value 0) or the LaTeX menu (value 1) for the location "
@@ -7109,25 +7109,25 @@ msgid ""
 msgstr "उपयोक्तृमेनूस्थानस्य कृते मुख्यमेनूपट्टिका (मूल्यं 0) अथवा LaTeX मेनू (मूल्यं 1) उपयुज्यताम्"
 
 #. i18n: ectx: label, entry (livePreviewEnabled), group (LivePreview)
-#: kile.kcfg:616
+#: kile.kcfg:615
 #, kde-format
 msgid "Activate live preview functionality."
 msgstr "लाइव पूर्वावलोकन कार्यक्षमतां सक्रियं कुर्वन्तु।"
 
 #. i18n: ectx: label, entry (synchronizeCursorWithView), group (LivePreview)
-#: kile.kcfg:620
+#: kile.kcfg:619
 #, kde-format
 msgid "Synchronize the cursor position with the view."
 msgstr "कर्सरस्थानं दृश्येन सह समन्वययन्तु ।"
 
 #. i18n: ectx: label, entry (previewEnabledForFreshlyOpenedDocuments), group (LivePreview)
-#: kile.kcfg:624
+#: kile.kcfg:623
 #, kde-format
 msgid "Enable preview for freshly opened documents."
 msgstr "नवीनतया उद्घाटितानां दस्तावेजानां पूर्वावलोकनं सक्षमं कुर्वन्तु ।"
 
 #. i18n: ectx: label, entry (livePreviewCompilationDelay), group (LivePreview)
-#: kile.kcfg:628
+#: kile.kcfg:627
 #, kde-format
 msgid ""
 "Number of milliseconds after which the compilation is started when a change "
@@ -7135,13 +7135,13 @@ msgid ""
 msgstr "परिवर्तनं जातं यस्य अनन्तरं संकलनं आरभ्यते तस्य मिलीसेकेण्ड्-सङ्ख्या ।"
 
 #. i18n: ectx: label, entry (livePreviewCompileOnlyAfterSaving), group (LivePreview)
-#: kile.kcfg:632
+#: kile.kcfg:631
 #, kde-format
 msgid "Only compile documents after saving."
 msgstr "केवलं रक्षणानन्तरं दस्तावेजानां संकलनं कुर्वन्तु।"
 
 #. i18n: ectx: label, entry (livePreviewDefaultTool), group (LivePreview)
-#: kile.kcfg:636
+#: kile.kcfg:635
 #, kde-format
 msgid "default livepreview tool."
 msgstr "पूर्वनिर्धारितं livepreview साधनम्।"
@@ -7151,17 +7151,17 @@ msgstr "पूर्वनिर्धारितं livepreview साधन�
 msgid "&Label:"
 msgstr "&नामपत्र:"
 
-#: kiledocmanager.cpp:94
+#: kiledocmanager.cpp:93
 #, kde-format
 msgid "No editor component found. Please check your KDE installation."
 msgstr "सम्पादकघटकः न प्राप्तः । कृपया स्वस्य KDE संस्थापनं पश्यन्तु ।"
 
-#: kiledocmanager.cpp:95
+#: kiledocmanager.cpp:94
 #, kde-format
 msgid "No editor component found."
 msgstr "सम्पादकघटकः न प्राप्तः ।"
 
-#: kiledocmanager.cpp:146
+#: kiledocmanager.cpp:143
 #, kde-format
 msgid ""
 "The internal structure of Kile is corrupted (probably due to a bug in Kile). "
@@ -7173,7 +7173,7 @@ msgstr ""
 "मेन्यू तः Save All इति चित्वा Kile बन्दं कुर्वन्तु ।\n"
 "किले-दलः कस्यापि असुविधायाः कृते क्षमायाचनां करोति, दोष-रिपोर्ट्-प्रशंसनं च करिष्यति ।"
 
-#: kiledocmanager.cpp:524
+#: kiledocmanager.cpp:521
 #, kde-format
 msgid ""
 "The URL \"%1\" couldn't be opened.\n"
@@ -7184,57 +7184,57 @@ msgstr ""
 "\n"
 "%2"
 
-#: kiledocmanager.cpp:525 kiledocmanager.cpp:528
+#: kiledocmanager.cpp:522 kiledocmanager.cpp:525
 #, kde-format
 msgid "Cannot open URL"
 msgstr "URL उद्घाटयितुं न शक्यते"
 
-#: kiledocmanager.cpp:528
+#: kiledocmanager.cpp:525
 #, kde-format
 msgid "The URL \"%1\" couldn't be opened."
 msgstr "\"%1\" इति URL उद्घाटयितुं न शक्यते स्म ।"
 
-#: kiledocmanager.cpp:667
+#: kiledocmanager.cpp:664
 #, kde-format
 msgid "Could not find template: %1"
 msgstr "टेम्पलेट् न लब्धम्: %1"
 
-#: kiledocmanager.cpp:667
+#: kiledocmanager.cpp:664
 #, kde-format
 msgid "File Not Found"
 msgstr "सञ्चिका न प्राप्ता"
 
-#: kiledocmanager.cpp:727
+#: kiledocmanager.cpp:724
 #, kde-format
 msgid "Please save the file first."
 msgstr "कृपया प्रथमं सञ्चिकां रक्षन्तु ।"
 
-#: kiledocmanager.cpp:732
+#: kiledocmanager.cpp:729
 #, kde-format
 msgid "Open/create a document first."
 msgstr "प्रथमं दस्तावेजं उद्घाटयन्तु/निर्माणं कुर्वन्तु।"
 
-#: kiledocmanager.cpp:740
+#: kiledocmanager.cpp:737
 #, kde-format
 msgid "A template for this type of document cannot be created."
 msgstr "एतादृशस्य दस्तावेजस्य कृते टेम्पलेट् निर्मातुं न शक्यते ।"
 
-#: kiledocmanager.cpp:744
+#: kiledocmanager.cpp:741
 #, kde-format
 msgid "Create Template From Document"
 msgstr "दस्तावेजात् टेम्पलेट् रचयन्तु"
 
-#: kiledocmanager.cpp:750
+#: kiledocmanager.cpp:747
 #, kde-format
 msgid "Remove Template"
 msgstr "टेम्पलेट हटाएँ"
 
-#: kiledocmanager.cpp:817
+#: kiledocmanager.cpp:814
 #, kde-format
 msgid "Open Files"
 msgstr "सञ्चिकाः उद्घाटयन्तु"
 
-#: kiledocmanager.cpp:898
+#: kiledocmanager.cpp:895
 #, kde-format
 msgid ""
 "Kile encountered problems while saving the file %1. Do you have enough free "
@@ -7243,22 +7243,22 @@ msgstr ""
 "%1 सञ्चिकां रक्षन् Kile इत्यनेन समस्याः अभवन् । किं भवतः पर्याप्तं मुक्तं डिस्कस्थानं अवशिष्टम् "
 "अस्ति ?"
 
-#: kiledocmanager.cpp:899
+#: kiledocmanager.cpp:896
 #, kde-format
 msgid "Saving"
 msgstr "बचतम्"
 
-#: kiledocmanager.cpp:932
+#: kiledocmanager.cpp:929
 #, kde-format
 msgid "Any files (*)"
 msgstr "केचन सञ्चिकाः (*) ."
 
-#: kiledocmanager.cpp:934
+#: kiledocmanager.cpp:931
 #, kde-format
 msgid "Save Compiled Document As..."
 msgstr "संकलितं दस्तावेजं यथा रक्षन्तु..."
 
-#: kiledocmanager.cpp:959
+#: kiledocmanager.cpp:956
 #, kde-format
 msgid ""
 "The URL \"%1\" cannot be opened\n"
@@ -7267,34 +7267,34 @@ msgstr ""
 "\"%1\" इति URL उद्घाटयितुं न शक्यते\n"
 "यथा निर्देशिका अस्ति।"
 
-#: kiledocmanager.cpp:960
+#: kiledocmanager.cpp:957
 #, kde-format
 msgid "Cannot open directory"
 msgstr "निर्देशिकां उद्घाटयितुं न शक्यते"
 
-#: kiledocmanager.cpp:1078
+#: kiledocmanager.cpp:1075
 #, kde-format
 msgid "Save File"
 msgstr "सञ्चिकां रक्षतु"
 
-#: kiledocmanager.cpp:1114
+#: kiledocmanager.cpp:1111
 #, kde-format
 msgid ""
 "A file with the name \"%1\" exists already. Do you want to overwrite it?"
 msgstr ""
 "\"%1\" इति नाम्ना सञ्चिका पूर्वमेव विद्यते । किं भवन्तः तस्य अधिलेखनं कर्तुम् इच्छन्ति ?"
 
-#: kiledocmanager.cpp:1115
+#: kiledocmanager.cpp:1112
 #, kde-format
 msgid "Overwrite File?"
 msgstr "सञ्चिकां अधिलेखयतु?"
 
-#: kiledocmanager.cpp:1285
+#: kiledocmanager.cpp:1282
 #, kde-format
 msgid "Refresh Project Tree"
 msgstr "परियोजना वृक्षं ताजगीं कुर्वन्तु"
 
-#: kiledocmanager.cpp:1293
+#: kiledocmanager.cpp:1290
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7305,34 +7305,34 @@ msgstr ""
 "परियोजनायाः सह सम्बद्धं भवति यस्य कृते भवन्तः वृक्षं निर्मातुम् इच्छन्ति, ततः पुनः Refresh "
 "Project Tree इति चिनोतु ।"
 
-#: kiledocmanager.cpp:1293
+#: kiledocmanager.cpp:1290
 #, kde-format
 msgid "Could Not Refresh Project Tree"
 msgstr "परियोजनावृक्षं ताजगीं कर्तुं न शक्तवान्"
 
-#: kiledocmanager.cpp:1377 kiledocmanager.cpp:2136 kiledocmanager.cpp:2206
-#: kiledocmanager.cpp:2241
+#: kiledocmanager.cpp:1374 kiledocmanager.cpp:2144 kiledocmanager.cpp:2214
+#: kiledocmanager.cpp:2249
 #, kde-format
 msgid "Select Project"
 msgstr "Project इति चिनोतु"
 
-#: kiledocmanager.cpp:1402 kiledocmanager.cpp:1417 kiledocmanager.cpp:1424
+#: kiledocmanager.cpp:1399 kiledocmanager.cpp:1414 kiledocmanager.cpp:1421
 #, kde-format
 msgid "Add to Project"
 msgstr "परियोजनायां योजयतु"
 
-#: kiledocmanager.cpp:1416
+#: kiledocmanager.cpp:1413
 #, kde-format
 msgid "The file %1 is already member of the project %2"
 msgstr "%1 सञ्चिका पूर्वमेव %2 परियोजनायाः सदस्या अस्ति"
 
-#: kiledocmanager.cpp:1423
+#: kiledocmanager.cpp:1420
 #, kde-format
 msgid ""
 "The file %1 can not be added because it does not exist or is not readable"
 msgstr "%1 इति सञ्चिका नास्ति अथवा पठनीया नास्ति इति कारणेन योजयितुं न शक्यते"
 
-#: kiledocmanager.cpp:1442
+#: kiledocmanager.cpp:1439
 #, kde-format
 msgid ""
 "This file is the project file, which holds all the information about your "
@@ -7341,12 +7341,12 @@ msgstr ""
 "इयं सञ्चिका परियोजनासञ्चिका अस्ति, या भवतः परियोजनायाः विषये सर्वाणि सूचनानि धारयति "
 "।  तथा च परियोजनायाः निष्कासनं कर्तुं न शक्यते ।"
 
-#: kiledocmanager.cpp:1442
+#: kiledocmanager.cpp:1439
 #, kde-format
 msgid "Cannot Remove File From Project"
 msgstr "परियोजनातः सञ्चिकां निष्कासयितुं न शक्यते"
 
-#: kiledocmanager.cpp:1510
+#: kiledocmanager.cpp:1516
 #, kde-format
 msgid ""
 "<p>The project \"%1\" is already open.</p><p>If you wanted to reload the "
@@ -7355,12 +7355,12 @@ msgstr ""
 "<p>&quot;%1&quot; इति परियोजना पूर्वमेव उद्घाटिता अस्ति ।</p><p> यदि भवान् "
 "परियोजनां पुनः लोड् कर्तुम् इच्छति तर्हि परियोजनां पुनः उद्घाटयितुं पूर्वं पिधातु ।</p>"
 
-#: kiledocmanager.cpp:1512
+#: kiledocmanager.cpp:1518
 #, kde-format
 msgid "Project Already Open"
 msgstr "परियोजना पूर्वमेव उद्घाटिता अस्ति"
 
-#: kiledocmanager.cpp:1523
+#: kiledocmanager.cpp:1529
 #, kde-format
 msgid ""
 "<p>The project file for the project \"%1\" does not exist or it is not "
@@ -7370,12 +7370,12 @@ msgstr ""
 "<p>&quot;%1&quot; परियोजनायाः परियोजनासञ्चिका नास्ति अथवा पठनीया नास्ति ।</"
 "p><p> किं भवान् एतत् परियोजनां अद्यतनप्रकल्पसूचिकातः हर्तुं इच्छति?</p>"
 
-#: kiledocmanager.cpp:1526
+#: kiledocmanager.cpp:1532
 #, kde-format
 msgid "Could Not Open Project"
 msgstr "परियोजनां उद्घाटयितुं न शक्तवान्"
 
-#: kiledocmanager.cpp:1544
+#: kiledocmanager.cpp:1550
 #, kde-format
 msgid ""
 "<p>The file \"%1\" cannot be opened as it does not appear to be a project "
@@ -7384,12 +7384,12 @@ msgstr ""
 "<p>&quot;%1&quot; इति सञ्चिका परियोजनासञ्चिकारूपेण न दृश्यते इति कारणतः उद्घाटयितुं न "
 "शक्यते ।</p>"
 
-#: kiledocmanager.cpp:1546
+#: kiledocmanager.cpp:1552
 #, kde-format
 msgid "Impossible to Open Project File"
 msgstr "परियोजनासञ्चिकां उद्घाटयितुं असम्भवम्"
 
-#: kiledocmanager.cpp:1556
+#: kiledocmanager.cpp:1562
 #, kde-format
 msgid ""
 "<p>The project \"%1\" cannot be opened as it was created <br/>by a newer "
@@ -7398,12 +7398,12 @@ msgstr ""
 "<p>&quot;%1&quot; परियोजना यथा निर्मितवती तथा उद्घाटयितुं न शक्यते<br/> किले इत्यस्य "
 "नूतनतरसंस्करणेन ।</p>"
 
-#: kiledocmanager.cpp:1558
+#: kiledocmanager.cpp:1564
 #, kde-format
 msgid "Impossible to Open Project"
 msgstr "परियोजनां उद्घाटयितुं असम्भवम्"
 
-#: kiledocmanager.cpp:1568
+#: kiledocmanager.cpp:1574
 #, kde-format
 msgid ""
 "<p>The project file \"%1\" was created by a previous version of Kile.<br/>It "
@@ -7413,12 +7413,12 @@ msgstr ""
 "<p>परियोजनासञ्चिका &quot;%1&quot; Kile इत्यस्य पूर्वसंस्करणेन निर्मितवती ।<br/> तस्य "
 "उद्घाटनात् पूर्वं अद्यतनीकरणीयम् ।</p><p> किं भवन्तः तत् अद्यतनं कर्तुम् इच्छन्ति ?</p>"
 
-#: kiledocmanager.cpp:1571
+#: kiledocmanager.cpp:1577
 #, kde-format
 msgid "Project File Needs to be Updated"
 msgstr "परियोजनासञ्चिका अद्यतनीकरणस्य आवश्यकता अस्ति"
 
-#: kiledocmanager.cpp:1578
+#: kiledocmanager.cpp:1584
 #, kde-format
 msgid ""
 "<p>The project file \"%1\" could be not updated.</p><p>Do you want to remove "
@@ -7427,22 +7427,22 @@ msgstr ""
 "<p>परियोजनासञ्चिका &quot;%1&quot; अद्यतनं कर्तुं न शक्यते ।</p><p> किं भवान् एतत् "
 "परियोजनां अद्यतनप्रकल्पसूचिकातः हर्तुं इच्छति?</p>"
 
-#: kiledocmanager.cpp:1580
+#: kiledocmanager.cpp:1586
 #, kde-format
 msgid "Could Not Update Project File"
 msgstr "परियोजनासञ्चिकां अद्यतनीकर्तुं न शक्तवान्"
 
-#: kiledocmanager.cpp:1680
+#: kiledocmanager.cpp:1686
 #, kde-format
 msgid "Open Project"
 msgstr "Open Project इति परियोजना"
 
-#: kiledocmanager.cpp:1699
+#: kiledocmanager.cpp:1705
 #, kde-format
 msgid "Save Project"
 msgstr "परियोजना रक्षतु"
 
-#: kiledocmanager.cpp:1749
+#: kiledocmanager.cpp:1755
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7453,27 +7453,27 @@ msgstr ""
 "भवन्तः रक्षितुम् इच्छन्ति परियोजनायाः सह सम्बद्धं भवति, ततः पुनः परियोजनां रक्षन्तु इति "
 "चिनोतु ।"
 
-#: kiledocmanager.cpp:1749
+#: kiledocmanager.cpp:1755
 #, kde-format
 msgid "Could Determine Active Project"
 msgstr "सक्रिय परियोजना निर्धारयितुं शक्नोति स्म"
 
-#: kiledocmanager.cpp:1770
+#: kiledocmanager.cpp:1776
 #, kde-format
 msgid "Add Files to Project"
 msgstr "Project मध्ये Files योजयन्तु"
 
-#: kiledocmanager.cpp:1783
+#: kiledocmanager.cpp:1789
 #, kde-format
 msgid "Add Files"
 msgstr "सञ्चिकाः योजयन्तु"
 
-#: kiledocmanager.cpp:1786
+#: kiledocmanager.cpp:1792
 #, kde-format
 msgid "Add"
 msgstr "संयोजयति"
 
-#: kiledocmanager.cpp:1801
+#: kiledocmanager.cpp:1807
 #, kde-format
 msgid ""
 "There are no projects opened. Please open the project you want to add files "
@@ -7482,17 +7482,17 @@ msgstr ""
 "परियोजनाः उद्घाटिताः न सन्ति। कृपया यस्मिन् परियोजनायां भवन्तः सञ्चिकाः योजयितुम् "
 "इच्छन्ति तत् उद्घाटयन्तु, ततः पुनः Add Files इति चिनोतु ।"
 
-#: kiledocmanager.cpp:1801 kiledocmanager.cpp:1836
+#: kiledocmanager.cpp:1807 kiledocmanager.cpp:1842
 #, kde-format
 msgid "Could Not Determine Active Project"
 msgstr "सक्रिय परियोजना निर्धारयितुं न शक्तवान्"
 
-#: kiledocmanager.cpp:1827
+#: kiledocmanager.cpp:1833
 #, kde-format
 msgid "Project Options For"
 msgstr "परियोजना विकल्पाः For"
 
-#: kiledocmanager.cpp:1836
+#: kiledocmanager.cpp:1842
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7503,12 +7503,12 @@ msgstr ""
 "भवन्तः परिवर्तनं कर्तुम् इच्छन्ति तस्य परियोजनायाः सह सम्बद्धं भवति, ततः पुनः परियोजना "
 "विकल्पान् चिनोतु ।"
 
-#: kiledocmanager.cpp:1862
+#: kiledocmanager.cpp:1868
 #, kde-format
 msgid "Close Project"
 msgstr "परियोजनां बन्दं कुर्वन्तु"
 
-#: kiledocmanager.cpp:1913
+#: kiledocmanager.cpp:1919
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7519,77 +7519,77 @@ msgstr ""
 "भवन्तः बन्दं कर्तुम् इच्छन्ति परियोजनायाः सह सम्बद्धं भवति, ततः पुनः Close Project इति "
 "चिनोतु ।"
 
-#: kiledocmanager.cpp:1913
+#: kiledocmanager.cpp:1919
 #, kde-format
 msgid "Could Not Close Project"
 msgstr "परियोजनां बन्दं कर्तुं न शक्तवान्"
 
-#: kiledocmanager.cpp:1968
+#: kiledocmanager.cpp:1974
 #, kde-format
 msgid "Nothing to clean for %1"
 msgstr "%1 कृते शोधनार्थं किमपि नास्ति"
 
-#: kiledocmanager.cpp:1978
+#: kiledocmanager.cpp:1984
 #, kde-format
 msgid "Cleaning %1: %2"
 msgstr "%1: %2 इत्यस्य सफाई"
 
-#: kiledocmanager.cpp:2051
+#: kiledocmanager.cpp:2057
 #, kde-format
 msgid "Switch Project"
 msgstr "स्विच परियोजना"
 
-#: kiledocmanager.cpp:2107
+#: kiledocmanager.cpp:2113
 #, kde-format
 msgid "Select Files to Remove"
 msgstr "Files to Remove इति चिनोतु"
 
-#: kiledocmanager.cpp:2118 kiledocmanager.cpp:2121
+#: kiledocmanager.cpp:2126 kiledocmanager.cpp:2129
 #, kde-format
 msgid "Show Project Files"
 msgstr "परियोजनासञ्चिकाः दर्शयन्तु"
 
-#: kiledocmanager.cpp:2118 kiledocmanager.cpp:2164
+#: kiledocmanager.cpp:2126 kiledocmanager.cpp:2172
 #, kde-format
 msgid "project configuration file"
 msgstr "परियोजना विन्याससञ्चिका"
 
-#: kiledocmanager.cpp:2121 kiledocmanager.cpp:2167
+#: kiledocmanager.cpp:2129 kiledocmanager.cpp:2175
 #, kde-format
 msgid "graphics file"
 msgstr "ग्राफिक्स सञ्चिका"
 
-#: kiledocmanager.cpp:2164 kiledocmanager.cpp:2167
+#: kiledocmanager.cpp:2172 kiledocmanager.cpp:2175
 #, kde-format
 msgid "Open All Project Files"
 msgstr "सर्वाणि परियोजनासञ्चिकाः उद्घाटयन्तु"
 
-#: kiledocmanager.cpp:2199
+#: kiledocmanager.cpp:2207
 #, kde-format
 msgid "not opened: %1 (%2)"
 msgstr "न उद्घाटितम्: %1 (%2)"
 
-#: kiledocmanager.cpp:2222 kiledocmanager.cpp:2257
+#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2265
 #, kde-format
 msgid "Project Files"
 msgstr "परियोजना सञ्चिकाः"
 
-#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2267
+#: kiledocmanager.cpp:2238 kiledocmanager.cpp:2275
 #, kde-format
 msgid "Could not determine the selected file."
 msgstr "चयनितसञ्चिकां निर्धारयितुं न शक्तवान् ।"
 
-#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2267
+#: kiledocmanager.cpp:2238 kiledocmanager.cpp:2275
 #, kde-format
 msgid "Project Error"
 msgstr "परियोजना त्रुटि"
 
-#: kiledocmanager.cpp:2334
+#: kiledocmanager.cpp:2342
 #, kde-format
 msgid "Opening Project..."
 msgstr "परियोजना उद्घाटनम्..."
 
-#: kiledocmanager.cpp:2337
+#: kiledocmanager.cpp:2345
 #, kde-format
 msgid "Scanning project files..."
 msgstr "परियोजनासञ्चिकानां स्कैनिङ्गं..."
@@ -9361,247 +9361,247 @@ msgstr "प्रत्येकस्य विभागस्य ग्रन�
 msgid "Print List of Shorthands"
 msgstr "आशुलिपिनां सूचीं मुद्रयन्तु"
 
-#: kilestdactions.cpp:597
+#: kilestdactions.cpp:594
 #, kde-format
 msgid "ALT.... : you have the choice between these two fields\n"
 msgstr "ALT.... : एतयोः क्षेत्रयोः मध्ये भवतः विकल्पः अस्ति\n"
 
-#: kilestdactions.cpp:598
+#: kilestdactions.cpp:595
 #, kde-format
 msgid "OPT.... : optional fields (use the 'Clean' command to remove them)"
 msgstr "OPT.... : वैकल्पिकक्षेत्राणि (तानि निष्कासयितुं 'Clean' आदेशस्य उपयोगं कुर्वन्तु)"
 
-#: kilestdactions.cpp:599
+#: kilestdactions.cpp:596
 #, kde-format
 msgid "Bib fields - %1\n"
 msgstr "बिब् क्षेत्राणि - %1\n"
 
-#: kilestdactions.cpp:614
+#: kilestdactions.cpp:611
 #, kde-format
 msgid "\\mathrm{}"
 msgstr "\\मथर्म्{}"
 
-#: kilestdactions.cpp:616
+#: kilestdactions.cpp:613
 #, kde-format
 msgid "\\mathit{}"
 msgstr "\\मथित्{}"
 
-#: kilestdactions.cpp:618
+#: kilestdactions.cpp:615
 #, kde-format
 msgid "\\mathbf{}"
 msgstr "\\mathbf{} इति ।"
 
-#: kilestdactions.cpp:620
+#: kilestdactions.cpp:617
 #, kde-format
 msgid "\\mathsf{}"
 msgstr "\\mathsf{} इति ।"
 
-#: kilestdactions.cpp:622
+#: kilestdactions.cpp:619
 #, kde-format
 msgid "\\mathtt{}"
 msgstr "\\मथत्त{}"
 
-#: kilestdactions.cpp:624
+#: kilestdactions.cpp:621
 #, kde-format
 msgid "\\mathcal{}"
 msgstr "\\मथकल{}"
 
-#: kilestdactions.cpp:626
+#: kilestdactions.cpp:623
 #, kde-format
 msgid "\\mathbb{}"
 msgstr "\\मथब्ब{}"
 
-#: kilestdactions.cpp:628
+#: kilestdactions.cpp:625
 #, kde-format
 msgid "\\mathfrak{}"
 msgstr "\\मथफ्रक्{}"
 
-#: kilestdactions.cpp:631
+#: kilestdactions.cpp:628
 #, kde-format
 msgid "\\acute{}"
 msgstr "\\न्यून{}"
 
-#: kilestdactions.cpp:634
+#: kilestdactions.cpp:631
 #, kde-format
 msgid "\\grave{}"
 msgstr "\\गंभीर{}"
 
-#: kilestdactions.cpp:637
+#: kilestdactions.cpp:634
 #, kde-format
 msgid "\\tilde{}"
 msgstr "\\तिलदे{}"
 
-#: kilestdactions.cpp:640
+#: kilestdactions.cpp:637
 #, kde-format
 msgid "\\bar{}"
 msgstr "\\प्रच्छेद{}"
 
-#: kilestdactions.cpp:643
+#: kilestdactions.cpp:640
 #, kde-format
 msgid "\\vec{}"
 msgstr "\\वस्तु{}"
 
-#: kilestdactions.cpp:646
+#: kilestdactions.cpp:643
 #, kde-format
 msgid "\\hat{}"
 msgstr "\\वा{}"
 
-#: kilestdactions.cpp:649
+#: kilestdactions.cpp:646
 #, kde-format
 msgid "\\check{}"
 msgstr "\\अनुशीलय{}"
 
-#: kilestdactions.cpp:652
+#: kilestdactions.cpp:649
 #, kde-format
 msgid "\\breve{}"
 msgstr "\\साक्षिप्तं{}"
 
-#: kilestdactions.cpp:655
+#: kilestdactions.cpp:652
 #, kde-format
 msgid "\\dot{}"
 msgstr "\\बिन्दु{}"
 
-#: kilestdactions.cpp:658
+#: kilestdactions.cpp:655
 #, kde-format
 msgid "\\ddot{}"
 msgstr "\\बिन्दु{}"
 
-#: kilestdactions.cpp:662
+#: kilestdactions.cpp:659
 #, kde-format
 msgid "Small Space"
 msgstr "लघु अन्तरिक्ष"
 
-#: kilestdactions.cpp:665
+#: kilestdactions.cpp:662
 #, kde-format
 msgid "Medium Space"
 msgstr "मध्यम अन्तरिक्ष"
 
-#: kilestdactions.cpp:668
+#: kilestdactions.cpp:665
 #, kde-format
 msgid "Large Space"
 msgstr "बृहत् अन्तरिक्षम्"
 
-#: kilestdactions.cpp:671
+#: kilestdactions.cpp:668
 #, kde-format
 msgid "\\quad"
 msgstr "\\quad"
 
-#: kilestdactions.cpp:674
+#: kilestdactions.cpp:671
 #, kde-format
 msgid "\\qquad"
 msgstr "\\qquad"
 
-#: kilestdactions.cpp:678
+#: kilestdactions.cpp:675
 #, kde-format
 msgid "Math Mode - $...$"
 msgstr "गणित मोड - $...$"
 
-#: kilestdactions.cpp:678 kilestdactions.cpp:681
+#: kilestdactions.cpp:675 kilestdactions.cpp:678
 #, kde-format
 msgid "Math Mode"
 msgstr "गणित मोड"
 
-#: kilestdactions.cpp:681
+#: kilestdactions.cpp:678
 #, kde-format
 msgid "Math Mode - \\(...\\)"
 msgstr "गणित मोड - \\(...\\)"
 
-#: kilestdactions.cpp:684
+#: kilestdactions.cpp:681
 #, kde-format
 msgid "Displaymath Mode - \\[...\\]"
 msgstr "प्रदर्शनमाथ मोड - \\[...\\]"
 
-#: kilestdactions.cpp:684
+#: kilestdactions.cpp:681
 #, kde-format
 msgid "Displaymath Mode"
 msgstr "प्रदर्शनमैथ मोड"
 
-#: kilestdactions.cpp:687
+#: kilestdactions.cpp:684
 #, kde-format
 msgid "Equation - \\begin{equation}"
 msgstr "समीकरण - \\begin{equation}"
 
-#: kilestdactions.cpp:687
+#: kilestdactions.cpp:684
 #, kde-format
 msgid "Equation"
 msgstr "समीकरणम्"
 
-#: kilestdactions.cpp:690
+#: kilestdactions.cpp:687
 #, kde-format
 msgid "Subscript - _{}"
 msgstr "उपलिपिः - _{}"
 
-#: kilestdactions.cpp:690
+#: kilestdactions.cpp:687
 #, kde-format
 msgid "Subscript"
 msgstr "उपलिपिः"
 
-#: kilestdactions.cpp:693
+#: kilestdactions.cpp:690
 #, kde-format
 msgid "Superscript - ^{}"
 msgstr "अधिलिपि - ^{}"
 
-#: kilestdactions.cpp:693
+#: kilestdactions.cpp:690
 #, kde-format
 msgid "Superscript"
 msgstr "अधिलिपि"
 
-#: kilestdactions.cpp:696
+#: kilestdactions.cpp:693
 #, kde-format
 msgid "Normal Fraction - \\frac{}{}"
 msgstr "सामान्य अंश - \\frac{}{}"
 
-#: kilestdactions.cpp:696
+#: kilestdactions.cpp:693
 #, kde-format
 msgid "Normal Fraction"
 msgstr "सामान्य अंश"
 
-#: kilestdactions.cpp:699
+#: kilestdactions.cpp:696
 #, kde-format
 msgid "Displaystyle Fraction - \\dfrac{}{}"
 msgstr "प्रदर्शनशैली अंश - \\dfrac{}{}"
 
-#: kilestdactions.cpp:699
+#: kilestdactions.cpp:696
 #, kde-format
 msgid "Displaystyle Fraction"
 msgstr "प्रदर्शनशैली अंशः"
 
-#: kilestdactions.cpp:702
+#: kilestdactions.cpp:699
 #, kde-format
 msgid "Textstyle Fraction - \\tfrac{}{}"
 msgstr "पाठशैली अंश - \\tfrac{}{}"
 
-#: kilestdactions.cpp:702
+#: kilestdactions.cpp:699
 #, kde-format
 msgid "Textstyle Fraction"
 msgstr "पाठशैली अंश"
 
-#: kilestdactions.cpp:705
+#: kilestdactions.cpp:702
 #, kde-format
 msgid "Square Root - \\sqrt{}"
 msgstr "वर्गमूल - \\sqrt{}"
 
-#: kilestdactions.cpp:705
+#: kilestdactions.cpp:702
 #, kde-format
 msgid "Square Root"
 msgstr "वर्गमूलम्"
 
-#: kilestdactions.cpp:708
+#: kilestdactions.cpp:705
 #, kde-format
 msgid "\\left"
 msgstr "\\वामः"
 
-#: kilestdactions.cpp:711
+#: kilestdactions.cpp:708
 #, kde-format
 msgid "\\right"
 msgstr "\\दक्षिणः"
 
-#: kilestdactions.cpp:714
+#: kilestdactions.cpp:711
 #, kde-format
 msgid "Array - \\begin{array}"
 msgstr "सरणी - \\begin{array}"
 
-#: kilestdactions.cpp:717
+#: kilestdactions.cpp:714
 #, kde-format
 msgid ""
 "\\begin{array}{col1col2...coln}\n"
@@ -9624,619 +9624,619 @@ msgstr ""
 "     ल -- फ्लश वामस्य कृते \n"
 "     र -- फ्लश राइट् कृते\n"
 
-#: kilestdactions.cpp:720
+#: kilestdactions.cpp:717
 #, kde-format
 msgid "Left Delimiter"
 msgstr "वामपरिसीमकः"
 
-#: kilestdactions.cpp:722
+#: kilestdactions.cpp:719
 #, kde-format
 msgid "left ("
 msgstr "वामः ("
 
-#: kilestdactions.cpp:725
+#: kilestdactions.cpp:722
 #, kde-format
 msgid "left ["
 msgstr "वामः ["
 
-#: kilestdactions.cpp:728
+#: kilestdactions.cpp:725
 #, kde-format
 msgid "left {"
 msgstr "वामः {"
 
-#: kilestdactions.cpp:731
+#: kilestdactions.cpp:728
 #, kde-format
 msgid "left &lt;"
 msgstr "वामम् &lt;"
 
-#: kilestdactions.cpp:735
+#: kilestdactions.cpp:732
 #, kde-format
 msgid "left )"
 msgstr "वामः )"
 
-#: kilestdactions.cpp:738
+#: kilestdactions.cpp:735
 #, kde-format
 msgid "left ]"
 msgstr "वामः ]"
 
-#: kilestdactions.cpp:741
+#: kilestdactions.cpp:738
 #, kde-format
 msgid "left }"
 msgstr "वामः }"
 
-#: kilestdactions.cpp:744
+#: kilestdactions.cpp:741
 #, kde-format
 msgid "left &gt;"
 msgstr "वामम् &gt;"
 
-#: kilestdactions.cpp:748
+#: kilestdactions.cpp:745
 #, kde-format
 msgid "left ."
 msgstr "वामः ।"
 
-#: kilestdactions.cpp:752
+#: kilestdactions.cpp:749
 #, kde-format
 msgid "Right Delimiter"
 msgstr "सही सीमांकक"
 
-#: kilestdactions.cpp:754
+#: kilestdactions.cpp:751
 #, kde-format
 msgid "right )"
 msgstr "दक्षिणः )"
 
-#: kilestdactions.cpp:757
+#: kilestdactions.cpp:754
 #, kde-format
 msgid "right ]"
 msgstr "दक्षिणः ]"
 
-#: kilestdactions.cpp:760
+#: kilestdactions.cpp:757
 #, kde-format
 msgid "right }"
 msgstr "दक्षिणः }"
 
-#: kilestdactions.cpp:763
+#: kilestdactions.cpp:760
 #, kde-format
 msgid "right &gt;"
 msgstr "सम्यक् &gt;"
 
-#: kilestdactions.cpp:767
+#: kilestdactions.cpp:764
 #, kde-format
 msgid "right ("
 msgstr "दक्षिणः ("
 
-#: kilestdactions.cpp:770
+#: kilestdactions.cpp:767
 #, kde-format
 msgid "right ["
 msgstr "दक्षिणः ["
 
-#: kilestdactions.cpp:773
+#: kilestdactions.cpp:770
 #, kde-format
 msgid "right {"
 msgstr "दक्षिणः {"
 
-#: kilestdactions.cpp:776
+#: kilestdactions.cpp:773
 #, kde-format
 msgid "right &lt;"
 msgstr "सम्यक् &lt;"
 
-#: kilestdactions.cpp:780
+#: kilestdactions.cpp:777
 #, kde-format
 msgid "right ."
 msgstr "दक्षिणः ।"
 
-#: kilestdactions.cpp:787
+#: kilestdactions.cpp:784
 #, kde-format
 msgid "Normal Binomial - \\binom{}{}"
 msgstr "सामान्य द्विपद - \\binom{}{}"
 
-#: kilestdactions.cpp:787
+#: kilestdactions.cpp:784
 #, kde-format
 msgid "Normal Binomial"
 msgstr "सामान्य द्विपद"
 
-#: kilestdactions.cpp:791
+#: kilestdactions.cpp:788
 #, kde-format
 msgid "Displaystyle Binomial - \\dbinom{}{}"
 msgstr "प्रदर्शनशैली द्विपद - \\dbinom{}{}"
 
-#: kilestdactions.cpp:791
+#: kilestdactions.cpp:788
 #, kde-format
 msgid "Displaystyle Binomial"
 msgstr "प्रदर्शनशैली द्विपद"
 
-#: kilestdactions.cpp:795
+#: kilestdactions.cpp:792
 #, kde-format
 msgid "Textstyle Binomial - \\tbinom{}{}"
 msgstr "पाठशैली द्विपद - \\tbinom{}{}"
 
-#: kilestdactions.cpp:795
+#: kilestdactions.cpp:792
 #, kde-format
 msgid "Textstyle Binomial"
 msgstr "पाठशैली द्विपदी"
 
-#: kilestdactions.cpp:799
+#: kilestdactions.cpp:796
 #, kde-format
 msgid "N-th Root - \\sqrt[]{}"
 msgstr "न-थ मूल - \\sqrt[]{}"
 
-#: kilestdactions.cpp:799
+#: kilestdactions.cpp:796
 #, kde-format
 msgid "N-th Root"
 msgstr "न-थ मूलम्"
 
-#: kilestdactions.cpp:803
+#: kilestdactions.cpp:800
 #, kde-format
 msgid "Left-Right () - \\left(..\\right)"
 msgstr "वाम-दक्षिण () - \\वाम(..\\दक्षिण)"
 
-#: kilestdactions.cpp:803
+#: kilestdactions.cpp:800
 #, kde-format
 msgid "Left-Right ()"
 msgstr "वाम-दक्षिण ()"
 
-#: kilestdactions.cpp:807
+#: kilestdactions.cpp:804
 #, kde-format
 msgid "Extendable Left Arrow - \\xleftarrow{}"
 msgstr "विस्तारणीयः वामबाणः - \\xleftarrow{}"
 
-#: kilestdactions.cpp:807
+#: kilestdactions.cpp:804
 #, kde-format
 msgid "Extendable Left Arrow"
 msgstr "विस्तारणीयः वामबाणः"
 
-#: kilestdactions.cpp:811
+#: kilestdactions.cpp:808
 #, kde-format
 msgid "Extendable Right Arrow - \\xrightarrow{}"
 msgstr "विस्तारयोग्य दक्षिण बाण - \\xrightarrow{}"
 
-#: kilestdactions.cpp:811
+#: kilestdactions.cpp:808
 #, kde-format
 msgid "Extendable Right Arrow"
 msgstr "विस्तारयोग्य दक्षिण बाण"
 
-#: kilestdactions.cpp:815
+#: kilestdactions.cpp:812
 #, kde-format
 msgid "Boxed Formula - \\boxed{}"
 msgstr "बक्सायुक्त सूत्र - \\boxed{}"
 
-#: kilestdactions.cpp:815
+#: kilestdactions.cpp:812
 #, kde-format
 msgid "Boxed Formula"
 msgstr "बक्सायुक्त सूत्र"
 
-#: kilestdactions.cpp:819
+#: kilestdactions.cpp:816
 #, kde-format
 msgid "bigl - \\bigl"
 msgstr "बिगल - \\बृहत्"
 
-#: kilestdactions.cpp:819
+#: kilestdactions.cpp:816
 #, kde-format
 msgid "bigl"
 msgstr "सहसा"
 
-#: kilestdactions.cpp:822
+#: kilestdactions.cpp:819
 #, kde-format
 msgid "Bigl - \\Bigl"
 msgstr "बिग्ल - \\बृहत्"
 
-#: kilestdactions.cpp:822
+#: kilestdactions.cpp:819
 #, kde-format
 msgid "Bigl"
 msgstr "विशालः"
 
-#: kilestdactions.cpp:825
+#: kilestdactions.cpp:822
 #, kde-format
 msgid "biggl - \\biggl"
 msgstr "बृहत् - \\बृहत्"
 
-#: kilestdactions.cpp:825
+#: kilestdactions.cpp:822
 #, kde-format
 msgid "biggl"
 msgstr "biggl"
 
-#: kilestdactions.cpp:828
+#: kilestdactions.cpp:825
 #, kde-format
 msgid "Biggl - \\Biggl"
 msgstr "बिग्ग्ल - \\बिग्ल्"
 
-#: kilestdactions.cpp:828
+#: kilestdactions.cpp:825
 #, kde-format
 msgid "Biggl"
 msgstr "बिग्ग्ल्"
 
-#: kilestdactions.cpp:832
+#: kilestdactions.cpp:829
 #, kde-format
 msgid "bigr - \\bigr"
 msgstr "बृहत् - \\बृहत्"
 
-#: kilestdactions.cpp:832
+#: kilestdactions.cpp:829
 #, kde-format
 msgid "bigr"
 msgstr "bigr"
 
-#: kilestdactions.cpp:835
+#: kilestdactions.cpp:832
 #, kde-format
 msgid "Bigr - \\Bigr"
 msgstr "बृहत् - \\बृहत्"
 
-#: kilestdactions.cpp:835
+#: kilestdactions.cpp:832
 #, kde-format
 msgid "Bigr"
 msgstr "बिगर्"
 
-#: kilestdactions.cpp:838
+#: kilestdactions.cpp:835
 #, kde-format
 msgid "biggr - \\biggr"
 msgstr "बृहत् - \\बृहत्"
 
-#: kilestdactions.cpp:838
+#: kilestdactions.cpp:835
 #, kde-format
 msgid "biggr"
 msgstr "biggr"
 
-#: kilestdactions.cpp:841
+#: kilestdactions.cpp:838
 #, kde-format
 msgid "Biggr - \\Biggr"
 msgstr "बिग्ग्र - \\बिग्गर"
 
-#: kilestdactions.cpp:841
+#: kilestdactions.cpp:838
 #, kde-format
 msgid "Biggr"
 msgstr "बिगग्र"
 
-#: kilestdactions.cpp:846
+#: kilestdactions.cpp:843
 #, kde-format
 msgid "Text in Mathmode - \\text{}"
 msgstr "गणितविधौ पाठः - \\text{}"
 
-#: kilestdactions.cpp:846
+#: kilestdactions.cpp:843
 #, kde-format
 msgid "Text in Mathmode"
 msgstr "गणितविधौ पाठः"
 
-#: kilestdactions.cpp:850
+#: kilestdactions.cpp:847
 #, kde-format
 msgid "Intertext - \\intertext{}"
 msgstr "अन्तरपाठ - \\अन्तरपाठ{}"
 
-#: kilestdactions.cpp:850
+#: kilestdactions.cpp:847
 #, kde-format
 msgid "Intertext"
 msgstr "अन्तरपाठ"
 
-#: kilestdactions.cpp:855
+#: kilestdactions.cpp:852
 #, kde-format
 msgid "Math - \\begin{math}"
 msgstr "गणित - \\begin{math}"
 
-#: kilestdactions.cpp:859
+#: kilestdactions.cpp:856
 #, kde-format
 msgid "Displaymath - \\begin{displaymath}"
 msgstr "Displaymath - \\begin{प्रदर्शनगणित}"
 
-#: kilestdactions.cpp:859
+#: kilestdactions.cpp:856
 #, kde-format
 msgid "Displaymath"
 msgstr "प्रदर्शनमथः"
 
-#: kilestdactions.cpp:863
+#: kilestdactions.cpp:860
 #, kde-format
 msgid "Equation (not numbered) - \\begin{equation*}"
 msgstr "समीकरण (न संख्याबद्ध) - \\begin{equation*}"
 
-#: kilestdactions.cpp:863
+#: kilestdactions.cpp:860
 #, kde-format
 msgid "Equation (not numbered)"
 msgstr "समीकरणम् (न संख्याकृतम्)"
 
-#: kilestdactions.cpp:868
+#: kilestdactions.cpp:865
 #, kde-format
 msgid "Multline - \\begin{multline}"
 msgstr "बहुपङ्क्ति - \\begin{multiline}"
 
-#: kilestdactions.cpp:868
+#: kilestdactions.cpp:865
 #, kde-format
 msgid "Multline"
 msgstr "बहुरेखा"
 
-#: kilestdactions.cpp:871
+#: kilestdactions.cpp:868
 #, kde-format
 msgid "Multline* - \\begin{multline*}"
 msgstr "बहुपङ्क्ति* - \\begin{बहुरेखा*}"
 
-#: kilestdactions.cpp:871
+#: kilestdactions.cpp:868
 #, kde-format
 msgid "Multline*"
 msgstr "बहुरेखा*"
 
-#: kilestdactions.cpp:875
+#: kilestdactions.cpp:872
 #, kde-format
 msgid "Split - \\begin{split}"
 msgstr "विभक्तः - \\begin{split}"
 
-#: kilestdactions.cpp:875
+#: kilestdactions.cpp:872
 #, kde-format
 msgid "Split"
 msgstr "भंज"
 
-#: kilestdactions.cpp:879
+#: kilestdactions.cpp:876
 #, kde-format
 msgid "Gather - \\begin{gather}"
 msgstr "सङ्ग्रहः - \\begin{gather}"
 
-#: kilestdactions.cpp:879
+#: kilestdactions.cpp:876
 #, kde-format
 msgid "Gather"
 msgstr "स्खति"
 
-#: kilestdactions.cpp:882
+#: kilestdactions.cpp:879
 #, kde-format
 msgid "Gather* - \\begin{gather*}"
 msgstr "सङ्ग्रह* - \\प्रारम्भ{सङ्ग्रह*}"
 
-#: kilestdactions.cpp:882
+#: kilestdactions.cpp:879
 #, kde-format
 msgid "Gather*"
 msgstr "स्खति*"
 
-#: kilestdactions.cpp:886
+#: kilestdactions.cpp:883
 #, kde-format
 msgid "Align - \\begin{align}"
 msgstr "संरेखित करें - \\begin{align}"
 
-#: kilestdactions.cpp:886
+#: kilestdactions.cpp:883
 #, kde-format
 msgid "Align"
 msgstr "संरेखणं कुर्वन्तु"
 
-#: kilestdactions.cpp:889
+#: kilestdactions.cpp:886
 #, kde-format
 msgid "Align* - \\begin{align*}"
 msgstr "Align* - \\begin{संरेखित*}"
 
-#: kilestdactions.cpp:889
+#: kilestdactions.cpp:886
 #, kde-format
 msgid "Align*"
 msgstr "संरेखणं* 1.1."
 
-#: kilestdactions.cpp:893
+#: kilestdactions.cpp:890
 #, kde-format
 msgid "Flalign - \\begin{flalign}"
 msgstr "Flalign - \\begin{flalign} इति ।"
 
-#: kilestdactions.cpp:893
+#: kilestdactions.cpp:890
 #, kde-format
 msgid "Flalign"
 msgstr "Flalign इति"
 
-#: kilestdactions.cpp:896
+#: kilestdactions.cpp:893
 #, kde-format
 msgid "Flalign* - \\begin{flalign*}"
 msgstr "Flalign* - \\प्रारम्भ{फ्लालिग्न*}"
 
-#: kilestdactions.cpp:896
+#: kilestdactions.cpp:893
 #, kde-format
 msgid "Flalign*"
 msgstr "फ्लैलिन्*"
 
-#: kilestdactions.cpp:900
+#: kilestdactions.cpp:897
 #, kde-format
 msgid "Alignat - \\begin{alignat}"
 msgstr "अलिग्नत् - \\begin{alignat}"
 
-#: kilestdactions.cpp:900
+#: kilestdactions.cpp:897
 #, kde-format
 msgid "Alignat"
 msgstr "अलिग्नाट्"
 
-#: kilestdactions.cpp:903
+#: kilestdactions.cpp:900
 #, kde-format
 msgid "Alignat* - \\begin{alignat*}"
 msgstr "अलिग्नत* - \\प्रारम्भ{अलिग्नत*}"
 
-#: kilestdactions.cpp:903
+#: kilestdactions.cpp:900
 #, kde-format
 msgid "Alignat*"
 msgstr "अलिग्नत*"
 
-#: kilestdactions.cpp:907
+#: kilestdactions.cpp:904
 #, kde-format
 msgid "Aligned - \\begin{aligned}"
 msgstr "संरेखितम् - \\begin{aligned}"
 
-#: kilestdactions.cpp:907
+#: kilestdactions.cpp:904
 #, kde-format
 msgid "Aligned"
 msgstr "संरेखितम्"
 
-#: kilestdactions.cpp:910
+#: kilestdactions.cpp:907
 #, kde-format
 msgid "Gathered - \\begin{gathered}"
 msgstr "सङ्गृहीत - \\begin{gathered}"
 
-#: kilestdactions.cpp:910
+#: kilestdactions.cpp:907
 #, kde-format
 msgid "Gathered"
 msgstr "समागतः"
 
-#: kilestdactions.cpp:913
+#: kilestdactions.cpp:910
 #, kde-format
 msgid "Alignedat - \\begin{alignedat}"
 msgstr "संरेखित करें - \\begin{align}"
 
-#: kilestdactions.cpp:913
+#: kilestdactions.cpp:910
 #, kde-format
 msgid "Alignedat"
 msgstr "संरेखणं कुर्वन्तु"
 
-#: kilestdactions.cpp:917
+#: kilestdactions.cpp:914
 #, kde-format
 msgid "Cases - \\begin{cases}"
 msgstr "प्रकरणाः - \\begin{cases}"
 
-#: kilestdactions.cpp:917
+#: kilestdactions.cpp:914
 #, kde-format
 msgid "Cases"
 msgstr "प्रकरणाः"
 
-#: kilestdactions.cpp:921
+#: kilestdactions.cpp:918
 #, kde-format
 msgid "matrix - \\begin{matrix}"
 msgstr "मैट्रिक्स - \\begin{matrix}"
 
-#: kilestdactions.cpp:921
+#: kilestdactions.cpp:918
 #, kde-format
 msgid "matrix"
 msgstr "आकृतिः"
 
-#: kilestdactions.cpp:924
+#: kilestdactions.cpp:921
 #, kde-format
 msgid "pmatrix - \\begin{pmatrix}"
 msgstr "pmatrix - \\प्रारम्भ{pmatrix}"
 
-#: kilestdactions.cpp:924
+#: kilestdactions.cpp:921
 #, kde-format
 msgid "pmatrix"
 msgstr "pmatrix इति"
 
-#: kilestdactions.cpp:927
+#: kilestdactions.cpp:924
 #, kde-format
 msgid "vmatrix - \\begin{vmatrix}"
 msgstr "vmatrix - \\प्रारम्भ{vmatrix}"
 
-#: kilestdactions.cpp:927
+#: kilestdactions.cpp:924
 #, kde-format
 msgid "vmatrix"
 msgstr "व्मातृक्"
 
-#: kilestdactions.cpp:930
+#: kilestdactions.cpp:927
 #, kde-format
 msgid "Vmatrix - \\begin{Vmatrix}"
 msgstr "व्माट्रिक्स - \\begin{Vmatrix}"
 
-#: kilestdactions.cpp:930
+#: kilestdactions.cpp:927
 #, kde-format
 msgid "Vmatrix"
 msgstr "व्मातृक्स"
 
-#: kilestdactions.cpp:933
+#: kilestdactions.cpp:930
 #, kde-format
 msgid "bmatrix - \\begin{bmatrix}"
 msgstr "bmatrix - \\प्रारम्भ{bmatrix}"
 
-#: kilestdactions.cpp:933
+#: kilestdactions.cpp:930
 #, kde-format
 msgid "bmatrix"
 msgstr "bmatrix इति"
 
-#: kilestdactions.cpp:936
+#: kilestdactions.cpp:933
 #, kde-format
 msgid "Bmatrix - \\begin{Bmatrix}"
 msgstr "Bmatrix - \\begin{Bmatrix}"
 
-#: kilestdactions.cpp:936
+#: kilestdactions.cpp:933
 #, kde-format
 msgid "Bmatrix"
 msgstr "बमात्रिक्"
 
-#: kilestdactions.cpp:941
+#: kilestdactions.cpp:938
 #, kde-format
 msgid "dmath - \\begin{dmath}"
 msgstr "dmath - \\प्रारम्भ{dmath}"
 
-#: kilestdactions.cpp:941
+#: kilestdactions.cpp:938
 #, kde-format
 msgid "dmath"
 msgstr "द्मथ्"
 
-#: kilestdactions.cpp:944
+#: kilestdactions.cpp:941
 #, kde-format
 msgid "dmath* - \\begin{dmath*}"
 msgstr "dmath* - \\प्रारम्भ{द्मथ*}"
 
-#: kilestdactions.cpp:944
+#: kilestdactions.cpp:941
 #, kde-format
 msgid "dmath*"
 msgstr "द्मथ*"
 
-#: kilestdactions.cpp:948
+#: kilestdactions.cpp:945
 #, kde-format
 msgid "dseries - \\begin{dseries}"
 msgstr "dseries - \\प्रारम्भ{dseries}"
 
-#: kilestdactions.cpp:948
+#: kilestdactions.cpp:945
 #, kde-format
 msgid "dseries"
 msgstr "dseries इति"
 
-#: kilestdactions.cpp:951
+#: kilestdactions.cpp:948
 #, kde-format
 msgid "dseries* - \\begin{dseries*}"
 msgstr "dseries* - \\प्रारम्भ{dseries*}"
 
-#: kilestdactions.cpp:951
+#: kilestdactions.cpp:948
 #, kde-format
 msgid "dseries*"
 msgstr "dseries*"
 
-#: kilestdactions.cpp:955
+#: kilestdactions.cpp:952
 #, kde-format
 msgid "dgroup - \\begin{dgroup}"
 msgstr "dgroup - \\प्रारम्भ{dgroup}"
 
-#: kilestdactions.cpp:955
+#: kilestdactions.cpp:952
 #, kde-format
 msgid "dgroup"
 msgstr "dgroup इति"
 
-#: kilestdactions.cpp:958
+#: kilestdactions.cpp:955
 #, kde-format
 msgid "dgroup* - \\begin{dgroup*}"
 msgstr "dgroup* - \\प्रारम्भ{dgroup*}"
 
-#: kilestdactions.cpp:958
+#: kilestdactions.cpp:955
 #, kde-format
 msgid "dgroup*"
 msgstr "dसमूह*"
 
 #. i18np call can cause some confusion when 0 is passed to it (#275700)
-#: kilestdtools.cpp:330
+#: kilestdtools.cpp:329
 #, kde-format
 msgid "0 errors"
 msgstr "० दोषाः"
 
-#: kilestdtools.cpp:330
+#: kilestdtools.cpp:329
 #, kde-format
 msgid "1 error"
 msgid_plural "%1 errors"
 msgstr[0] "१ दोषः"
 msgstr[1] "%1 त्रुटयः"
 
-#: kilestdtools.cpp:331
+#: kilestdtools.cpp:330
 #, kde-format
 msgid "0 warnings"
 msgstr "० चेतावनी"
 
-#: kilestdtools.cpp:331
+#: kilestdtools.cpp:330
 #, kde-format
 msgid "1 warning"
 msgid_plural "%1 warnings"
 msgstr[0] "१ चेतावनी"
 msgstr[1] "%1 चेतावनी"
 
-#: kilestdtools.cpp:332
+#: kilestdtools.cpp:331
 #, kde-format
 msgid "0 badboxes"
 msgstr "० दुष्टपेटिकाः"
 
-#: kilestdtools.cpp:332
+#: kilestdtools.cpp:331
 #, kde-format
 msgid "1 badbox"
 msgid_plural "%1 badboxes"
 msgstr[0] "१ दुष्टपेटिका"
 msgstr[1] "%1 दुष्टपेटिकाः"
 
-#: kilestdtools.cpp:335
+#: kilestdtools.cpp:334
 #, kde-format
 msgctxt ""
 "String displayed in the log panel showing the number of errors/warnings/"
@@ -10244,14 +10244,14 @@ msgctxt ""
 msgid "%1, %2, %3"
 msgstr "%1, %2, %3"
 
-#: kilestdtools.cpp:378
+#: kilestdtools.cpp:377
 #, kde-format
 msgid ""
 "Manually selected bibliography tool does not exist: trying to auto-detect it "
 "now."
 msgstr "हस्तचलितरूपेण चयनितं ग्रन्थसूचीसाधनं नास्ति: इदानीं स्वयमेव तत् ज्ञातुं प्रयतते।"
 
-#: kilestdtools.cpp:662
+#: kilestdtools.cpp:664
 #, kde-format
 msgid ""
 "The version %1.%2.%3 of okular is too old for ForwardDVI. Please update "
@@ -10260,27 +10260,27 @@ msgstr ""
 "okular इत्यस्य %1.%2.%3 संस्करणं ForwardDVI कृते अतीव पुरातनम् अस्ति । कृपया okular "
 "इत्येतत् 0.8.6 अथवा उच्चतरं संस्करणं प्रति अद्यतनं कुर्वन्तु"
 
-#: kilestdtools.cpp:731
+#: kilestdtools.cpp:733
 #, kde-format
 msgid "Select Bibliography"
 msgstr "ग्रन्थसूची चयनं कुर्वन्तु"
 
-#: kilestdtools.cpp:731
+#: kilestdtools.cpp:733
 #, kde-format
 msgid "Select a bibliography"
 msgstr "ग्रन्थसूचीं चिनुत"
 
-#: kilestdtools.cpp:740
+#: kilestdtools.cpp:742
 #, kde-format
 msgid "No bibliography selected."
 msgstr "न ग्रन्थसूची चयनिता।"
 
-#: kilestdtools.cpp:752
+#: kilestdtools.cpp:754
 #, kde-format
 msgid "No bibliographies found."
 msgstr "न ग्रन्थसूचीः प्राप्ताः।"
 
-#: kilestdtools.cpp:788
+#: kilestdtools.cpp:790
 #, kde-format
 msgid ""
 "Unable to find %1 or %2; if you are trying to view some other HTML file, go "
@@ -10402,27 +10402,27 @@ msgstr "गर्भपातः कृतः"
 msgid "Cannot find the tool \"%1\" in the configuration database."
 msgstr "विन्यासदत्तांशकोशे \"%1\" इति साधनं न प्राप्यते ।"
 
-#: kiletoolmanager.cpp:728
+#: kiletoolmanager.cpp:738
 #, kde-format
 msgid "&Stop"
 msgstr "&विरमतु"
 
-#: kiletoolmanager.cpp:737
+#: kiletoolmanager.cpp:747
 #, kde-format
 msgid "Bibliography Back End"
 msgstr "ग्रन्थसूची Back End"
 
-#: kiletoolmanager.cpp:738
+#: kiletoolmanager.cpp:748
 #, kde-format
 msgid "Auto-Detect"
 msgstr "स्वतः-परिचयम्"
 
-#: kiletoolmanager.cpp:739
+#: kiletoolmanager.cpp:749
 #, kde-format
 msgid "Auto-detect the bibliography back end from LaTeX output"
 msgstr "LaTeX आउटपुट् तः ग्रन्थसूची पृष्ठभागं स्वयमेव ज्ञापयन्तु"
 
-#: kiletoolmanager.cpp:744
+#: kiletoolmanager.cpp:754
 #, kde-format
 msgid "Reset Auto-Detected Back End"
 msgstr "स्वतः ज्ञापितं पृष्ठान्तं पुनः सेट् कुर्वन्तु"
@@ -10832,33 +10832,33 @@ msgstr "संकलितं दस्तावेजं मुद्रयन�
 msgid "Print Preview For Compiled Document..."
 msgstr "संकलितदस्तावेजस्य कृते मुद्रणपूर्वावलोकनम्..."
 
-#: livepreview.cpp:187
+#: livepreview.cpp:186
 #, kde-format
 msgid "Live Preview for Current Document or Project"
 msgstr "वर्तमान दस्तावेजस्य अथवा परियोजनायाः कृते लाइव पूर्वावलोकनम्"
 
-#: livepreview.cpp:192
+#: livepreview.cpp:191
 #, kde-format
 msgid "Recompile Live Preview"
 msgstr "Live Preview पुनः संकलित करें"
 
-#: livepreview.cpp:197
+#: livepreview.cpp:196
 #, kde-format
 msgid "Save Compiled Document..."
 msgstr "संकलितं दस्तावेजं रक्षन्तु..."
 
-#: livepreview.cpp:916
+#: livepreview.cpp:915
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "केचन दस्तावेजाः सम्यक् रक्षितुं न शक्तवन्तः"
 
-#: livepreview.cpp:922
+#: livepreview.cpp:921
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
 msgstr "लाइव पूर्वावलोकनस्य आरम्भात् पूर्वं दस्तावेजं रक्षितं भवितुमर्हति"
 
-#: livepreview.cpp:948
+#: livepreview.cpp:947
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -10868,158 +10868,158 @@ msgstr ""
 "एकस्य परियोजनावस्तूनाम् स्थानं परियोजनायाः आधारनिर्देशिकायाः सापेक्षं नास्ति\n"
 "अस्य परियोजनायाः लाइव पूर्वावलोकनं निष्क्रियं कृतम् अस्ति"
 
-#: livepreview.cpp:952
+#: livepreview.cpp:951
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "उपनिर्देशिकासंरचनायाः निर्माणे असफलः"
 
-#: livepreview.cpp:1412
+#: livepreview.cpp:1411
 #, kde-format
 msgid "LivePreview"
 msgstr "LivePreview"
 
-#: main.cpp:59
+#: main.cpp:58
 #, kde-format
 msgid "StandardInput.tex"
 msgstr "StandardInput.text"
 
-#: main.cpp:100
+#: main.cpp:99
 #, kde-format
 msgid "KDE Integrated LaTeX Environment"
 msgstr "KDE एकीकृत LaTeX वातावरणम्"
 
-#: main.cpp:102
+#: main.cpp:101
 #, kde-format
 msgctxt "the parameter is the last copyright year"
 msgid "by the Kile Team (2003 - %1)"
 msgstr "किले दलेन (२००३ - %1)"
 
-#: main.cpp:105
+#: main.cpp:104
 #, kde-format
 msgid "Michel Ludwig"
 msgstr "मिशेल लुड्विग्"
 
-#: main.cpp:105
+#: main.cpp:104
 #, kde-format
 msgid "Project Management/Developer"
 msgstr "परियोजना प्रबन्धन/विकासक"
 
-#: main.cpp:106
+#: main.cpp:105
 #, kde-format
 msgid "Holger Danielsson"
 msgstr "होल्गर डेनियल्सन"
 
-#: main.cpp:106
+#: main.cpp:105
 #, kde-format
 msgid "Developer"
 msgstr "विकासकः"
 
-#: main.cpp:107
+#: main.cpp:106
 #, kde-format
 msgid "Thomas Braun"
 msgstr "थॉमस ब्राउन"
 
-#: main.cpp:107
+#: main.cpp:106
 #, kde-format
 msgid "Former Developer"
 msgstr "पूर्व विकासक"
 
-#: main.cpp:108
+#: main.cpp:107
 #, kde-format
 msgid "Jeroen Wijnhout"
 msgstr "जेरोएन् विज्नहाउट्"
 
-#: main.cpp:108
+#: main.cpp:107
 #, kde-format
 msgid "Former Maintainer/Developer"
 msgstr "पूर्व परिपालक/विकासक"
 
-#: main.cpp:109
+#: main.cpp:108
 #, kde-format
 msgid "Brachet Pascal"
 msgstr "ब्रचेट् पास्कल"
 
-#: main.cpp:111
+#: main.cpp:110
 #, kde-format
 msgid "Andrius Štikonas"
 msgstr "आन्द्रियः ष्टिकोनसः"
 
-#: main.cpp:111
+#: main.cpp:110
 #, kde-format
 msgid "Migration from Subversion to Git"
 msgstr "Subversion तः Git - मध्ये प्रवासः"
 
-#: main.cpp:112
+#: main.cpp:111
 #, kde-format
 msgid "Simon Martin"
 msgstr "सिमोन मार्टिन्"
 
-#: main.cpp:112
+#: main.cpp:111
 #, kde-format
 msgid "KConfig XT, Various Improvements and Bug-Fixing"
 msgstr "KConfig XT, विभिन्नानि सुधारणानि तथा दोषनिराकरणम्"
 
-#: main.cpp:113
+#: main.cpp:112
 #, kde-format
 msgid "Roland Schulz"
 msgstr "रोलाण्ड शुल्ट्ज"
 
-#: main.cpp:113
+#: main.cpp:112
 #, kde-format
 msgid "KatePart Integration"
 msgstr "केटपार्ट एकीकरण"
 
-#: main.cpp:114
+#: main.cpp:113
 #, kde-format
 msgid "Thorsten Lück"
 msgstr "थोर्स्टेन लुक्"
 
-#: main.cpp:114
+#: main.cpp:113
 #, kde-format
 msgid "Log Parsing"
 msgstr "लॉग पार्सिंग्"
 
-#: main.cpp:115
+#: main.cpp:114
 #, kde-format
 msgid "Jan-Marek Glogowski"
 msgstr "जन-मारेक ग्लोगोव्स्की"
 
-#: main.cpp:115
+#: main.cpp:114
 #, kde-format
 msgid "Find-in-Files Dialog"
 msgstr "Find-in-Files संवादः"
 
-#: main.cpp:116
+#: main.cpp:115
 #, kde-format
 msgid "Jonathan Pechta"
 msgstr "जोनाथन पेचटा"
 
-#: main.cpp:116 main.cpp:117
+#: main.cpp:115 main.cpp:116
 #, kde-format
 msgid "Documentation"
 msgstr "दस्तावेजीकरणम्"
 
-#: main.cpp:117
+#: main.cpp:116
 #, kde-format
 msgid "Federico Zenith"
 msgstr "फेडेरिको जेनिथ"
 
-#: main.cpp:135
+#: main.cpp:134
 #, kde-format
 msgid "Jump to line"
 msgstr "रेखां प्रति कूदन्तु"
 
-#: main.cpp:136
+#: main.cpp:135
 #, kde-format
 msgid "Start a new Kile mainwindow"
 msgstr "एकं नूतनं किले मुख्यविण्डो आरभत"
 
-#: main.cpp:138
+#: main.cpp:137
 #, kde-format
 msgid "Files to open / specify '-' to read from standard input"
 msgstr "सञ्चिकाः उद्घाटयितुं / मानकनिवेशात् पठितुं '-' निर्दिष्टुं"
 
-#: main.cpp:169
+#: main.cpp:168
 #, kde-format
 msgid ""
 "Kile cannot start as a recent version the Okular library could not be "
@@ -11031,7 +11031,7 @@ msgstr ""
 "\n"
 "कृपया Kile चालयितुं पूर्वं Okular पुस्तकालयं संस्थापयन्तु ।"
 
-#: main.cpp:171
+#: main.cpp:170
 #, kde-format
 msgid "Okular library not found"
 msgstr "ओकुलर पुस्तकालयः न प्राप्तः"
@@ -11046,82 +11046,82 @@ msgstr "आबन्ध"
 msgid "Untitled Block"
 msgstr "अनामिका खण्ड"
 
-#: quickpreview.cpp:42
+#: quickpreview.cpp:41
 #, kde-format
 msgid "LaTeX ---> DVI (Okular)"
 msgstr "LaTeX ---> DVI (ओकुलर)"
 
-#: quickpreview.cpp:43
+#: quickpreview.cpp:42
 #, kde-format
 msgid "LaTeX ---> DVI (Document Viewer)"
 msgstr "LaTeX ---> DVI (दस्तावेज दर्शक) 1.1."
 
-#: quickpreview.cpp:44
+#: quickpreview.cpp:43
 #, kde-format
 msgid "LaTeX ---> PS (Okular)"
 msgstr "LaTeX ---> PS (ओकुलर)"
 
-#: quickpreview.cpp:45
+#: quickpreview.cpp:44
 #, kde-format
 msgid "LaTeX ---> PS (Document Viewer)"
 msgstr "LaTeX ---> PS (दस्तावेज दर्शक) 1.1."
 
-#: quickpreview.cpp:46
+#: quickpreview.cpp:45
 #, kde-format
 msgid "PDFLaTeX ---> PDF (Okular)"
 msgstr "PDFLaTeX ---> PDF (ओकुलर)"
 
-#: quickpreview.cpp:47
+#: quickpreview.cpp:46
 #, kde-format
 msgid "PDFLaTeX ---> PDF (Document Viewer)"
 msgstr "PDFLaTeX ---> PDF (दस्तावेजदर्शकः)"
 
-#: quickpreview.cpp:48
+#: quickpreview.cpp:47
 #, kde-format
 msgid "XeLaTeX ---> PDF (Okular)"
 msgstr "XeLaTeX ---> पीडीएफ (नेत्र)"
 
-#: quickpreview.cpp:49
+#: quickpreview.cpp:48
 #, kde-format
 msgid "XeLaTeX ---> PDF (Document Viewer)"
 msgstr "XeLaTeX ---> PDF (दस्तावेज दर्शक)"
 
-#: quickpreview.cpp:50
+#: quickpreview.cpp:49
 #, kde-format
 msgid "LuaLaTeX ---> PDF (Okular)"
 msgstr "LuaLaTeX ---> पीडीएफ (नेत्र)"
 
-#: quickpreview.cpp:51
+#: quickpreview.cpp:50
 #, kde-format
 msgid "LuaLaTeX ---> PDF (Document Viewer)"
 msgstr "LuaLaTeX ---> PDF (दस्तावेज दर्शक)"
 
-#: quickpreview.cpp:78
+#: quickpreview.cpp:77
 #, kde-format
 msgid "There is no selection to compile."
 msgstr "संकलनार्थं चयनं नास्ति ।"
 
-#: quickpreview.cpp:105
+#: quickpreview.cpp:104
 #, kde-format
 msgid "There is no surrounding environment."
 msgstr "परितः वातावरणं नास्ति ।"
 
-#: quickpreview.cpp:115
+#: quickpreview.cpp:114
 #, kde-format
 msgid "This job is only useful with a master document."
 msgstr "एतत् कार्यं केवलं मुख्यदस्तावेजेन सह उपयोगी भवति ।"
 
-#: quickpreview.cpp:122
+#: quickpreview.cpp:121
 #, kde-format
 msgid "This is not a subdocument, but the master document."
 msgstr "एतत् उपदस्तावेजं न, अपितु मुख्यदस्तावेजम् अस्ति ।"
 
-#: quickpreview.cpp:144
+#: quickpreview.cpp:143
 #, kde-format
 msgid "There is no surrounding mathgroup."
 msgstr "परितः गणितसमूहः नास्ति।"
 
-#: quickpreview.cpp:189
+#: quickpreview.cpp:188
 #, kde-format
 msgid ""
 "Could not run QuickPreview:\n"
@@ -11130,39 +11130,39 @@ msgstr ""
 "QuickPreview चालयितुं न शक्तम्:\n"
 "अज्ञातं कार्यम् '%1'."
 
-#: quickpreview.cpp:201 widgets/previewwidget.cpp:126
+#: quickpreview.cpp:200 widgets/previewwidget.cpp:126
 #, kde-format
 msgid ""
 "There is already a preview running that has to be finished to run this one."
 msgstr "एतत् चालयितुं पूर्वमेव पूर्वावलोकनं धावति यत् समाप्तं कर्तव्यम् अस्ति ।"
 
-#: quickpreview.cpp:207
+#: quickpreview.cpp:206
 #, kde-format
 msgid "There is nothing to compile and preview."
 msgstr "संकलनं पूर्वावलोकनं च किमपि नास्ति ।"
 
-#: quickpreview.cpp:229 quickpreview.cpp:239 quickpreview.cpp:250
+#: quickpreview.cpp:228 quickpreview.cpp:238 quickpreview.cpp:249
 #: widgets/previewwidget.cpp:178
 #, kde-format
 msgid "Could not run '%1' for QuickPreview."
 msgstr "QuickPreview कृते '%1' चालयितुं न शक्तम् ।"
 
-#: quickpreview.cpp:321
+#: quickpreview.cpp:320
 #, kde-format
 msgid "Could not determine the main document."
 msgstr "मुख्यदस्तावेजं निर्धारयितुं न शक्तवान्।"
 
-#: quickpreview.cpp:328
+#: quickpreview.cpp:327
 #, kde-format
 msgid "Could not read the preamble."
 msgstr "प्रस्तावनाम् पठितुं न शक्तवान्।"
 
-#: quickpreview.cpp:367
+#: quickpreview.cpp:366
 #, kde-format
 msgid "Could not find a '\\begin{document}' command."
 msgstr "'\\begin{document}' आदेशं न लब्धम् ।"
 
-#: quickpreview.cpp:385 widgets/previewwidget.cpp:235
+#: quickpreview.cpp:384 widgets/previewwidget.cpp:235
 #, kde-format
 msgid "QuickPreview"
 msgstr "त्वरितपूर्वावलोकन"
@@ -11261,7 +11261,7 @@ msgstr ""
 msgid "Error"
 msgstr "त्रुटि"
 
-#: scriptmanager.cpp:99
+#: scriptmanager.cpp:100
 #, kde-format
 msgid ""
 "Version %1 of Kile is at least required to execute the script \"%2\". The "
@@ -11270,22 +11270,22 @@ msgstr ""
 "\"%2\" स्क्रिप्ट् निष्पादयितुं Kile इत्यस्य %1 संस्करणं न्यूनातिन्यूनं आवश्यकम् अस्ति । वधस्य "
 "गर्भपातः कृतः अस्ति।"
 
-#: scriptmanager.cpp:100
+#: scriptmanager.cpp:101
 #, kde-format
 msgid "Version Error"
 msgstr "संस्करणदोषः"
 
-#: scriptmanager.cpp:108
+#: scriptmanager.cpp:109
 #, kde-format
 msgid "Cannot start the script: no view available"
 msgstr "स्क्रिप्ट् आरभ्यतुं न शक्यते: दृश्यं उपलब्धं नास्ति"
 
-#: scriptmanager.cpp:108
+#: scriptmanager.cpp:109
 #, kde-format
 msgid "Script Error"
 msgstr "स्क्रिप्ट् त्रुटिः"
 
-#: scriptmanager.cpp:489
+#: scriptmanager.cpp:491
 #, kde-format
 msgid "Execution of %1"
 msgstr "%1 इत्यस्य निष्पादनम्"

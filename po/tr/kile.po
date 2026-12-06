@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: extragear-office-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:00+0000\n"
-"PO-Revision-Date: 2026-11-26 19:10+0300\n"
+"PO-Revision-Date: 2026-12-05 22:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -687,9 +687,9 @@ msgid ""
 "all other modes this template is ignored."
 msgstr ""
 "İlk üç kip için çoklu kutudan dizgi için bir şablon seçebilir ve burada "
-"düzenleyebilirsiniz. Şablondaki %s dizisi, dizgi giriş alanıyla değiştirilir "
-"ve aranacak normal ifadeyle sonuçlanır. Diğer tüm kiplerde bu şablon dikkate "
-"alınmaz."
+"düzenleyebilirsiniz. Şablondaki %s dizgesi, dizgi giriş alanıyla "
+"değiştirilir ve aranacak normal ifadeyle sonuçlanır. Diğer tüm kiplerde bu "
+"şablon dikkate alınmaz."
 
 #: dialogs/findfilesdialog.cpp:300
 #, kde-format
@@ -6313,7 +6313,7 @@ msgstr "Tez Başlangıç"
 #: kile.cpp:1065 kilestdactions.cpp:711
 #, kde-format
 msgid "Array"
-msgstr "Diziliş"
+msgstr "Dizi"
 
 #: kile.cpp:1066 kile.cpp:2362 kilestdactions.cpp:151
 #, kde-format
@@ -7989,7 +7989,7 @@ msgstr "Ortala — \\begin{center}"
 #: kilestdactions.cpp:69 kilestdactions.cpp:73 kilestdactions.cpp:77
 #, kde-format
 msgid "Each line must be terminated with the string \\\\."
-msgstr "Her satır, \\\\ dizisi ile bitirilmelidir."
+msgstr "Her satır, \\\\ dizgesi ile bitirilmelidir."
 
 #: kilestdactions.cpp:70
 #, kde-format
@@ -9704,7 +9704,7 @@ msgstr "\\right"
 #: kilestdactions.cpp:711
 #, kde-format
 msgid "Array - \\begin{array}"
-msgstr "Diziliş — \\begin{array}"
+msgstr "Dizi — \\begin{array}"
 
 #: kilestdactions.cpp:714
 #, kde-format
@@ -12718,7 +12718,7 @@ msgstr "Toplam karakterler:"
 #: widgets/statisticswidget.cpp:83
 #, kde-format
 msgid "Strings"
-msgstr "Diziler"
+msgstr "Dizgeler"
 
 #: widgets/statisticswidget.cpp:90
 #, kde-format
@@ -12738,7 +12738,7 @@ msgstr "LaTeX ortamları:"
 #: widgets/statisticswidget.cpp:93
 #, kde-format
 msgid "Total strings:"
-msgstr "Toplam dizi:"
+msgstr "Toplam dizge:"
 
 #: widgets/statusbar.cpp:70
 #, kde-format

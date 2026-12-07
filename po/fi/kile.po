@@ -5678,12 +5678,14 @@ msgid "Icelandic quotes (v2):   \\iflqq   \\ifrqq"
 msgstr "Islantilaiset lainausmerkit (v2):  \\iflqq  \\ifrqq"
 
 #: editorextension.cpp:67
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Czech quotes:   \\uv{}"
 msgid "Czech quotes:   \\uv{}"
 msgstr "Tšekkiläiset lainausmerkit:  \\uv{   }"
 
 #: editorextension.cpp:68
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "csquotes package:   \\enquote{}"
 msgid "csquotes package:   \\enquote{}"
 msgstr "csquotes-paketti:   \\enquote{   }"
 
@@ -9978,7 +9980,8 @@ msgid "Text in Mathmode"
 msgstr "Teksti matematiikkatilassa"
 
 #: kilestdactions.cpp:847
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Intertext - \\intertext{}"
 msgid "Intertext - \\intertext{}"
 msgstr "intertext – \\begin{intertext}"
 

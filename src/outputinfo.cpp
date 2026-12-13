@@ -41,16 +41,6 @@ void OutputInfo::clear()
     m_nErrorID = -1;
 }
 
-bool OutputInfo::operator==(const OutputInfo& info) const
-{
-    return (m_mainSourceFile == info.m_mainSourceFile
-            && m_strSrcFile == info.m_strSrcFile
-            && m_nSrcLine == info.m_nSrcLine
-            && m_strError == info.m_strError
-            && m_nOutputLine == info.m_nOutputLine
-            && m_nErrorID == info.m_nErrorID);
-}
-
 bool OutputInfo::isValid() const
 {
     return !(m_mainSourceFile.isEmpty() && m_strSrcFile.isEmpty() && m_nSrcLine == -1 && m_nOutputLine == -1

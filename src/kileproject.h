@@ -51,10 +51,6 @@ public:
         KILE_DEBUG_MAIN << "DELETING PROJITEM " << m_path;
     }
 
-    bool operator==(const KileProjectItem& item) {
-        return m_url  == item.url();
-    }
-
     enum Type { ProjectFile = 0, Source, Package, Image, Bibliography, Other /* should be the last item*/ };
 
     int type() const {

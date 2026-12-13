@@ -109,7 +109,7 @@ public:
     /**
      * Comparison operator
      **/
-    bool operator==(const OutputInfo& info) const;
+    bool operator==(const OutputInfo& info) const = default;
 
 private:
     QString m_mainSourceFile;

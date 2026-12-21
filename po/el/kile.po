@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2024-09-19 21:56+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -11154,12 +11154,12 @@ msgstr "Επανάληψη μεταγλώττισης ζωντανής προε�
 msgid "Save Compiled Document..."
 msgstr "Αποθήκευση μεταγλωττισμένου εγγράφου..."
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "Μερικά έγγραφα δεν ήταν δυνατό να αποθηκευτούν σωστά"
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
@@ -11167,7 +11167,7 @@ msgstr ""
 "Το έγγραφο πρέπει να έχει αποθηκευτεί πριν την έναρξη της ζωντανής "
 "προεπισκόπησης"
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -11178,12 +11178,12 @@ msgstr ""
 "του έργου\n"
 "Η ζωντανή προεπισκόπηση για το έργο αυτό έχει απενεργοποιηθεί"
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "Αποτυχία δημιουργίας της δομής υποκαταλόγων"
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, kde-format
 msgid "LivePreview"
 msgstr "Ζωντανή προεπισκόπηση"

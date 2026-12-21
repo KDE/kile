@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2025-03-09 16:35+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -11015,12 +11015,12 @@ msgstr "Повторна компіляція даних інтерактивн�
 msgid "Save Compiled Document..."
 msgstr "Зберегти скомпільований документ…"
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "Деякі з документів не вдалося належним чином зберегти"
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
@@ -11028,7 +11028,7 @@ msgstr ""
 "Мабуть документ було збережено до того, як став можливим інтерактивний "
 "перегляд"
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -11039,12 +11039,12 @@ msgstr ""
 "каталогу проєкту.\n"
 "Інтерактивний перегляд для цього проєкту буде вимкнено."
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "Не вдалося створити структуру підкаталогів"
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, kde-format
 msgid "LivePreview"
 msgstr "Інтерактивний перегляд"

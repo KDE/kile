@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2025-04-20 16:32+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -10938,19 +10938,19 @@ msgstr "Käännä päivittyvä esikatselu uudelleen"
 msgid "Save Compiled Document..."
 msgstr "Tallenna käännetty tiedosto…"
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "Joitakin tiedostoja ei voitu tallentaa oikein"
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
 msgstr ""
 "Tiedosto täytyy tallentaa, ennen kuin päivittyvää esikatselua voi käynnistää"
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -10960,12 +10960,12 @@ msgstr ""
 "Yhden projektitietueen sijainti ei ole suhteessa projektin peruskansioon\n"
 "Tämän projektin päivittyvä esikatselu on poistettu käytöstä"
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "Alikansiorakenteen luominen epäonnistui"
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, kde-format
 msgid "LivePreview"
 msgstr "Päivittyvä esikatselu"

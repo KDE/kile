@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2020-09-08 19:06+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian\n"
@@ -10545,18 +10545,18 @@ msgstr "Previzualizare"
 msgid "Save Compiled Document..."
 msgstr ""
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr ""
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
 msgstr ""
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -10564,13 +10564,13 @@ msgid ""
 "Live preview for this project has been disabled"
 msgstr ""
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, fuzzy, kde-format
 #| msgid "Failed to create the template."
 msgid "Failed to create the subdirectory structure"
 msgstr "Crearea șablonului a eșuat."
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, fuzzy, kde-format
 #| msgid "Preview"
 msgid "LivePreview"

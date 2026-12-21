@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2020-09-13 15:43+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -11005,19 +11005,19 @@ msgstr "Genkompilér løbende forhåndsvisning"
 msgid "Save Compiled Document..."
 msgstr "Udskriv kompileret dokument..."
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "Nogle dokumenter kunne ikke gemmes korrekt"
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
 msgstr ""
 "Dokumentet skal være blevet gemt før løbende forhåndsvisning kan startes"
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -11027,12 +11027,12 @@ msgstr ""
 "Placeringen af et projektelement er ikke relativ til projektets basismappe\n"
 "Løbende forhåndsvisning af dette projekt er blevet deaktiveret"
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "Kunne ikke oprette undermappe-strukturen"
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, kde-format
 msgid "LivePreview"
 msgstr "Løbende forhåndsvisning"

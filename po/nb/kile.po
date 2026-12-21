@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2012-01-17 18:10+0100\n"
 "Last-Translator: Bjørn Steensrud <bjornst@skogkatt.homelinux.org>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -10772,18 +10772,18 @@ msgstr ""
 msgid "Save Compiled Document..."
 msgstr ""
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "Noen dokumenter kunne ikke lagres riktig"
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
 msgstr "Dokumentet må ha vært lagret før forhåndsvisning i sanntid kan startes"
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -10794,12 +10794,12 @@ msgstr ""
 "basismappe.\n"
 "Sanntids-forhåndsvisning for dette prosjektet er slått av"
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "Klarte ikke lage undermappe-strukturen"
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, kde-format
 msgid "LivePreview"
 msgstr "Sanntidsforhåndsvisning"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2025-04-06 23:09+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -10820,18 +10820,18 @@ msgstr "즉시 미리 보기 다시 컴파일"
 msgid "Save Compiled Document..."
 msgstr "컴파일된 문서 저장..."
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "일부 문서를 올바르게 저장할 수 없음"
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
 msgstr "즉시 미리 보기를 시작하기 전에 문서를 저장해야 함"
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -10841,12 +10841,12 @@ msgstr ""
 "프로젝트 항목 위치가 프로젝트 기반 디렉터리에 대한 상대 경로가 아님\n"
 "프로젝트 즉시 미리 보기가 비활성화됨"
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "하위 디렉터리 구조를 만들 수 없음"
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, kde-format
 msgid "LivePreview"
 msgstr "즉시 미리 보기"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2025-12-06 23:41+0700\n"
 "Last-Translator: \n"
 "Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
@@ -10748,18 +10748,18 @@ msgstr "ຄອມໄພລ໌ Live Preview ຄືນໃໝ່"
 msgid "Save Compiled Document..."
 msgstr "ບັນທຶກເອກະສານທີ່ຄອມໄພລ໌ແລ້ວ..."
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "ເອກະສານບາງຢ່າງບໍ່ສາມາດບັນທຶກໄດ້ຢ່າງຖືກຕ້ອງ"
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
 msgstr "ເອກະສານຕ້ອງຖືກບັນທຶກກ່ອນທີ່ຈະສາມາດເລີ່ມ Live Preview ໄດ້"
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -10769,12 +10769,12 @@ msgstr ""
 "ທີ່ຕັ້ງຂອງລາຍການໂຄງການໜຶ່ງບໍ່ສຳພັນກັບໄດເຣັກທໍຣີພື້ນຖານຂອງໂຄງການ\n"
 "Live preview ສຳລັບໂຄງການນີ້ຖືກປິດການໃຊ້ງານແລ້ວ"
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "ລົ້ມເຫຼວໃນການສ້າງໂຄງສ້າງໂຟນເດີຍ່ອຍ"
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, kde-format
 msgid "LivePreview"
 msgstr "LivePreview"

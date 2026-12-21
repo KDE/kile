@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:00+0000\n"
+"POT-Creation-Date: 2026-12-21 01:02+0000\n"
 "PO-Revision-Date: 2025-03-09 05:01+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -10947,18 +10947,18 @@ msgstr "ცოხალი მინატურის თავიდან კ
 msgid "Save Compiled Document..."
 msgstr "კომპილირებული დოკუმენტის შენახვა..."
 
-#: livepreview.cpp:915
+#: livepreview.cpp:916
 #, kde-format
 msgid "Some documents could not be saved correctly"
 msgstr "ზოგიერთი დოკუმენტის სწორად შენახვა შეუძლებელია"
 
-#: livepreview.cpp:921
+#: livepreview.cpp:922
 #, kde-format
 msgid ""
 "The document must have been saved before the live preview can be started"
 msgstr "დოკუმენტი უნდა შეინახოთ, სანამ ცოცხალ მინიატურას გაუშვებთ"
 
-#: livepreview.cpp:947
+#: livepreview.cpp:948
 #, kde-format
 msgid ""
 "The location of one project item is not relative to the project's base "
@@ -10968,12 +10968,12 @@ msgstr ""
 "პროექტის ერთ-ერთი ელემენტი პროექტის საბაზისო საქაღალდესთან შედარებით არაა\n"
 "ცოცხალი მინიატურა ამ პროექტისთვის გაითიშა"
 
-#: livepreview.cpp:951
+#: livepreview.cpp:952
 #, kde-format
 msgid "Failed to create the subdirectory structure"
 msgstr "ქვესაქაღალდეების სტრუქტურის შექმნა ჩავარდა"
 
-#: livepreview.cpp:1411
+#: livepreview.cpp:1412
 #, kde-format
 msgid "LivePreview"
 msgstr "ცოცხალი მინიატურა"

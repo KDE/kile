@@ -372,7 +372,7 @@ QSize PdfDialog::allPagesSize(const std::unique_ptr<Poppler::Document> &doc)
     // Access all pages of the PDF file (m_numpages is known)
     for ( int i=0; i<m_numpages; ++i ) {
         auto pdfpage = doc->page(i);
-        if ( pdfpage == 0 ) {
+        if ( pdfpage == nullptr ) {
             KILE_DEBUG_MAIN << "Cannot parse all pages of the PDF file";
             return QSize(0,0);
         }

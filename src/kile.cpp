@@ -2730,7 +2730,7 @@ void Kile::toggleMasterDocumentMode()
     if (!m_singlemode) {
         clearMasterDocument();
     }
-    else if (m_singlemode && viewManager()->currentTextView()) {
+    else if (viewManager()->currentTextView()) {
         QString name = getName();
         if(name.isEmpty()) {
             ModeAction->setChecked(false);

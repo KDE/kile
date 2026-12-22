@@ -1026,7 +1026,7 @@ bool StructureWidget::findSectioning(StructureViewItem *refItem, KTextEditor::Do
                 }
 
             }
-            else if(!backwards && (foundRow > row || (foundRow == row && foundCol > col))) {
+            else if(foundRow > row || (foundRow == row && foundCol > col)) {
                 sectRow = foundRow;
                 sectCol = foundCol;
                 return true;

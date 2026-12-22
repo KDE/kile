@@ -1485,7 +1485,7 @@ bool EditorExtension::isEnvironmentPosition(KTextEditor::Document *doc, int row,
                 env.name = match.captured(4);
             }
 
-            if ( !m_overwritemode || (m_overwritemode && col<pos+env.len) ) {
+            if ( !m_overwritemode || col < pos + env.len ) {
                 // insert mode:    position is inside the tag or behind the tag, which also belongs to the tag
                 // overwrit emode: position is inside the tag) {
                 //KILE_DEBUG_MAIN << "search to the left: stop";
@@ -3469,7 +3469,7 @@ void EditorExtension::gotoSectioning(bool backwards, KTextEditor::View *view)
     }
 
     int rowFound, colFound;
-    if( view && view->document()->isModified() ) { // after saving, the document structure is the current one, so in this case we don't need to update it
+    if( view->document()->isModified() ) { // after saving, the document structure is the current one, so in this case we don't need to update it
         m_ki->viewManager()->updateStructure(true);
     }
     if(m_ki->structureWidget()->findSectioning(nullptr,view->document(), view->cursorPosition().line(), view->cursorPosition().column(), backwards, false, rowFound, colFound)) {

@@ -792,9 +792,7 @@ void AbbreviationCompletionModel::executeCompletionItem(KTextEditor::View *view,
         if (rangevec.size() >= 1) {
             KTextEditor::Range range = rangevec.at(0);
             document->removeText(range);
-            if (view) {
-                view->setCursorPosition(range.start());
-            }
+            view->setCursorPosition(range.start());
         }
     }
 }

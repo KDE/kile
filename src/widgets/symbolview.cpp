@@ -272,7 +272,7 @@ void SymbolView::mousePressEvent(QMouseEvent *event)
             if(math) {
                 code_symbol = QLatin1Char('$') + code_symbol + QLatin1Char('$');
             }
-            else if(bracket) {
+            else {
                 code_symbol = QLatin1Char('{') + code_symbol + QLatin1Char('}');
             }
         }

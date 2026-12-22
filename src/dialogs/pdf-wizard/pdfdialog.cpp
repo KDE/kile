@@ -520,7 +520,7 @@ void PdfDialog::clearDocumentInfo()
 void PdfDialog::updateOwnerPassword(bool infile_exists)
 {
     int tabindex = m_PdfDialog.tabWidget->currentIndex();
-    bool state = ( infile_exists && (m_encrypted || (!m_encrypted && tabindex==2)) ) ? m_pdftk : false;
+    bool state = ( infile_exists && (m_encrypted || tabindex==2) ) ? m_pdftk : false;
     m_PdfDialog.m_lbPassword->setEnabled(state);
     m_PdfDialog.m_edPassword->setEnabled(state);
 }
@@ -549,7 +549,7 @@ void PdfDialog::updateDialog()
     QString outfile = m_PdfDialog.m_edOutfile->lineEdit()->text().trimmed();
     bool destination = m_PdfDialog.m_cbOverwrite->isChecked() || m_PdfDialog.m_cbView->isChecked();
 
-    bool state = ( infile_exists && (destination || (!destination && !outfile.isEmpty())) );
+    bool state = ( infile_exists && (destination || !outfile.isEmpty()) );
     if ( m_PdfDialog.tabWidget->currentIndex() == 0 ) {
         state = state && (m_pdfpages || m_pdftk);
     }
@@ -1102,7 +1102,6 @@ void PdfDialog::slotProcessExited(int exitCode, QProcess::ExitStatus exitStatus)
             showError(i18n("An error occurred while executing the task."));
     }
     else {
-        bool state = ( exitCode == 0 );
         if ( m_scriptmode == PDF_SCRIPTMODE_TOOLS ) {
             initUtilities();
         }
@@ -1114,7 +1113,7 @@ void PdfDialog::slotProcessExited(int exitCode, QProcess::ExitStatus exitStatus)
         }
 #endif
         else {
-            finishPdfAction(state);
+            finishPdfAction(true);
         }
     }
 

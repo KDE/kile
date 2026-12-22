@@ -474,7 +474,8 @@ QString LaTeXCompletionModel::stripParameters(const QString &text) const
 
 QString LaTeXCompletionModel::buildRegularCompletedText(const QString &text, int &cursorYPos, int &cursorXPos, bool checkGroup) const
 {
-    bool setCursor = true, setBullets = true;
+    const bool setCursor = KileConfig::completeCursor();
+    const bool setBullets = KileConfig::completeBullets();
     bool foundgroup = false;
     QString s;
 
@@ -544,7 +545,7 @@ QString LaTeXCompletionModel::buildRegularCompletedText(const QString &text, int
     }
 
     // some more work with groups and bullets
-    if(s.length() >= 2 && checkGroup && foundgroup && (setBullets | setCursor)) {
+    if(s.length() >= 2 && checkGroup && foundgroup && (setBullets || setCursor)) {
         int pos = 0;
 
         // search for braces, brackets and parens

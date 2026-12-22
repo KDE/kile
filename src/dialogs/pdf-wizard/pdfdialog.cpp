@@ -442,7 +442,8 @@ void PdfDialog::determineNumberOfPages(const QString &filename, bool askForPassw
 
     // run Process
     KILE_DEBUG_MAIN << "execute for NumberOfPages: " << command;
-    executeScript(command, m_tempdir->path(), scriptmode);
+    // m_tempdir does not exist yet, but no files are created anyway
+    executeScript(command, QString(), scriptmode);
 }
 
 void PdfDialog::readNumberOfPages(int scriptmode, const QString &output)

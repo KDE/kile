@@ -456,9 +456,9 @@ void PdfDialog::readNumberOfPages(int scriptmode, const QString &output)
             determineNumberOfPages(m_PdfDialog.m_edInfile->lineEdit()->text().trimmed(),true);
             return;
         } else {
-            const QRegularExpressionMatch match = QRegularExpression(QStringLiteral("\\d+")).match(output);
+            const QRegularExpressionMatch match = QRegularExpression(QStringLiteral("NumberOfPages: *(\\d+)")).match(output);
             if (match.hasMatch()) {
-                numpages = match.captured(0).toInt(&ok);
+                numpages = match.captured(1).toInt(&ok);
             }
         }
 
@@ -1079,7 +1079,12 @@ void PdfDialog::executeScript(const QString &command, const QString &dir, int sc
             this, &PdfDialog::slotProcessExited);
 
     connect(m_proc, &QProcess::errorOccurred,
-            this, [this]() { slotProcessExited(-1, QProcess::CrashExit); });
+            this, [this](QProcess::ProcessError error) {
+                // in all other cases 'finished' is emitted as well
+                if(error == QProcess::FailedToStart) {
+                    slotProcessExited(-1, QProcess::CrashExit);
+                }
+            });
 
     KILE_DEBUG_MAIN << "=== PdfDialog::runPdfutils() ====================";
     KILE_DEBUG_MAIN << "execute '" << command << "'";
@@ -1097,23 +1102,24 @@ void PdfDialog::slotProcessOutput()
 
 void PdfDialog::slotProcessExited(int exitCode, QProcess::ExitStatus exitStatus)
 {
-    if(exitCode != 0 || exitStatus != QProcess::NormalExit) {
-        if (m_scriptmode != PDF_SCRIPTMODE_TOOLS)
-            showError(i18n("An error occurred while executing the task."));
+    const bool success = (exitCode == 0 && exitStatus == QProcess::NormalExit);
+
+    if ( m_scriptmode == PDF_SCRIPTMODE_TOOLS ) {
+        // 'kpsewhich' fails if pdfpages.sty is not installed, but we still have to look for pdftk
+        initUtilities();
     }
-    else {
-        if ( m_scriptmode == PDF_SCRIPTMODE_TOOLS ) {
-            initUtilities();
-        }
 #if !LIBPOPPLER_AVAILABLE
-        else if ( m_scriptmode==PDF_SCRIPTMODE_NUMPAGES_PDFTK
-                  || m_scriptmode==PDF_SCRIPTMODE_NUMPAGES_IMAGEMAGICK
-                  || m_scriptmode==PDF_SCRIPTMODE_NUMPAGES_GHOSTSCRIPT ) {
-            readNumberOfPages(m_scriptmode,m_outputtext);
-        }
+    else if ( m_scriptmode==PDF_SCRIPTMODE_NUMPAGES_PDFTK
+              || m_scriptmode==PDF_SCRIPTMODE_NUMPAGES_IMAGEMAGICK
+              || m_scriptmode==PDF_SCRIPTMODE_NUMPAGES_GHOSTSCRIPT ) {
+        // this also handles failures, for example, if a password is required
+        readNumberOfPages(m_scriptmode,m_outputtext);
+    }
 #endif
-        else {
-            finishPdfAction(true);
+    else {
+        finishPdfAction(success);
+        if ( !success ) {
+            showError(i18n("An error occurred while executing the task."));
         }
     }
 

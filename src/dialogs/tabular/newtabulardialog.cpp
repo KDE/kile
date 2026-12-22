@@ -622,10 +622,8 @@ void NewTabularDialog::slotAccepted()
     if(properties.useMultiColumn()) {
         m_td.tagBegin = QStringLiteral("\\newcommand{\\mc}[3]{\\multicolumn{#1}{#2}{#3}}\n")
                         + m_td.tagBegin;
-    }
 
-    /* use {} if mc was defined */
-    if(properties.useMultiColumn()) {
+        /* use {} if mc was defined */
         m_td.tagBegin = QStringLiteral("{%\n") + m_td.tagBegin;
         m_td.tagEnd += QStringLiteral("}%\n");
     }

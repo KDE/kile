@@ -123,7 +123,7 @@ void Konsole::setDirectory(const QString &directory)
 
     //FIXME: KonsolePart should be extended in such a way that it isn't necessary
     //       anymore to send 'cd' commands
-    if(m_term && !directory.isEmpty() && directory != m_currentDir) {
+    if(!directory.isEmpty() && directory != m_currentDir) {
         m_term->sendInput(QChar(0x05)); // clear the shell command prompt by sending Ctrl+E and
         m_term->sendInput(QChar(0x15)); // Ctrl+U (#301653)
         m_term->sendInput(QStringLiteral(" cd ") + KShell::quoteArg(directory) + QLatin1Char('\n'));

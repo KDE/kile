@@ -234,10 +234,7 @@ bool Base::determineSource()
 
     //the basedir is determined from the current compile target
     //determined by getCompileName()
-    if(src.isEmpty()) {
-        src = m_ki->getCompileName();
-    }
-    setSource(src);
+    setSource(m_ki->getCompileName());
 
     return true;
 }

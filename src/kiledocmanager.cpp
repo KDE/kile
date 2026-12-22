@@ -540,7 +540,7 @@ KTextEditor::Document* Manager::createDocument(const QUrl &url, TextInfo *docinf
             return nullptr;
         }
         // don't add scripts to the recent files
-        if(r && docinfo->getType() != Script) {
+        if(docinfo->getType() != Script) {
             Q_EMIT(addToRecentFiles(url));
         }
     }
@@ -988,7 +988,7 @@ TextInfo* Manager::fileOpen(const QUrl &url, const QString& encoding, int index)
         Q_EMIT addToProjectView(realurl);
         loadDocumentAndViewSettings(textInfo);
     }
-    else if(view) {
+    else {
         KileProjectItem *item = itemList.first();
         item->loadDocumentAndViewSettings();
     }
@@ -1222,7 +1222,7 @@ bool Manager::fileClose(KTextEditor::Document *doc /* = 0L*/, bool closingprojec
     const QList<KileProjectItem*> items = itemsFor(docinfo);
     for(KileProjectItem *item : items) {
         //FIXME: refactor here
-        if(item && doc) {
+        if(item) {
             storeProjectItem(item, doc);
             inProject = true;
         }
@@ -1543,9 +1543,7 @@ void Manager::projectOpen(const QUrl &url, int step, int max, bool openProjectIt
     KileProject *kp = new KileProject(realurl, m_ki->extensions());
 
     if(!kp->appearsToBeValidProjectFile()) {
-        if(m_progressDialog) {
-            m_progressDialog->hide();
-        }
+        m_progressDialog->hide();
 
         KMessageBox::error(m_ki->mainWindow(), i18n("<p>The file \"%1\" cannot be opened as it does not appear to be a project file.</p>",
                            url.fileName()),
@@ -1555,9 +1553,7 @@ void Manager::projectOpen(const QUrl &url, int step, int max, bool openProjectIt
     }
 
     if(kp->getProjectFileVersion() > KILE_PROJECTFILE_VERSION) {
-        if(m_progressDialog) {
-            m_progressDialog->hide();
-        }
+        m_progressDialog->hide();
 
         KMessageBox::error(m_ki->mainWindow(), i18n("<p>The project \"%1\" cannot be opened as it was created <br/>by a newer version of Kile.</p>",
                            url.fileName()),
@@ -1567,9 +1563,7 @@ void Manager::projectOpen(const QUrl &url, int step, int max, bool openProjectIt
     }
 
     if(!kp->isOfCurrentVersion()) {
-        if(m_progressDialog) {
-            m_progressDialog->hide();
-        }
+        m_progressDialog->hide();
 
         if(KMessageBox::questionTwoActions(m_ki->mainWindow(), i18n("<p>The project file \"%1\" was created by a previous version of Kile.<br/>"
                                            "It needs to be updated before it can be opened.</p>"
@@ -1597,9 +1591,7 @@ void Manager::projectOpen(const QUrl &url, int step, int max, bool openProjectIt
     kp->load();
 
     if(kp->isInvalid()) {
-        if(m_progressDialog) {
-            m_progressDialog->hide();
-        }
+        m_progressDialog->hide();
         delete kp;
         return;
     }

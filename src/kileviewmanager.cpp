@@ -375,6 +375,7 @@ KTextEditor::View * Manager::createTextView(KileDocument::TextInfo *info, int in
 
     if(!view) {
         KMessageBox::error(m_ki->mainWindow(), i18n("Could not create an editor view."), i18n("Fatal Error"));
+        return nullptr;
     }
 
     //install a key sequence recorder on the view

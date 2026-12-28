@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:02+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2026-11-19 17:36+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -1584,7 +1584,7 @@ msgstr "Gestiona els fitxers de compleció locals en el gestor de fitxers"
 
 #: dialogs/listselector.cpp:210 dialogs/listselector.cpp:263
 #: dialogs/listselector.cpp:268 dialogs/pdf-wizard/pdfdialog.cpp:284
-#: dialogs/pdf-wizard/pdfdialog.cpp:940 dialogs/postscriptdialog.cpp:219
+#: dialogs/pdf-wizard/pdfdialog.cpp:941 dialogs/postscriptdialog.cpp:219
 #: widgets/codecompletionconfigwidget.cpp:198
 #: widgets/codecompletionconfigwidget.cpp:355
 #, kde-format
@@ -1593,7 +1593,7 @@ msgstr "sí"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lbEncryption)
 #: dialogs/listselector.cpp:214 dialogs/pdf-wizard/pdfdialog.cpp:284
-#: dialogs/pdf-wizard/pdfdialog.cpp:940
+#: dialogs/pdf-wizard/pdfdialog.cpp:941
 #: dialogs/pdf-wizard/pdfdialog_base.ui:518 dialogs/postscriptdialog.cpp:219
 #: widgets/codecompletionconfigwidget.cpp:202
 #: widgets/codecompletionconfigwidget.cpp:358
@@ -1996,8 +1996,8 @@ msgstr "Escriviu un nom curt i descrip&tiu per a l'eina:"
 msgid "PDF Wizard"
 msgstr "Assistent de PDF"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:117 dialogs/pdf-wizard/pdfdialog.cpp:722
-#: dialogs/pdf-wizard/pdfdialog.cpp:847
+#: dialogs/pdf-wizard/pdfdialog.cpp:117 dialogs/pdf-wizard/pdfdialog.cpp:723
+#: dialogs/pdf-wizard/pdfdialog.cpp:848
 #, kde-format
 msgid "Re&arrange"
 msgstr "Reorg&anitza"
@@ -2124,62 +2124,62 @@ msgstr ""
 "Introduïu la contrasenya per a este fitxer PDF\n"
 "o deixeu-la en blanc per a provar amb un altre mètode: "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:567
+#: dialogs/pdf-wizard/pdfdialog.cpp:568
 #, kde-format
 msgid "A password is necessary to set or change the current settings."
 msgstr ""
 "Es necessita una contrasenya per a establir o canviar la configuració actual."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:571
+#: dialogs/pdf-wizard/pdfdialog.cpp:572
 #, kde-format
 msgid "The permissions of this document can be changed with <i>pdftk</i>."
 msgstr "Els permisos d'este document es poden canviar amb <i>pdftk</i>."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:572
+#: dialogs/pdf-wizard/pdfdialog.cpp:573
 #, kde-format
 msgid "<i>pdftk</i> is not available, so no permission can be changed."
 msgstr ""
 "<i>pdftk</i> no està disponible, de manera que no es poden canviar els "
 "permisos."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:576
+#: dialogs/pdf-wizard/pdfdialog.cpp:577
 #, kde-format
 msgid "<i>pdftk</i> is not available, so no property can be changed."
 msgstr ""
 "<i>pdftk</i> no està disponible, de manera que no es pot canviar la "
 "propietat."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:579
+#: dialogs/pdf-wizard/pdfdialog.cpp:580
 #, kde-format
 msgid "The properties of this document can be changed with <i>pdftk</i>."
 msgstr "Les propietats d'este document es poden canviar amb <i>pdftk</i>."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:587
+#: dialogs/pdf-wizard/pdfdialog.cpp:588
 #, kde-format
 msgid "This input file is encrypted, so only <i>pdftk</i> works."
 msgstr ""
 "Este fitxer d'entrada està encriptat, de manera que sols treballa amb "
 "<i>pdftk</i>."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:588
+#: dialogs/pdf-wizard/pdfdialog.cpp:589
 #, kde-format
 msgid "A password is necessary to rearrange pages."
 msgstr "Es necessita una contrasenya per a reorganitzar les pàgines."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:589
+#: dialogs/pdf-wizard/pdfdialog.cpp:590
 #, kde-format
 msgid "This input file is encrypted, but <i>pdftk</i> is not installed."
 msgstr ""
 "Este fitxer d'entrada està encriptat, però <i>pdftk</i> no està instal·lat."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:593
+#: dialogs/pdf-wizard/pdfdialog.cpp:594
 #, kde-format
 msgid ""
 "This wizard will use <i>pdftk</i> and the LaTeX package <i>pdfpages</i>."
 msgstr ""
 "Este assistent utilitzarà <i>pdftk</i> i el paquet <i>pdfpages</i> de LaTeX."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:594
+#: dialogs/pdf-wizard/pdfdialog.cpp:595
 #, kde-format
 msgid ""
 "This wizard will only use <i>pdftk</i> (<i>pdfpages.sty</i> is not "
@@ -2188,7 +2188,7 @@ msgstr ""
 "Este assistent només utilitzarà <i>pdftk</i> (<i>pdfpages</i> no està "
 "instal·lat)."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:597
+#: dialogs/pdf-wizard/pdfdialog.cpp:598
 #, kde-format
 msgid ""
 "This wizard will only use the LaTeX package <i>pdfpages</i> (<i>pdftk</i> "
@@ -2197,14 +2197,14 @@ msgstr ""
 "Este assistent només utilitzarà <i>pdfpages</i> de LaTeX (no s'ha trobat "
 "<i>pdftk</i>)."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:598
+#: dialogs/pdf-wizard/pdfdialog.cpp:599
 #, kde-format
 msgid "This wizard can't work, because no tool was found (see help section)."
 msgstr ""
 "Este assistent no pot treballar, perquè no s'ha trobat l'eina (vegeu la "
 "secció d'ajuda)."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:603
+#: dialogs/pdf-wizard/pdfdialog.cpp:604
 #, kde-format
 msgid ""
 "<i>(Compiled without libpoppler pdf library. Not all tasks are available.)</"
@@ -2213,24 +2213,24 @@ msgstr ""
 "<i>(Ha sigut compilat sense la biblioteca pdf de libpoppler. No estaran "
 "disponibles totes les tasques).</i>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:722
+#: dialogs/pdf-wizard/pdfdialog.cpp:723
 #, kde-format
 msgid "&Update"
 msgstr "Act&ualitza"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: dialogs/pdf-wizard/pdfdialog.cpp:785 dialogs/pdf-wizard/pdfdialog_base.ui:55
+#: dialogs/pdf-wizard/pdfdialog.cpp:786 dialogs/pdf-wizard/pdfdialog_base.ui:55
 #, kde-format
 msgid "Pages:"
 msgstr "Pàgines:"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:786
+#: dialogs/pdf-wizard/pdfdialog.cpp:787
 #, kde-format
 msgid "Comma separated page list: 1,4-7,9"
 msgstr "Llista de pàgines separades per comes: 1,4-7,9"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lbParameter)
-#: dialogs/pdf-wizard/pdfdialog.cpp:791 dialogs/pdf-wizard/pdfdialog.cpp:796
+#: dialogs/pdf-wizard/pdfdialog.cpp:792 dialogs/pdf-wizard/pdfdialog.cpp:797
 #: dialogs/pdf-wizard/pdfdialog_base.ui:274 dialogs/postscriptdialog.cpp:503
 #: dialogs/postscriptdialog_base.ui:147
 #: dialogs/tabular/newtabulardialog.cpp:132
@@ -2239,17 +2239,17 @@ msgstr "Llista de pàgines separades per comes: 1,4-7,9"
 msgid "Parameter:"
 msgstr "Paràmetre:"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:792
+#: dialogs/pdf-wizard/pdfdialog.cpp:793
 #, kde-format
 msgid "All options for 'pdftk'"
 msgstr "Totes les opcions per a «pdftk»"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:797
+#: dialogs/pdf-wizard/pdfdialog.cpp:798
 #, kde-format
 msgid "All options for 'pdfpages'"
 msgstr "Totes les opcions per a «pdfpages»"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:819
+#: dialogs/pdf-wizard/pdfdialog.cpp:820
 #, kde-format
 msgid ""
 "Applies a PDF watermark to the background of a single input PDF. Pdftk uses "
@@ -2262,7 +2262,7 @@ msgstr ""
 "d'entrada. Esta pàgina s'escalarà i girarà segons siga necessari per a "
 "ajustar-se a la pàgina d'entrada."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:824
+#: dialogs/pdf-wizard/pdfdialog.cpp:825
 #, kde-format
 msgid ""
 "Applies a foreground stamp on top of the input PDF document's pages. Pdftk "
@@ -2277,12 +2277,12 @@ msgstr ""
 "d'entrada. Açò funciona millor si el segell de la pàgina PDF té un fons "
 "transparent."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:844
+#: dialogs/pdf-wizard/pdfdialog.cpp:845
 #, kde-format
 msgid "&Apply"
 msgstr "&Aplica"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:862
+#: dialogs/pdf-wizard/pdfdialog.cpp:863
 #, kde-format
 msgid ""
 "Failed to create a temporary directory.\n"
@@ -2293,7 +2293,7 @@ msgstr ""
 "\n"
 "No es pot utilitzar este assistent."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:890
+#: dialogs/pdf-wizard/pdfdialog.cpp:891
 #, kde-format
 msgid ""
 "<center>PDF-Wizard</center><br>This wizard uses 'pdftk' and the LaTeX "
@@ -2325,7 +2325,7 @@ msgstr ""
 "contingut està encriptat, però es coneix la clau. Ho heu de veure més com "
 "una petició cortesa però ferma de respectar els desitjos de l'autor.</p>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:907
+#: dialogs/pdf-wizard/pdfdialog.cpp:908
 #, kde-format
 msgid ""
 "<p><i>Information: </i>This version of Kile was compiled without libpoppler "
@@ -2336,110 +2336,110 @@ msgstr ""
 "biblioteca «libpoppler». No serà possible establir, canviar i eliminar les "
 "propietats i els permisos.</p>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:911 dialogs/pdf-wizard/pdfdialog.cpp:1701
-#: dialogs/pdf-wizard/pdfdialog.cpp:1771 kile.cpp:1070
+#: dialogs/pdf-wizard/pdfdialog.cpp:912 dialogs/pdf-wizard/pdfdialog.cpp:1707
+#: dialogs/pdf-wizard/pdfdialog.cpp:1777 kile.cpp:1070
 #, kde-format
 msgid "PDF Tools"
 msgstr "Eines PDF"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:926
+#: dialogs/pdf-wizard/pdfdialog.cpp:927
 #, kde-format
 msgid "LaTeX with 'pdfpages' package"
 msgstr "LaTeX amb paquet «pdfpages»"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:926
+#: dialogs/pdf-wizard/pdfdialog.cpp:927
 #, kde-format
 msgid "pdftk"
 msgstr "pdftk"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:927
+#: dialogs/pdf-wizard/pdfdialog.cpp:928
 #, kde-format
 msgid "Rearranging PDF file: %1"
 msgstr "Reorganitza el fitxer PDF: %1"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:935 dialogs/pdf-wizard/pdfdialog.cpp:1047
+#: dialogs/pdf-wizard/pdfdialog.cpp:936 dialogs/pdf-wizard/pdfdialog.cpp:1048
 #: dialogs/postscriptdialog.cpp:216
 #, kde-format
 msgid "***** tool:        "
 msgstr "***** eina:        "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:936 dialogs/pdf-wizard/pdfdialog.cpp:1048
+#: dialogs/pdf-wizard/pdfdialog.cpp:937 dialogs/pdf-wizard/pdfdialog.cpp:1049
 #: dialogs/postscriptdialog.cpp:217
 #, kde-format
 msgid "***** input file:  "
 msgstr "***** fitxer d'entrada:  "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:937 dialogs/postscriptdialog.cpp:218
+#: dialogs/pdf-wizard/pdfdialog.cpp:938 dialogs/postscriptdialog.cpp:218
 #, kde-format
 msgid "***** output file: "
 msgstr "***** fitxer d'eixida: "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:938 dialogs/pdf-wizard/pdfdialog.cpp:1049
+#: dialogs/pdf-wizard/pdfdialog.cpp:939 dialogs/pdf-wizard/pdfdialog.cpp:1050
 #, kde-format
 msgid "***** param:       "
 msgstr "***** paràmetre:       "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:939
+#: dialogs/pdf-wizard/pdfdialog.cpp:940
 #, kde-format
 msgid "***** command:     "
 msgstr "***** ordre:     "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:940 dialogs/postscriptdialog.cpp:219
+#: dialogs/pdf-wizard/pdfdialog.cpp:941 dialogs/postscriptdialog.cpp:219
 #, kde-format
 msgid "***** viewer:      "
 msgstr "***** visor:      "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1102
+#: dialogs/pdf-wizard/pdfdialog.cpp:1123
 #, kde-format
 msgid "An error occurred while executing the task."
 msgstr "S'ha produït un error mentre s'executava la tasca."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1158
+#: dialogs/pdf-wizard/pdfdialog.cpp:1164
 #, kde-format
 msgid "Finished with an error (wrong password)"
 msgstr "Ha finalitzat amb un error (contrasenya errònia)"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1161
+#: dialogs/pdf-wizard/pdfdialog.cpp:1167
 #, kde-format
 msgid "Finished with an error"
 msgstr "Ha finalitzat amb un error"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1175
+#: dialogs/pdf-wizard/pdfdialog.cpp:1181
 #, kde-format
 msgid "Could not create the ViewPDF tool"
 msgstr "No s'ha pogut crear l'eina ViewPDF"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1175
+#: dialogs/pdf-wizard/pdfdialog.cpp:1181
 #, kde-format
 msgid "ViewPDF"
 msgstr "ViewPDF"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1616
+#: dialogs/pdf-wizard/pdfdialog.cpp:1622
 #, kde-format
 msgid "The utility needs some parameters in this mode."
 msgstr "La utilitat necessita alguns paràmetres en este mode."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1635
+#: dialogs/pdf-wizard/pdfdialog.cpp:1641
 #, kde-format
 msgid "Illegal page list 'from-to': %1 is bigger than %2."
 msgstr "Llista de pàgines il·legal «de-a»: %1 és més gran que %2."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1639 dialogs/pdf-wizard/pdfdialog.cpp:1646
+#: dialogs/pdf-wizard/pdfdialog.cpp:1645 dialogs/pdf-wizard/pdfdialog.cpp:1652
 #, kde-format
 msgid "Illegal pagenumber: %1."
 msgstr "Número de pàgina il·legal: %1."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1659
+#: dialogs/pdf-wizard/pdfdialog.cpp:1665
 #, kde-format
 msgid "You need to define a PDF file as foreground stamp."
 msgstr "Heu de definir un fitxer PDF com a segell per al primer pla."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1660
+#: dialogs/pdf-wizard/pdfdialog.cpp:1666
 #, kde-format
 msgid "You need to define a PDF file as background watermark."
 msgstr "Heu de definir un fitxer PDF com a marca d'aigua per al fons."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1667
+#: dialogs/pdf-wizard/pdfdialog.cpp:1673
 #, kde-format
 msgid ""
 "Unknown file format: only '.pdf' is accepted as image file in this mode."
@@ -2447,62 +2447,62 @@ msgstr ""
 "Format del fitxer desconegut: només s'accepta «.pdf» com a fitxer d'imatge "
 "en este mode."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1672
+#: dialogs/pdf-wizard/pdfdialog.cpp:1678
 #, kde-format
 msgid "The given file doesn't exist."
 msgstr "El fitxer indicat no existix."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1685
+#: dialogs/pdf-wizard/pdfdialog.cpp:1691
 #, kde-format
 msgid "You need to define an output file."
 msgstr "Heu de definir un fitxer d'eixida."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1692
+#: dialogs/pdf-wizard/pdfdialog.cpp:1698
 #, kde-format
 msgid "Unknown file format: only '.pdf' is accepted as output file."
 msgstr ""
 "Format del fitxer desconegut: només s'accepta «.pdf» com a fitxer d'eixida."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1698 dialogs/postscriptdialog.cpp:477
+#: dialogs/pdf-wizard/pdfdialog.cpp:1704 dialogs/postscriptdialog.cpp:477
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr "Ja existix un fitxer anomenat «%1». Segur que voleu sobreescriure'l?"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1733 dialogs/postscriptdialog.cpp:435
+#: dialogs/pdf-wizard/pdfdialog.cpp:1739 dialogs/postscriptdialog.cpp:435
 #, kde-format
 msgid "No input file is given."
 msgstr "No s'ha proporcionat cap fitxer d'entrada."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1740
+#: dialogs/pdf-wizard/pdfdialog.cpp:1746
 #, kde-format
 msgid "Unknown file format: only '.pdf' are accepted for input files."
 msgstr ""
 "Format de fitxer desconegut: només s'accepten «.pdf» per als fitxers "
 "d'entrada."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1745 dialogs/postscriptdialog.cpp:447
+#: dialogs/pdf-wizard/pdfdialog.cpp:1751 dialogs/postscriptdialog.cpp:447
 #, kde-format
 msgid "This input file does not exist."
 msgstr "El fitxer d'entrada no existix."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1757
+#: dialogs/pdf-wizard/pdfdialog.cpp:1763
 #, kde-format
 msgid "No password is given."
 msgstr "No s'ha proporcionat cap contrasenya."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1762
+#: dialogs/pdf-wizard/pdfdialog.cpp:1768
 #, kde-format
 msgid "The password should be at least 6 characters long."
 msgstr "La contrasenya ha de tindre almenys 6 caràcters de llarg."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1771 dialogs/postscriptdialog.cpp:517
+#: dialogs/pdf-wizard/pdfdialog.cpp:1777 dialogs/postscriptdialog.cpp:517
 #: dialogs/texdocumentationdialog.cpp:432
 #, kde-format
 msgid "<center>"
 msgstr "<center>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1771 dialogs/postscriptdialog.cpp:517
+#: dialogs/pdf-wizard/pdfdialog.cpp:1777 dialogs/postscriptdialog.cpp:517
 #: dialogs/texdocumentationdialog.cpp:433
 #, kde-format
 msgid "</center>"
@@ -3111,7 +3111,7 @@ msgstr ""
 msgid "No Project Name Given"
 msgstr "No s'ha indicat cap nom de projecte"
 
-#: dialogs/projectdialogs.cpp:340 kileviewmanager.cpp:1044
+#: dialogs/projectdialogs.cpp:340 kileviewmanager.cpp:1045
 #, kde-format
 msgid "Untitled"
 msgstr "Sense títol"
@@ -4682,8 +4682,8 @@ msgstr "Neteja el text de les cel·les seleccionades i reinicia els atributs."
 msgid "Pastes a table stored in the clipboard into this wizard."
 msgstr "Apega una taula emmagatzemada en el porta-retalls dins este assistent."
 
-#: dialogs/tabular/newtabulardialog.cpp:653
-#: dialogs/tabular/newtabulardialog.cpp:675
+#: dialogs/tabular/newtabulardialog.cpp:651
+#: dialogs/tabular/newtabulardialog.cpp:673
 #, kde-format
 msgid ""
 "Setting the new size for the table will delete content. Are you sure to set "
@@ -4692,8 +4692,8 @@ msgstr ""
 "Mentre s'establix la mida nova per a la taula se suprimirà el contingut. "
 "Segur que voleu establir la mida nova?"
 
-#: dialogs/tabular/newtabulardialog.cpp:653
-#: dialogs/tabular/newtabulardialog.cpp:675
+#: dialogs/tabular/newtabulardialog.cpp:651
+#: dialogs/tabular/newtabulardialog.cpp:673
 #, kde-format
 msgid "Resizing table"
 msgstr "S'està redimensionant la taula"
@@ -4949,7 +4949,7 @@ msgstr ""
 "Llocs web (HTML) (*.html *.htm);;Documents (PDF, PS, DVI, EPUB) (*.ps *.pdf "
 "*.dvi *.epub);;Tots els fitxers (*)"
 
-#: dialogs/userhelpdialog.cpp:434 kileactions.cpp:378 kiledocmanager.cpp:2123
+#: dialogs/userhelpdialog.cpp:434 kileactions.cpp:378 kiledocmanager.cpp:2115
 #, kde-format
 msgid "Select File"
 msgstr "Trieu un fitxer"
@@ -6201,8 +6201,8 @@ msgstr "Obri tots els fitxers del &projecte"
 msgid "Find in &Project..."
 msgstr "Busca en el &projecte…"
 
-#: kile.cpp:915 kile.cpp:1046 kile.cpp:2205 kiledocmanager.cpp:1975
-#: kiledocmanager.cpp:1985
+#: kile.cpp:915 kile.cpp:1046 kile.cpp:2205 kiledocmanager.cpp:1967
+#: kiledocmanager.cpp:1977
 #, kde-format
 msgid "Clean"
 msgstr "Neteja"
@@ -7486,8 +7486,8 @@ msgstr ""
 msgid "Could Not Refresh Project Tree"
 msgstr "No s'ha pogut actualitzar l'arbre del projecte"
 
-#: kiledocmanager.cpp:1374 kiledocmanager.cpp:2144 kiledocmanager.cpp:2214
-#: kiledocmanager.cpp:2249
+#: kiledocmanager.cpp:1374 kiledocmanager.cpp:2136 kiledocmanager.cpp:2206
+#: kiledocmanager.cpp:2241
 #, kde-format
 msgid "Select Project"
 msgstr "Trieu el projecte"
@@ -7551,7 +7551,7 @@ msgstr ""
 msgid "Could Not Open Project"
 msgstr "No s'ha pogut obrir el projecte"
 
-#: kiledocmanager.cpp:1550
+#: kiledocmanager.cpp:1548
 #, kde-format
 msgid ""
 "<p>The file \"%1\" cannot be opened as it does not appear to be a project "
@@ -7560,12 +7560,12 @@ msgstr ""
 "<p>No s'ha pogut obrir el fitxer «%1», ja que no pareix que siga un fitxer "
 "de projecte.</p>"
 
-#: kiledocmanager.cpp:1552
+#: kiledocmanager.cpp:1550
 #, kde-format
 msgid "Impossible to Open Project File"
 msgstr "Impossible obrir el fitxer del projecte"
 
-#: kiledocmanager.cpp:1562
+#: kiledocmanager.cpp:1558
 #, kde-format
 msgid ""
 "<p>The project \"%1\" cannot be opened as it was created <br/>by a newer "
@@ -7574,12 +7574,12 @@ msgstr ""
 "<p>No s'ha pogut obrir el projecte «%1», ja que es va crear <br/>amb una "
 "versió més nova de Kile.</p>"
 
-#: kiledocmanager.cpp:1564
+#: kiledocmanager.cpp:1560
 #, kde-format
 msgid "Impossible to Open Project"
 msgstr "Impossible obrir el projecte"
 
-#: kiledocmanager.cpp:1574
+#: kiledocmanager.cpp:1568
 #, kde-format
 msgid ""
 "<p>The project file \"%1\" was created by a previous version of Kile.<br/>It "
@@ -7589,12 +7589,12 @@ msgstr ""
 "<p>El fitxer de projecte «%1» s'ha creat amb una versió més nova de Kile.<br/"
 "> Cal actualitzar-lo abans que es puga obrir</p><p>El voleu actualitzar?</p>"
 
-#: kiledocmanager.cpp:1577
+#: kiledocmanager.cpp:1571
 #, kde-format
 msgid "Project File Needs to be Updated"
 msgstr "Cal actualitzar el fitxer del projecte"
 
-#: kiledocmanager.cpp:1584
+#: kiledocmanager.cpp:1578
 #, kde-format
 msgid ""
 "<p>The project file \"%1\" could be not updated.</p><p>Do you want to remove "
@@ -7603,22 +7603,22 @@ msgstr ""
 "<p>El fitxer del projecte «%1» no es pot actualitzar.</p><p>Voleu eliminar "
 "este projecte de la llista de projectes recents?</p>"
 
-#: kiledocmanager.cpp:1586
+#: kiledocmanager.cpp:1580
 #, kde-format
 msgid "Could Not Update Project File"
 msgstr "No s'ha pogut actualitzar el fitxer de projecte"
 
-#: kiledocmanager.cpp:1686
+#: kiledocmanager.cpp:1678
 #, kde-format
 msgid "Open Project"
 msgstr "Obri un projecte"
 
-#: kiledocmanager.cpp:1705
+#: kiledocmanager.cpp:1697
 #, kde-format
 msgid "Save Project"
 msgstr "Guarda el projecte"
 
-#: kiledocmanager.cpp:1755
+#: kiledocmanager.cpp:1747
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7629,27 +7629,27 @@ msgstr ""
 "document que estiga associat amb el projecte que voleu guardar, i després "
 "seleccioneu de nou Guarda en el projecte."
 
-#: kiledocmanager.cpp:1755
+#: kiledocmanager.cpp:1747
 #, kde-format
 msgid "Could Determine Active Project"
 msgstr "S'ha pogut determinar el projecte actiu"
 
-#: kiledocmanager.cpp:1776
+#: kiledocmanager.cpp:1768
 #, kde-format
 msgid "Add Files to Project"
 msgstr "Afig fitxers al projecte"
 
-#: kiledocmanager.cpp:1789
+#: kiledocmanager.cpp:1781
 #, kde-format
 msgid "Add Files"
 msgstr "Afig fitxers"
 
-#: kiledocmanager.cpp:1792
+#: kiledocmanager.cpp:1784
 #, kde-format
 msgid "Add"
 msgstr "Afig"
 
-#: kiledocmanager.cpp:1807
+#: kiledocmanager.cpp:1799
 #, kde-format
 msgid ""
 "There are no projects opened. Please open the project you want to add files "
@@ -7658,17 +7658,17 @@ msgstr ""
 "No hi ha cap projecte obert. Per favor, obriu el projecte al qual voleu "
 "afegir fitxers, i després seleccioneu Afig fitxers de nou."
 
-#: kiledocmanager.cpp:1807 kiledocmanager.cpp:1842
+#: kiledocmanager.cpp:1799 kiledocmanager.cpp:1834
 #, kde-format
 msgid "Could Not Determine Active Project"
 msgstr "No s'ha pogut determinar el projecte actiu"
 
-#: kiledocmanager.cpp:1833
+#: kiledocmanager.cpp:1825
 #, kde-format
 msgid "Project Options For"
 msgstr "Opcions de projecte per a"
 
-#: kiledocmanager.cpp:1842
+#: kiledocmanager.cpp:1834
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7679,12 +7679,12 @@ msgstr ""
 "document que estiga associat amb el projecte que voleu modificar, i després "
 "seleccioneu de nou Opcions en el projecte."
 
-#: kiledocmanager.cpp:1868
+#: kiledocmanager.cpp:1860
 #, kde-format
 msgid "Close Project"
 msgstr "Tanca el projecte"
 
-#: kiledocmanager.cpp:1919
+#: kiledocmanager.cpp:1911
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7695,77 +7695,77 @@ msgstr ""
 "document que estiga associat amb el projecte que voleu tancar, i després "
 "seleccioneu de nou Tanca en el projecte."
 
-#: kiledocmanager.cpp:1919
+#: kiledocmanager.cpp:1911
 #, kde-format
 msgid "Could Not Close Project"
 msgstr "No s'ha pogut tancar el projecte"
 
-#: kiledocmanager.cpp:1974
+#: kiledocmanager.cpp:1966
 #, kde-format
 msgid "Nothing to clean for %1"
 msgstr "No hi ha res que s'haja de netejar per a %1"
 
-#: kiledocmanager.cpp:1984
+#: kiledocmanager.cpp:1976
 #, kde-format
 msgid "Cleaning %1: %2"
 msgstr "S'està netejant %1: %2"
 
-#: kiledocmanager.cpp:2057
+#: kiledocmanager.cpp:2049
 #, kde-format
 msgid "Switch Project"
 msgstr "Canvia de projecte"
 
-#: kiledocmanager.cpp:2113
+#: kiledocmanager.cpp:2105
 #, kde-format
 msgid "Select Files to Remove"
 msgstr "Trieu els fitxers que s'han d'eliminar"
 
-#: kiledocmanager.cpp:2126 kiledocmanager.cpp:2129
+#: kiledocmanager.cpp:2118 kiledocmanager.cpp:2121
 #, kde-format
 msgid "Show Project Files"
 msgstr "Mostra els fitxers del projecte"
 
-#: kiledocmanager.cpp:2126 kiledocmanager.cpp:2172
+#: kiledocmanager.cpp:2118 kiledocmanager.cpp:2164
 #, kde-format
 msgid "project configuration file"
 msgstr "fitxer de configuració del projecte"
 
-#: kiledocmanager.cpp:2129 kiledocmanager.cpp:2175
+#: kiledocmanager.cpp:2121 kiledocmanager.cpp:2167
 #, kde-format
 msgid "graphics file"
 msgstr "fitxer de gràfics"
 
-#: kiledocmanager.cpp:2172 kiledocmanager.cpp:2175
+#: kiledocmanager.cpp:2164 kiledocmanager.cpp:2167
 #, kde-format
 msgid "Open All Project Files"
 msgstr "Obri tots els fitxers del projecte"
 
-#: kiledocmanager.cpp:2207
+#: kiledocmanager.cpp:2199
 #, kde-format
 msgid "not opened: %1 (%2)"
 msgstr "no obert: %1 (%2)"
 
-#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2265
+#: kiledocmanager.cpp:2222 kiledocmanager.cpp:2257
 #, kde-format
 msgid "Project Files"
 msgstr "Fitxers del projecte"
 
-#: kiledocmanager.cpp:2238 kiledocmanager.cpp:2275
+#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2267
 #, kde-format
 msgid "Could not determine the selected file."
 msgstr "No s'ha pogut determinar el fitxer seleccionat."
 
-#: kiledocmanager.cpp:2238 kiledocmanager.cpp:2275
+#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2267
 #, kde-format
 msgid "Project Error"
 msgstr "S'ha produït un error de projecte"
 
-#: kiledocmanager.cpp:2342
+#: kiledocmanager.cpp:2334
 #, kde-format
 msgid "Opening Project..."
 msgstr "S'està obrint el projecte…"
 
-#: kiledocmanager.cpp:2345
+#: kiledocmanager.cpp:2337
 #, kde-format
 msgid "Scanning project files..."
 msgstr "S'estan explorant els fitxers del projecte…"
@@ -10579,23 +10579,23 @@ msgstr "El fitxer %1 no existix."
 msgid "The file %1 is not readable."
 msgstr "El fitxer %1 no es pot llegir."
 
-#: kiletool.cpp:638
+#: kiletool.cpp:635
 #, kde-format
 msgid "The document %1 is not a LaTeX root document; continue anyway?"
 msgstr ""
 "El document %1 no és un document arrel de LaTeX; continue de totes maneres?"
 
-#: kiletool.cpp:638
+#: kiletool.cpp:635
 #, kde-format
 msgid "Continue?"
 msgstr "Voleu continuar?"
 
-#: kiletool.cpp:650
+#: kiletool.cpp:647
 #, kde-format
 msgid "The file %1/%2 does not exist; did you compile the source file?"
 msgstr "El fitxer %1/%2 no existix; heu compilat el fitxer d'origen?"
 
-#: kiletool.cpp:670
+#: kiletool.cpp:667
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -10606,17 +10606,17 @@ msgstr ""
 "document que estiga associat amb el projecte que voleu arxivar, i després "
 "seleccioneu de nou Arxiva en el projecte."
 
-#: kiletool.cpp:674
+#: kiletool.cpp:671
 #, kde-format
 msgid "No files have been chosen for archiving."
 msgstr "No s'ha seleccionat cap fitxer per a arxivar."
 
-#: kiletool.cpp:690
+#: kiletool.cpp:687
 #, kde-format
 msgid "Archive Project"
 msgstr "Arxiva el projecte"
 
-#: kiletool.cpp:816 kiletoolmanager.cpp:284
+#: kiletool.cpp:813 kiletoolmanager.cpp:284
 #, kde-format
 msgid "Unknown tool %1."
 msgstr "Eina desconeguda %1."
@@ -10732,7 +10732,7 @@ msgstr "Vi&sualitza"
 
 #. i18n: ectx: Menu (menu_document_viewer)
 #. i18n: ectx: property (title), widget (QGroupBox, documentViewerGroupBox)
-#: kileui.rc:127 kileviewmanager.cpp:1159 widgets/appearanceconfigwidget.ui:55
+#: kileui.rc:127 kileviewmanager.cpp:1160 widgets/appearanceconfigwidget.ui:55
 #: widgets/generalconfigwidget.ui:156
 #, kde-format
 msgid "Document Viewer"
@@ -11043,27 +11043,27 @@ msgstr "No s'ha pogut crear un visor de l'editor."
 msgid "Fatal Error"
 msgstr "Error fatal"
 
-#: kileviewmanager.cpp:842
+#: kileviewmanager.cpp:843
 #, kde-format
 msgid "&QuickPreview Selection"
 msgstr "Vista prèvia &ràpida de selecció"
 
-#: kileviewmanager.cpp:843
+#: kileviewmanager.cpp:844
 #, kde-format
 msgid "&QuickPreview Environment"
 msgstr "Vista prèvia &ràpida d'entorn"
 
-#: kileviewmanager.cpp:844
+#: kileviewmanager.cpp:845
 #, kde-format
 msgid "&QuickPreview Math"
 msgstr "Vista prèvia &ràpida matemàtica"
 
-#: kileviewmanager.cpp:1132
+#: kileviewmanager.cpp:1133
 #, kde-format
 msgid "Print Compiled Document..."
 msgstr "Imprimix el document compilat…"
 
-#: kileviewmanager.cpp:1138
+#: kileviewmanager.cpp:1139
 #, kde-format
 msgid "Print Preview For Compiled Document..."
 msgstr "Imprimix una vista prèvia per al document compilat…"

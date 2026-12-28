@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kile\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 01:02+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2020-09-13 15:43+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -1580,7 +1580,7 @@ msgstr "Håndtér de lokale fuldførelsesfiler i filhåndteringen"
 
 #: dialogs/listselector.cpp:210 dialogs/listselector.cpp:263
 #: dialogs/listselector.cpp:268 dialogs/pdf-wizard/pdfdialog.cpp:284
-#: dialogs/pdf-wizard/pdfdialog.cpp:940 dialogs/postscriptdialog.cpp:219
+#: dialogs/pdf-wizard/pdfdialog.cpp:941 dialogs/postscriptdialog.cpp:219
 #: widgets/codecompletionconfigwidget.cpp:198
 #: widgets/codecompletionconfigwidget.cpp:355
 #, kde-format
@@ -1589,7 +1589,7 @@ msgstr "ja"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lbEncryption)
 #: dialogs/listselector.cpp:214 dialogs/pdf-wizard/pdfdialog.cpp:284
-#: dialogs/pdf-wizard/pdfdialog.cpp:940
+#: dialogs/pdf-wizard/pdfdialog.cpp:941
 #: dialogs/pdf-wizard/pdfdialog_base.ui:518 dialogs/postscriptdialog.cpp:219
 #: widgets/codecompletionconfigwidget.cpp:202
 #: widgets/codecompletionconfigwidget.cpp:358
@@ -1991,8 +1991,8 @@ msgstr "Skriv et kort beskrivende navn for &værktøjet:"
 msgid "PDF Wizard"
 msgstr "PDF-guide"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:117 dialogs/pdf-wizard/pdfdialog.cpp:722
-#: dialogs/pdf-wizard/pdfdialog.cpp:847
+#: dialogs/pdf-wizard/pdfdialog.cpp:117 dialogs/pdf-wizard/pdfdialog.cpp:723
+#: dialogs/pdf-wizard/pdfdialog.cpp:848
 #, kde-format
 msgid "Re&arrange"
 msgstr "Om&arrangér"
@@ -2119,55 +2119,55 @@ msgstr ""
 "Angiv adgangskoden for denne PDF-fil\n"
 "eller lad det være tomt for at prøve en anden metode: "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:567
+#: dialogs/pdf-wizard/pdfdialog.cpp:568
 #, kde-format
 msgid "A password is necessary to set or change the current settings."
 msgstr ""
 "En adgangskode er nødvendig for at angive eller ændre de nuværende "
 "indstillinger."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:571
+#: dialogs/pdf-wizard/pdfdialog.cpp:572
 #, kde-format
 msgid "The permissions of this document can be changed with <i>pdftk</i>."
 msgstr "Rettighederne for dette dokument kan ændres med <i>pdftk</i>."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:572
+#: dialogs/pdf-wizard/pdfdialog.cpp:573
 #, kde-format
 msgid "<i>pdftk</i> is not available, so no permission can be changed."
 msgstr "<i>pdftk</i> er ikke tilgængelig, så rettigheder kan ikke ændres."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:576
+#: dialogs/pdf-wizard/pdfdialog.cpp:577
 #, kde-format
 msgid "<i>pdftk</i> is not available, so no property can be changed."
 msgstr "<i>pdftk</i> er ikke tilgængelig, så egenskaber kan ikke ændres."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:579
+#: dialogs/pdf-wizard/pdfdialog.cpp:580
 #, kde-format
 msgid "The properties of this document can be changed with <i>pdftk</i>."
 msgstr "Egenskaberne for dette dokument kan ændres med <i>pdftk</i>."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:587
+#: dialogs/pdf-wizard/pdfdialog.cpp:588
 #, kde-format
 msgid "This input file is encrypted, so only <i>pdftk</i> works."
 msgstr "Denne input-fil er krypteret, så kun <i>pdftk</i> virker."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:588
+#: dialogs/pdf-wizard/pdfdialog.cpp:589
 #, kde-format
 msgid "A password is necessary to rearrange pages."
 msgstr "En adgangskode er nødvendig for at omarragere sider."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:589
+#: dialogs/pdf-wizard/pdfdialog.cpp:590
 #, kde-format
 msgid "This input file is encrypted, but <i>pdftk</i> is not installed."
 msgstr "Denne input-fil er krypteret, men <i>pdftk</i> er ikke installeret."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:593
+#: dialogs/pdf-wizard/pdfdialog.cpp:594
 #, kde-format
 msgid ""
 "This wizard will use <i>pdftk</i> and the LaTeX package <i>pdfpages</i>."
 msgstr "Denne guide vil bruge <i>pdftk</i> og LaTeX-pakken <i>pdfpages</i>."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:594
+#: dialogs/pdf-wizard/pdfdialog.cpp:595
 #, kde-format
 msgid ""
 "This wizard will only use <i>pdftk</i> (<i>pdfpages.sty</i> is not "
@@ -2175,7 +2175,7 @@ msgid ""
 msgstr ""
 "Denne guide vil kun bruge <i>pdftk</i> (<i>pdfpages</i> er ikke installeret)."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:597
+#: dialogs/pdf-wizard/pdfdialog.cpp:598
 #, kde-format
 msgid ""
 "This wizard will only use the LaTeX package <i>pdfpages</i> (<i>pdftk</i> "
@@ -2184,14 +2184,14 @@ msgstr ""
 "Denne guide vil kun bruge LaTeX-pakken <i>pdfpages</i> (<i>pdftk</i> blev "
 "ikke fundet)."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:598
+#: dialogs/pdf-wizard/pdfdialog.cpp:599
 #, kde-format
 msgid "This wizard can't work, because no tool was found (see help section)."
 msgstr ""
 "Denne guide kan ikke fungere, da ingen værktøjer blev fundet (se "
 "hjælpsektionen)."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:603
+#: dialogs/pdf-wizard/pdfdialog.cpp:604
 #, kde-format
 msgid ""
 "<i>(Compiled without libpoppler pdf library. Not all tasks are available.)</"
@@ -2200,24 +2200,24 @@ msgstr ""
 "<i>(Bygget uden pdf-biblioteket libpoppler. Ikke alle opgaver er "
 "tilgængelige.)</i>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:722
+#: dialogs/pdf-wizard/pdfdialog.cpp:723
 #, kde-format
 msgid "&Update"
 msgstr "&Opdatér"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: dialogs/pdf-wizard/pdfdialog.cpp:785 dialogs/pdf-wizard/pdfdialog_base.ui:55
+#: dialogs/pdf-wizard/pdfdialog.cpp:786 dialogs/pdf-wizard/pdfdialog_base.ui:55
 #, kde-format
 msgid "Pages:"
 msgstr "Sider:"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:786
+#: dialogs/pdf-wizard/pdfdialog.cpp:787
 #, kde-format
 msgid "Comma separated page list: 1,4-7,9"
 msgstr "Kommaadskilt liste over sider: 1,4-7,9"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lbParameter)
-#: dialogs/pdf-wizard/pdfdialog.cpp:791 dialogs/pdf-wizard/pdfdialog.cpp:796
+#: dialogs/pdf-wizard/pdfdialog.cpp:792 dialogs/pdf-wizard/pdfdialog.cpp:797
 #: dialogs/pdf-wizard/pdfdialog_base.ui:274 dialogs/postscriptdialog.cpp:503
 #: dialogs/postscriptdialog_base.ui:147
 #: dialogs/tabular/newtabulardialog.cpp:132
@@ -2226,17 +2226,17 @@ msgstr "Kommaadskilt liste over sider: 1,4-7,9"
 msgid "Parameter:"
 msgstr "Parameter:"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:792
+#: dialogs/pdf-wizard/pdfdialog.cpp:793
 #, kde-format
 msgid "All options for 'pdftk'"
 msgstr "Alle tilvalg til \"pdftk\""
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:797
+#: dialogs/pdf-wizard/pdfdialog.cpp:798
 #, kde-format
 msgid "All options for 'pdfpages'"
 msgstr "Alle tilvalg til \"pdfpages\""
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:819
+#: dialogs/pdf-wizard/pdfdialog.cpp:820
 #, kde-format
 msgid ""
 "Applies a PDF watermark to the background of a single input PDF. Pdftk uses "
@@ -2249,7 +2249,7 @@ msgstr ""
 "input-PDF'en. Denne side skaleres og roteres efter behov for at passe til "
 "input-siden."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:824
+#: dialogs/pdf-wizard/pdfdialog.cpp:825
 #, kde-format
 msgid ""
 "Applies a foreground stamp on top of the input PDF document's pages. Pdftk "
@@ -2263,12 +2263,12 @@ msgstr ""
 "input-siden. Dette fungerer bedst hvis stempel-PDF-siden har gennemsigtig "
 "baggrund."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:844
+#: dialogs/pdf-wizard/pdfdialog.cpp:845
 #, kde-format
 msgid "&Apply"
 msgstr "&Anvend"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:862
+#: dialogs/pdf-wizard/pdfdialog.cpp:863
 #, kde-format
 msgid ""
 "Failed to create a temporary directory.\n"
@@ -2279,7 +2279,7 @@ msgstr ""
 "\n"
 "Denne guide kan ikke bruges."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:890
+#: dialogs/pdf-wizard/pdfdialog.cpp:891
 #, kde-format
 msgid ""
 "<center>PDF-Wizard</center><br>This wizard uses 'pdftk' and the LaTeX "
@@ -2310,7 +2310,7 @@ msgstr ""
 "sikkerhed. Indholdet krypteres, men nøglen er kendt. Du bør se det som et "
 "høfligt men bestemt ønske om at respektere ophavsmandens ønsker.</p>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:907
+#: dialogs/pdf-wizard/pdfdialog.cpp:908
 #, kde-format
 msgid ""
 "<p><i>Information: </i>This version of Kile was compiled without libpoppler "
@@ -2321,169 +2321,169 @@ msgstr ""
 "libpoppler. Indstilling, ændring og fjernelse af egenskaber og rettigheder "
 "er ikke muligt.</p>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:911 dialogs/pdf-wizard/pdfdialog.cpp:1701
-#: dialogs/pdf-wizard/pdfdialog.cpp:1771 kile.cpp:1070
+#: dialogs/pdf-wizard/pdfdialog.cpp:912 dialogs/pdf-wizard/pdfdialog.cpp:1707
+#: dialogs/pdf-wizard/pdfdialog.cpp:1777 kile.cpp:1070
 #, kde-format
 msgid "PDF Tools"
 msgstr "PDF-værktøjer"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:926
+#: dialogs/pdf-wizard/pdfdialog.cpp:927
 #, kde-format
 msgid "LaTeX with 'pdfpages' package"
 msgstr "LaTeX med pakken \"pdfpages\""
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:926
+#: dialogs/pdf-wizard/pdfdialog.cpp:927
 #, kde-format
 msgid "pdftk"
 msgstr "pdftk"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:927
+#: dialogs/pdf-wizard/pdfdialog.cpp:928
 #, kde-format
 msgid "Rearranging PDF file: %1"
 msgstr "Omarrangering af PDF-fil: %1"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:935 dialogs/pdf-wizard/pdfdialog.cpp:1047
+#: dialogs/pdf-wizard/pdfdialog.cpp:936 dialogs/pdf-wizard/pdfdialog.cpp:1048
 #: dialogs/postscriptdialog.cpp:216
 #, kde-format
 msgid "***** tool:        "
 msgstr "***** værktøj:     "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:936 dialogs/pdf-wizard/pdfdialog.cpp:1048
+#: dialogs/pdf-wizard/pdfdialog.cpp:937 dialogs/pdf-wizard/pdfdialog.cpp:1049
 #: dialogs/postscriptdialog.cpp:217
 #, kde-format
 msgid "***** input file:  "
 msgstr "***** inputfil:  "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:937 dialogs/postscriptdialog.cpp:218
+#: dialogs/pdf-wizard/pdfdialog.cpp:938 dialogs/postscriptdialog.cpp:218
 #, kde-format
 msgid "***** output file: "
 msgstr "***** output-fil: "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:938 dialogs/pdf-wizard/pdfdialog.cpp:1049
+#: dialogs/pdf-wizard/pdfdialog.cpp:939 dialogs/pdf-wizard/pdfdialog.cpp:1050
 #, kde-format
 msgid "***** param:       "
 msgstr "***** param:       "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:939
+#: dialogs/pdf-wizard/pdfdialog.cpp:940
 #, kde-format
 msgid "***** command:     "
 msgstr "***** kommando:     "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:940 dialogs/postscriptdialog.cpp:219
+#: dialogs/pdf-wizard/pdfdialog.cpp:941 dialogs/postscriptdialog.cpp:219
 #, kde-format
 msgid "***** viewer:      "
 msgstr "***** visning:     "
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1102
+#: dialogs/pdf-wizard/pdfdialog.cpp:1123
 #, kde-format
 msgid "An error occurred while executing the task."
 msgstr "En fejl opstod under udførsel af opgaven."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1158
+#: dialogs/pdf-wizard/pdfdialog.cpp:1164
 #, kde-format
 msgid "Finished with an error (wrong password)"
 msgstr "Afsluttede med en fejl (forkert adgangskode)"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1161
+#: dialogs/pdf-wizard/pdfdialog.cpp:1167
 #, kde-format
 msgid "Finished with an error"
 msgstr "Afsluttede med en fejl"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1175
+#: dialogs/pdf-wizard/pdfdialog.cpp:1181
 #, kde-format
 msgid "Could not create the ViewPDF tool"
 msgstr "Kunne ikke oprette ViewPDF-værktøjet"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1175
+#: dialogs/pdf-wizard/pdfdialog.cpp:1181
 #, kde-format
 msgid "ViewPDF"
 msgstr "ViewPDF"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1616
+#: dialogs/pdf-wizard/pdfdialog.cpp:1622
 #, kde-format
 msgid "The utility needs some parameters in this mode."
 msgstr "Værktøjet kræver nogle parametre i denne tilstand."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1635
+#: dialogs/pdf-wizard/pdfdialog.cpp:1641
 #, kde-format
 msgid "Illegal page list 'from-to': %1 is bigger than %2."
 msgstr "Ulovlig sideliste \"fra-til\": %1 er større end %2."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1639 dialogs/pdf-wizard/pdfdialog.cpp:1646
+#: dialogs/pdf-wizard/pdfdialog.cpp:1645 dialogs/pdf-wizard/pdfdialog.cpp:1652
 #, kde-format
 msgid "Illegal pagenumber: %1."
 msgstr "Ulovligt sidenummer: %1."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1659
+#: dialogs/pdf-wizard/pdfdialog.cpp:1665
 #, kde-format
 msgid "You need to define a PDF file as foreground stamp."
 msgstr "Du skal definere en PDF-fil som stempel i forgrunden."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1660
+#: dialogs/pdf-wizard/pdfdialog.cpp:1666
 #, kde-format
 msgid "You need to define a PDF file as background watermark."
 msgstr "Du skal definere en PDF-fil som vandmærke i baggrunden."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1667
+#: dialogs/pdf-wizard/pdfdialog.cpp:1673
 #, kde-format
 msgid ""
 "Unknown file format: only '.pdf' is accepted as image file in this mode."
 msgstr ""
 "Ukendt filformat: Kun \".pdf\" accepteres som billedfil i denne tilstand."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1672
+#: dialogs/pdf-wizard/pdfdialog.cpp:1678
 #, kde-format
 msgid "The given file doesn't exist."
 msgstr "Denne angivne fil findes ikke."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1685
+#: dialogs/pdf-wizard/pdfdialog.cpp:1691
 #, kde-format
 msgid "You need to define an output file."
 msgstr "Du skal definere en output-fil."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1692
+#: dialogs/pdf-wizard/pdfdialog.cpp:1698
 #, kde-format
 msgid "Unknown file format: only '.pdf' is accepted as output file."
 msgstr "Ukendt filformat: Kun \".pdf\" accepteres som output-fil."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1698 dialogs/postscriptdialog.cpp:477
+#: dialogs/pdf-wizard/pdfdialog.cpp:1704 dialogs/postscriptdialog.cpp:477
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr "En fil ved navn \"%1\" findes allerede. Vil du overskrive den?"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1733 dialogs/postscriptdialog.cpp:435
+#: dialogs/pdf-wizard/pdfdialog.cpp:1739 dialogs/postscriptdialog.cpp:435
 #, kde-format
 msgid "No input file is given."
 msgstr "Ingen inputfil angivet."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1740
+#: dialogs/pdf-wizard/pdfdialog.cpp:1746
 #, kde-format
 msgid "Unknown file format: only '.pdf' are accepted for input files."
 msgstr "Ukendt filformat: Kun \".pdf\" accepteres som input-filer."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1745 dialogs/postscriptdialog.cpp:447
+#: dialogs/pdf-wizard/pdfdialog.cpp:1751 dialogs/postscriptdialog.cpp:447
 #, kde-format
 msgid "This input file does not exist."
 msgstr "Denne inputfil findes ikke."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1757
+#: dialogs/pdf-wizard/pdfdialog.cpp:1763
 #, kde-format
 msgid "No password is given."
 msgstr "Ingen adgangskode angivet."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1762
+#: dialogs/pdf-wizard/pdfdialog.cpp:1768
 #, kde-format
 msgid "The password should be at least 6 characters long."
 msgstr "Adgangskoden skal være mindst 6 tegn lang."
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1771 dialogs/postscriptdialog.cpp:517
+#: dialogs/pdf-wizard/pdfdialog.cpp:1777 dialogs/postscriptdialog.cpp:517
 #: dialogs/texdocumentationdialog.cpp:432
 #, kde-format
 msgid "<center>"
 msgstr "<center>"
 
-#: dialogs/pdf-wizard/pdfdialog.cpp:1771 dialogs/postscriptdialog.cpp:517
+#: dialogs/pdf-wizard/pdfdialog.cpp:1777 dialogs/postscriptdialog.cpp:517
 #: dialogs/texdocumentationdialog.cpp:433
 #, kde-format
 msgid "</center>"
@@ -3088,7 +3088,7 @@ msgstr ""
 msgid "No Project Name Given"
 msgstr "Intet projektnavn angivet"
 
-#: dialogs/projectdialogs.cpp:340 kileviewmanager.cpp:1044
+#: dialogs/projectdialogs.cpp:340 kileviewmanager.cpp:1045
 #, kde-format
 msgid "Untitled"
 msgstr "Unavngivet"
@@ -4637,8 +4637,8 @@ msgstr "Rydder teksten i de valgte celler og nulstiller deres attributter."
 msgid "Pastes a table stored in the clipboard into this wizard."
 msgstr "Indsætter en tabel der er gemt i udklipsholderen i denne guide."
 
-#: dialogs/tabular/newtabulardialog.cpp:653
-#: dialogs/tabular/newtabulardialog.cpp:675
+#: dialogs/tabular/newtabulardialog.cpp:651
+#: dialogs/tabular/newtabulardialog.cpp:673
 #, kde-format
 msgid ""
 "Setting the new size for the table will delete content. Are you sure to set "
@@ -4647,8 +4647,8 @@ msgstr ""
 "Hvis den nye størrelse anvendes til tabellen, vil indhold blive slettet. Vil "
 "du anvende den nye størrelse?"
 
-#: dialogs/tabular/newtabulardialog.cpp:653
-#: dialogs/tabular/newtabulardialog.cpp:675
+#: dialogs/tabular/newtabulardialog.cpp:651
+#: dialogs/tabular/newtabulardialog.cpp:673
 #, kde-format
 msgid "Resizing table"
 msgstr "Ændrer tabelstørrelse"
@@ -4905,7 +4905,7 @@ msgstr ""
 "Websider (HTML) (*.html *.htm);;Dokumenter (PDF, PS, DVI, EPUB) (*.ps *.pdf "
 "*.dvi *.epub);;Alle filer (*)"
 
-#: dialogs/userhelpdialog.cpp:434 kileactions.cpp:378 kiledocmanager.cpp:2123
+#: dialogs/userhelpdialog.cpp:434 kileactions.cpp:378 kiledocmanager.cpp:2115
 #, kde-format
 msgid "Select File"
 msgstr "Vælg fil"
@@ -6153,8 +6153,8 @@ msgstr "Åbn alle &projektfiler"
 msgid "Find in &Project..."
 msgstr "Find i &projekt..."
 
-#: kile.cpp:915 kile.cpp:1046 kile.cpp:2205 kiledocmanager.cpp:1975
-#: kiledocmanager.cpp:1985
+#: kile.cpp:915 kile.cpp:1046 kile.cpp:2205 kiledocmanager.cpp:1967
+#: kiledocmanager.cpp:1977
 #, kde-format
 msgid "Clean"
 msgstr "Ryd"
@@ -7396,8 +7396,8 @@ msgstr ""
 msgid "Could Not Refresh Project Tree"
 msgstr "Kunne ikke genopfriske projekttræ"
 
-#: kiledocmanager.cpp:1374 kiledocmanager.cpp:2144 kiledocmanager.cpp:2214
-#: kiledocmanager.cpp:2249
+#: kiledocmanager.cpp:1374 kiledocmanager.cpp:2136 kiledocmanager.cpp:2206
+#: kiledocmanager.cpp:2241
 #, kde-format
 msgid "Select Project"
 msgstr "Vælg projekt"
@@ -7468,7 +7468,7 @@ msgstr ""
 msgid "Could Not Open Project"
 msgstr "Kunne ikke åbne projektet"
 
-#: kiledocmanager.cpp:1550
+#: kiledocmanager.cpp:1548
 #, fuzzy, kde-format
 #| msgid ""
 #| "The file %1 can not be added because it does not exist or is not readable"
@@ -7478,24 +7478,24 @@ msgid ""
 msgstr ""
 "Filen %1 kan ikke tilføjes eftersom den ikke findes eller ikke er læsbar"
 
-#: kiledocmanager.cpp:1552
+#: kiledocmanager.cpp:1550
 #, kde-format
 msgid "Impossible to Open Project File"
 msgstr "Kan ikke åbne projektfilen"
 
-#: kiledocmanager.cpp:1562
+#: kiledocmanager.cpp:1558
 #, kde-format
 msgid ""
 "<p>The project \"%1\" cannot be opened as it was created <br/>by a newer "
 "version of Kile.</p>"
 msgstr ""
 
-#: kiledocmanager.cpp:1564
+#: kiledocmanager.cpp:1560
 #, kde-format
 msgid "Impossible to Open Project"
 msgstr "Kan ikke åbne projektet"
 
-#: kiledocmanager.cpp:1574
+#: kiledocmanager.cpp:1568
 #, fuzzy, kde-format
 #| msgid ""
 #| "The project file of %1 was created by a newer version of kile. Opening it "
@@ -7510,13 +7510,13 @@ msgstr ""
 "kan medføre uventede resultater.\n"
 "Vil du fortsætte (ikke anbefalet)?"
 
-#: kiledocmanager.cpp:1577
+#: kiledocmanager.cpp:1571
 #, fuzzy, kde-format
 #| msgid "Tools need to be updated"
 msgid "Project File Needs to be Updated"
 msgstr "Værktøjer skal opdateres"
 
-#: kiledocmanager.cpp:1584
+#: kiledocmanager.cpp:1578
 #, fuzzy, kde-format
 #| msgid ""
 #| "The project file for the project \"%1\" does not exist or is not "
@@ -7528,23 +7528,23 @@ msgstr ""
 "Projektfilen for projektet \"%1\" findes ikke eller er ikke læsbar. Vil du "
 "fjerne dette projekt fra listen over nylige projekter?"
 
-#: kiledocmanager.cpp:1586
+#: kiledocmanager.cpp:1580
 #, fuzzy, kde-format
 #| msgid "Could Not Load Project File"
 msgid "Could Not Update Project File"
 msgstr "Kunne ikke indlæse projektfil"
 
-#: kiledocmanager.cpp:1686
+#: kiledocmanager.cpp:1678
 #, kde-format
 msgid "Open Project"
 msgstr "Åbn projekt"
 
-#: kiledocmanager.cpp:1705
+#: kiledocmanager.cpp:1697
 #, kde-format
 msgid "Save Project"
 msgstr "Gem projekt"
 
-#: kiledocmanager.cpp:1755
+#: kiledocmanager.cpp:1747
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7554,27 +7554,27 @@ msgstr ""
 "Det nuværende dokument er ikke tilknyttet et projekt. Aktivér et dokument, "
 "der er tilknyttet det projekt du vil gemme, og vælg så igen Gem projekt."
 
-#: kiledocmanager.cpp:1755
+#: kiledocmanager.cpp:1747
 #, kde-format
 msgid "Could Determine Active Project"
 msgstr "Kunne ikke afgøre aktivt projekt"
 
-#: kiledocmanager.cpp:1776
+#: kiledocmanager.cpp:1768
 #, kde-format
 msgid "Add Files to Project"
 msgstr "Tilføj filer til projekt"
 
-#: kiledocmanager.cpp:1789
+#: kiledocmanager.cpp:1781
 #, kde-format
 msgid "Add Files"
 msgstr "Tilføj filer"
 
-#: kiledocmanager.cpp:1792
+#: kiledocmanager.cpp:1784
 #, kde-format
 msgid "Add"
 msgstr "Tilføj"
 
-#: kiledocmanager.cpp:1807
+#: kiledocmanager.cpp:1799
 #, kde-format
 msgid ""
 "There are no projects opened. Please open the project you want to add files "
@@ -7583,17 +7583,17 @@ msgstr ""
 "Der er ingen projekter åbne. Åbn det projekt som du vil føje filer til og "
 "vælg derefter igen Tilføj filer."
 
-#: kiledocmanager.cpp:1807 kiledocmanager.cpp:1842
+#: kiledocmanager.cpp:1799 kiledocmanager.cpp:1834
 #, kde-format
 msgid "Could Not Determine Active Project"
 msgstr "Kunne ikke afgøre aktivt projekt"
 
-#: kiledocmanager.cpp:1833
+#: kiledocmanager.cpp:1825
 #, kde-format
 msgid "Project Options For"
 msgstr "Projekttilvalg for"
 
-#: kiledocmanager.cpp:1842
+#: kiledocmanager.cpp:1834
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7603,12 +7603,12 @@ msgstr ""
 "Det nuværende dokument er ikke tilknyttet et projekt. Aktivér et dokument, "
 "der er tilknyttet det projekt du vil ændre, og vælg så igen Projekttilvalg."
 
-#: kiledocmanager.cpp:1868
+#: kiledocmanager.cpp:1860
 #, kde-format
 msgid "Close Project"
 msgstr "Luk projekt"
 
-#: kiledocmanager.cpp:1919
+#: kiledocmanager.cpp:1911
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -7618,77 +7618,77 @@ msgstr ""
 "Det nuværende dokument er ikke tilknyttet et projekt. Aktivér et dokument, "
 "der er tilknyttet det projekt du vil lukke, og vælg så igen Luk projekt."
 
-#: kiledocmanager.cpp:1919
+#: kiledocmanager.cpp:1911
 #, kde-format
 msgid "Could Not Close Project"
 msgstr "Kunne ikke lukke projekt"
 
-#: kiledocmanager.cpp:1974
+#: kiledocmanager.cpp:1966
 #, kde-format
 msgid "Nothing to clean for %1"
 msgstr "Intet at rydde op for %1"
 
-#: kiledocmanager.cpp:1984
+#: kiledocmanager.cpp:1976
 #, kde-format
 msgid "Cleaning %1: %2"
 msgstr "Rydder %1 : %2"
 
-#: kiledocmanager.cpp:2057
+#: kiledocmanager.cpp:2049
 #, kde-format
 msgid "Switch Project"
 msgstr "Skift projekt"
 
-#: kiledocmanager.cpp:2113
+#: kiledocmanager.cpp:2105
 #, kde-format
 msgid "Select Files to Remove"
 msgstr "Vælg filer at fjerne"
 
-#: kiledocmanager.cpp:2126 kiledocmanager.cpp:2129
+#: kiledocmanager.cpp:2118 kiledocmanager.cpp:2121
 #, kde-format
 msgid "Show Project Files"
 msgstr "Vis projektfiler"
 
-#: kiledocmanager.cpp:2126 kiledocmanager.cpp:2172
+#: kiledocmanager.cpp:2118 kiledocmanager.cpp:2164
 #, kde-format
 msgid "project configuration file"
 msgstr "projektindstillingsfil"
 
-#: kiledocmanager.cpp:2129 kiledocmanager.cpp:2175
+#: kiledocmanager.cpp:2121 kiledocmanager.cpp:2167
 #, kde-format
 msgid "graphics file"
 msgstr "billedfil"
 
-#: kiledocmanager.cpp:2172 kiledocmanager.cpp:2175
+#: kiledocmanager.cpp:2164 kiledocmanager.cpp:2167
 #, kde-format
 msgid "Open All Project Files"
 msgstr "Åbn alle projektfiler"
 
-#: kiledocmanager.cpp:2207
+#: kiledocmanager.cpp:2199
 #, kde-format
 msgid "not opened: %1 (%2)"
 msgstr "ikke åbnet: %1 (%2)"
 
-#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2265
+#: kiledocmanager.cpp:2222 kiledocmanager.cpp:2257
 #, kde-format
 msgid "Project Files"
 msgstr "Projektfiler"
 
-#: kiledocmanager.cpp:2238 kiledocmanager.cpp:2275
+#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2267
 #, kde-format
 msgid "Could not determine the selected file."
 msgstr "Kunne ikke afgøre den valgte fil."
 
-#: kiledocmanager.cpp:2238 kiledocmanager.cpp:2275
+#: kiledocmanager.cpp:2230 kiledocmanager.cpp:2267
 #, kde-format
 msgid "Project Error"
 msgstr "Projektfejl"
 
-#: kiledocmanager.cpp:2342
+#: kiledocmanager.cpp:2334
 #, kde-format
 msgid "Opening Project..."
 msgstr "Åbner projekt..."
 
-#: kiledocmanager.cpp:2345
+#: kiledocmanager.cpp:2337
 #, kde-format
 msgid "Scanning project files..."
 msgstr "Skanner projektfiler..."
@@ -10499,22 +10499,22 @@ msgstr "Filen %1 findes ikke."
 msgid "The file %1 is not readable."
 msgstr "Filen \"%1\" er ikke læsbar."
 
-#: kiletool.cpp:638
+#: kiletool.cpp:635
 #, kde-format
 msgid "The document %1 is not a LaTeX root document; continue anyway?"
 msgstr "Dokumentet %1 er ikke et LaTeX rod-dokument. Fortsæt alligevel?"
 
-#: kiletool.cpp:638
+#: kiletool.cpp:635
 #, kde-format
 msgid "Continue?"
 msgstr "Fortsæt?"
 
-#: kiletool.cpp:650
+#: kiletool.cpp:647
 #, kde-format
 msgid "The file %1/%2 does not exist; did you compile the source file?"
 msgstr "Filen %1/%2 findes ikke. Kompilerede du kildefilen?"
 
-#: kiletool.cpp:670
+#: kiletool.cpp:667
 #, kde-format
 msgid ""
 "The current document is not associated to a project. Please activate a "
@@ -10524,17 +10524,17 @@ msgstr ""
 "Det nuværende dokument er ikke knyttet til noget projekt. Aktivér et "
 "dokument der er knyttet til det projekt du vil arkivere og vælg Arkivér igen."
 
-#: kiletool.cpp:674
+#: kiletool.cpp:671
 #, kde-format
 msgid "No files have been chosen for archiving."
 msgstr "Ingen filer er blevet valgt til arkivering."
 
-#: kiletool.cpp:690
+#: kiletool.cpp:687
 #, kde-format
 msgid "Archive Project"
 msgstr "Arkivér projekt"
 
-#: kiletool.cpp:816 kiletoolmanager.cpp:284
+#: kiletool.cpp:813 kiletoolmanager.cpp:284
 #, kde-format
 msgid "Unknown tool %1."
 msgstr "Ukendt værktøj %1."
@@ -10649,7 +10649,7 @@ msgstr "&Vis"
 
 #. i18n: ectx: Menu (menu_document_viewer)
 #. i18n: ectx: property (title), widget (QGroupBox, documentViewerGroupBox)
-#: kileui.rc:127 kileviewmanager.cpp:1159 widgets/appearanceconfigwidget.ui:55
+#: kileui.rc:127 kileviewmanager.cpp:1160 widgets/appearanceconfigwidget.ui:55
 #: widgets/generalconfigwidget.ui:156
 #, kde-format
 msgid "Document Viewer"
@@ -10964,27 +10964,27 @@ msgstr "Kunne ikke oprette en editor-visning."
 msgid "Fatal Error"
 msgstr "Fatal fejl"
 
-#: kileviewmanager.cpp:842
+#: kileviewmanager.cpp:843
 #, kde-format
 msgid "&QuickPreview Selection"
 msgstr "&Forhåndsvis markering"
 
-#: kileviewmanager.cpp:843
+#: kileviewmanager.cpp:844
 #, kde-format
 msgid "&QuickPreview Environment"
 msgstr "&Forhåndsvis omgivelse"
 
-#: kileviewmanager.cpp:844
+#: kileviewmanager.cpp:845
 #, kde-format
 msgid "&QuickPreview Math"
 msgstr "&Hurtig forhåndsvisning af mat."
 
-#: kileviewmanager.cpp:1132
+#: kileviewmanager.cpp:1133
 #, kde-format
 msgid "Print Compiled Document..."
 msgstr "Udskriv kompileret dokument..."
 
-#: kileviewmanager.cpp:1138
+#: kileviewmanager.cpp:1139
 #, kde-format
 msgid "Print Preview For Compiled Document..."
 msgstr "Vis udskrift for kompileret dokument..."

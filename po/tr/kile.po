@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: extragear-office-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-28 01:05+0000\n"
-"PO-Revision-Date: 2026-12-07 17:40+0300\n"
+"PO-Revision-Date: 2026-12-30 00:04+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -434,7 +434,7 @@ msgstr "Kullanıcı Menüsü"
 #: dialogs/configurationdialog.cpp:240
 #, kde-format
 msgid "Complete"
-msgstr "Tüm"
+msgstr "Tamamla"
 
 #: dialogs/configurationdialog.cpp:240
 #, kde-format
@@ -804,7 +804,7 @@ msgstr "Fazladan sayfa"
 #: kilestdactions.cpp:66
 #, kde-format
 msgid "Center"
-msgstr "Orta"
+msgstr "Ortala"
 
 #. i18n: ectx: property (text), widget (QLabel, label_16)
 #. i18n: ectx: property (text), widget (QLabel, label_18)
@@ -828,7 +828,7 @@ msgstr "Etiket:"
 #: dialogs/includegraphicsdialog.cpp:49 widgets/graphicsconfigwidget.ui:20
 #, kde-format
 msgid "Include Graphics"
-msgstr "Grafikleri İçer"
+msgstr "Grafik Ekle"
 
 #: dialogs/includegraphicsdialog.cpp:426
 #, kde-format
@@ -879,7 +879,7 @@ msgstr "Tüm Dosyalar (*)"
 #, kde-format
 msgid "You must include the wrapfig package to use the text wrapping options"
 msgstr ""
-"Metin kaydırma seçeneklerini kullanabilmek için wrapfig paketini dahil "
+"Metin kaydırma seçeneklerini kullanabilmek için wrapfig paketini dâhil "
 "etmelisiniz"
 
 #: dialogs/includegraphicsdialog.cpp:630 editorextension.cpp:3251
@@ -2520,7 +2520,7 @@ msgstr "Bu sihirbaz, “pdftk” ve “pdfpages” LaTeX paketini kullanacaktır
 #: dialogs/pdf-wizard/pdfdialog_base.ui:194
 #, kde-format
 msgid "Rearrangements"
-msgstr "Yeniden ayarlamalar"
+msgstr "Yeniden Düzenlemeler"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lbOutfile)
 #. i18n: ectx: property (text), widget (QLabel, label_3)
@@ -3419,12 +3419,12 @@ msgstr "Kaynakçayı açık stilde biçimlendirir"
 #: dialogs/quickdocumentdialog.cpp:669
 #, kde-format
 msgid "Chapters may start on top of every page"
-msgstr "Fasıllar, her sayfanın en üstünde başla(yabili)r"
+msgstr "Fasıllar her sayfanın en üstünde başlayabilir"
 
 #: dialogs/quickdocumentdialog.cpp:670
 #, kde-format
 msgid "Chapters may only start on top of right pages"
-msgstr "Fasıllar, yalnızca her sayfanın en üstünde başla(yabili)r"
+msgstr "Fasıllar yalnızca sağ sayfaların en üstünde başlayabilir"
 
 #: dialogs/quickdocumentdialog.cpp:676
 #, kde-format
@@ -3826,7 +3826,7 @@ msgstr "Matematik yazı tipi yerine serif yazı tipi kullan"
 #: dialogs/quickdocumentdialog.cpp:775
 #, kde-format
 msgid "Deactivate internal font replacements for math text"
-msgstr "Matematik metni için dahili yazı tipi değişikliklerini etkisizleştir"
+msgstr "Matematik metni için dâhilî yazı tipi değişikliklerini etkisizleştir"
 
 #: dialogs/quickdocumentdialog.cpp:776
 #, kde-format
@@ -3886,7 +3886,7 @@ msgstr "Özel matematik ortam ve komutları (AMS)"
 #: dialogs/quickdocumentdialog.cpp:1035
 #, kde-format
 msgid "Collection of fonts and symbols for math mode (AMS)"
-msgstr "Matematik Kipi (AMS) için özel yazı tipleri ve semboller kolleksiyonu"
+msgstr "Matematik kipi için yazı tipleri ve semboller derlemesi (AMS)"
 
 #: dialogs/quickdocumentdialog.cpp:1036
 #, kde-format
@@ -3926,7 +3926,7 @@ msgstr "Yerimleri oluştur"
 #: dialogs/quickdocumentdialog.cpp:1046
 #, kde-format
 msgid "Put section numbers in bookmarks"
-msgstr "Sık kullanılanlara bölüm numaralarını ekle"
+msgstr "Yer imlerine bölüm numaralarını ekle"
 
 #: dialogs/quickdocumentdialog.cpp:1047
 #, kde-format
@@ -4283,7 +4283,7 @@ msgstr "Bu paket seçeneği zaten var."
 #: dialogs/scriptshortcutdialog.cpp:25
 #, kde-format
 msgid "New Key Sequence"
-msgstr "Yeni Anahtar Dizisi"
+msgstr "Yeni Düğme Dizisi"
 
 #: dialogs/scriptshortcutdialog.cpp:44
 #, kde-format
@@ -5692,7 +5692,7 @@ msgstr "csquotes paketi:   \\enquote{}"
 #: editorextension.cpp:3251
 #, kde-format
 msgid "You have to include the package %1 to use %2."
-msgstr "%2 kullanmak için %1 paketini dahil etmelisiniz."
+msgstr "%2 kullanmak için %1 paketini dâhil etmelisiniz."
 
 #: editorextension.cpp:3507
 #, kde-format
@@ -5898,12 +5898,12 @@ msgstr "Çeşitli Metin"
 #: kile.cpp:666
 #, kde-format
 msgid "Delimiters"
-msgstr "Sınırlamalar"
+msgstr "Sınırlayıcılar"
 
 #: kile.cpp:671
 #, kde-format
 msgid "Greek"
-msgstr "Yunan"
+msgstr "Yunan Harfleri"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: kile.cpp:676 widgets/latexconfigwidget.ui:133
@@ -6103,7 +6103,7 @@ msgstr "Proje Ağacını &Yenile"
 #: kile.cpp:902 widgets/projectview.cpp:872
 #, kde-format
 msgid "&Archive"
-msgstr "&Arşiv"
+msgstr "&Arşivle"
 
 #: kile.cpp:903 widgets/projectview.cpp:871
 #, kde-format
@@ -6123,7 +6123,7 @@ msgstr "Projeleri Gö&ster…"
 #: kile.cpp:908
 #, kde-format
 msgid "Re&move Files From Project..."
-msgstr "Pro&jeden Dosya Sil…"
+msgstr "Pro&jeden Dosya Kaldır…"
 
 #: kile.cpp:909
 #, kde-format
@@ -6642,7 +6642,7 @@ msgstr "Lyx sunucusunun çalıştırılıp çalıştırılmayacağı."
 #: kile.kcfg:120
 #, kde-format
 msgid "Holds the TEXINPUTS environment variable."
-msgstr "TEXINPUTS çevre değişkenini tutar."
+msgstr "TEXINPUTS ortam değişkenini tutar."
 
 #. i18n: ectx: whatsthis, entry (TeXPaths), group (Tools)
 #: kile.kcfg:121
@@ -6660,7 +6660,7 @@ msgstr ""
 #: kile.kcfg:125
 #, kde-format
 msgid "Holds the TEXINPUTS environment variable for QuickPreview tools."
-msgstr "TEXINPUTS çevre değişkenini Tez Ön İzleme araçları için tutar."
+msgstr "TEXINPUTS ortam değişkenini Tez Ön İzleme araçları için tutar."
 
 #. i18n: ectx: whatsthis, entry (PreviewTeXPaths), group (Tools)
 #: kile.kcfg:126
@@ -6680,7 +6680,7 @@ msgstr ""
 #: kile.kcfg:130
 #, kde-format
 msgid "Holds the BIBINPUTS environment variable."
-msgstr "BIBINPUTS çevre değişkenini tutar."
+msgstr "BIBINPUTS ortam değişkenini tutar."
 
 #. i18n: ectx: whatsthis, entry (BibInputPaths), group (Tools)
 #: kile.kcfg:131
@@ -6690,16 +6690,16 @@ msgid ""
 "separated list of all paths bibtex should look for additional .bib files. "
 "You do not have to add :$BIBINPUTS at the end."
 msgstr ""
-"BIBINPUTS çevre değişkenini burada belirleyin. BIBINPUTS, bibtex’in ek .bib "
+"BIBINPUTS ortam değişkenini burada belirleyin. BIBINPUTS, bibtex’in ek .bib "
 "dosyalarını arayacağı gereken yolların tümünün listesidir. Girdiler iki "
-"nokta üstüste karakteri ile ayrılır. Sonuna :$BIBINPUTS eklemenize gerek "
+"nokta üst üste karakteri ile ayrılır. Sonuna :$BIBINPUTS eklemenize gerek "
 "yoktur."
 
 #. i18n: ectx: label, entry (PreviewBibInputPaths), group (Tools)
 #: kile.kcfg:135
 #, kde-format
 msgid "Holds the BIBINPUTS environment variable for QuickPreview tools."
-msgstr "Tez Ön İzleme araçları için BIBINPUTS çevre değişkenini tutar."
+msgstr "Tez Ön İzleme araçları için BIBINPUTS ortam değişkenini tutar."
 
 #. i18n: ectx: whatsthis, entry (PreviewBibInputPaths), group (Tools)
 #: kile.kcfg:136
@@ -6710,7 +6710,7 @@ msgid ""
 "bibliography tool (e.g. BibTeX or Biber) should look for additional packages "
 "and/or files. You do not have to add :$BIBINPUTS at the end."
 msgstr ""
-"Tez Ön İzleme araçları için BIBINPUTS çevre değişkenini burada ayarlayın. "
+"Tez Ön İzleme araçları için BIBINPUTS ortam değişkenini burada ayarlayın. "
 "BIBINPUTS, BibTeX veya Biber’in ek paketler ve/veya dosyalar için bakacağı "
 "bütün yolları sütunlarla ayrılmış liste şeklinde tutmalıdır. Sonuna :"
 "$BIBINPUTS eklemeniz gerekmez."
@@ -6719,7 +6719,7 @@ msgstr ""
 #: kile.kcfg:140
 #, kde-format
 msgid "Holds the BSTINPUTS environment variable."
-msgstr "BSTINPUTS çevre değişkenini tutar."
+msgstr "BSTINPUTS ortam değişkenini tutar."
 
 #. i18n: ectx: whatsthis, entry (BstInputPaths), group (Tools)
 #: kile.kcfg:141
@@ -6729,9 +6729,9 @@ msgid ""
 "separated list of all paths bibtex should look for additional .bst files. "
 "You do not have to add :$BSTINPUTS at the end."
 msgstr ""
-"BSTINPUTS çevre değişkenini burada belirleyin. BSTINPUTS, bibtex’in ek .bst "
+"BSTINPUTS ortam değişkenini burada belirleyin. BSTINPUTS, bibtex’in ek .bst "
 "dosyalarını arayacağı gereken yolların tümünün listesidir. Girdiler iki "
-"nokta üstüste karakteri ile ayrılır. Sonuna :$BSTINPUTS eklemenize gerek "
+"nokta üst üste karakteri ile ayrılır. Sonuna :$BSTINPUTS eklemenize gerek "
 "yoktur."
 
 #. i18n: ectx: label, entry (BottomBar), group (Show)
@@ -7102,7 +7102,7 @@ msgstr "Seçili metnin ön izlemesi için dönüştürme aracı alt çubukta."
 #: kile.kcfg:479
 #, kde-format
 msgid "Conversion tool for preview of mathgroups in bottom bar."
-msgstr "Mathgroups ön izlemesi için dönüştürme aracı alt çubukta."
+msgstr "Matematik gruplarının alt çubuktaki ön izlemesi için dönüştürme aracı."
 
 #. i18n: ectx: label, entry (previewPaneBackgroundColor), group (QuickPreview)
 #: kile.kcfg:483
@@ -7614,7 +7614,7 @@ msgstr "Proje Değiştir"
 #: kiledocmanager.cpp:2105
 #, kde-format
 msgid "Select Files to Remove"
-msgstr "Silmek İçin Dosyaları Seçin"
+msgstr "Kaldırılacak Dosyaları Seç"
 
 #: kiledocmanager.cpp:2118 kiledocmanager.cpp:2121
 #, kde-format
@@ -8360,7 +8360,7 @@ msgstr ""
 "durağı sola taşır\n"
 "\\' Geçerli sütunda şimdiye kadar yazdığınız her şeyi önceki sütunun sağına "
 "taşır, geçerli sütunun sekme durağına yaslar. \n"
-"\\`  Metinleri ilk sekme durağı dahil, her sekme durağının sağına "
+"\\`  Metinleri ilk sekme durağı dâhil, her sekme durağının sağına "
 "yaslamanıza izin verir\n"
 "\\kill  Metin üretmeden sekme duraklarını ayarlar.\n"
 "\\a  Tablolama ortamında, \\=, \\' ve \\` komutları normalde olduğu gibi "
@@ -8690,7 +8690,7 @@ msgstr ""
 #: kilestdactions.cpp:230
 #, kde-format
 msgid "&Section"
-msgstr "&Alt bölüm"
+msgstr "&Bölüm"
 
 #: kilestdactions.cpp:234
 #, kde-format
@@ -10622,7 +10622,7 @@ msgstr "G&it"
 #: kileui.rc:145
 #, kde-format
 msgid "B&uild"
-msgstr "Yap&ı"
+msgstr "&Yapı"
 
 #. i18n: ectx: Menu (menu_compile)
 #: kileui.rc:158
@@ -12001,7 +12001,7 @@ msgstr "Kendiliğinden $ ekle"
 #: widgets/latexconfigwidget.ui:189
 #, kde-format
 msgid "Environment Variables"
-msgstr "Çevre Değişkenleri"
+msgstr "Ortam Değişkenleri"
 
 #. i18n: ectx: property (text), widget (QLabel, m_tlPath)
 #: widgets/latexconfigwidget.ui:201
@@ -12506,7 +12506,7 @@ msgstr "Dosyalar ve Projeler"
 #: widgets/projectview.cpp:246
 #, kde-format
 msgid "Include in Archive"
-msgstr "Arşivde İçer"
+msgstr "Arşive Ekle"
 
 #: widgets/projectview.cpp:468
 #, kde-format
@@ -12644,12 +12644,12 @@ msgstr "Seçili Betiği Düzenleyicide Aç"
 #: widgets/scriptsmanagementwidget.cpp:96
 #, kde-format
 msgid "Configure Key Sequence"
-msgstr "Anahtar Dizisini Yapılandır"
+msgstr "Düğme Dizisini Yapılandır"
 
 #: widgets/scriptsmanagementwidget.cpp:102
 #, kde-format
 msgid "Remove Key Sequence"
-msgstr "Anahtar Dizisini Kaldır"
+msgstr "Düğme Dizisini Kaldır"
 
 #: widgets/scriptsmanagementwidget.cpp:108
 #, kde-format

@@ -21,7 +21,7 @@
     "add-extensions": {
         "org.freedesktop.Sdk.Extension.texlive": {
             "directory": "texlive",
-            "version": "23.08"
+            "version": "25.08"
         }
     },
     "modules": [
@@ -40,8 +40,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/benhoyt/inih/archive/refs/tags/r62.tar.gz",
-                            "sha256": "9c15fa751bb8093d042dae1b9f125eb45198c32c6704cd5481ccde460d4f8151",
+                            "url": "https://github.com/benhoyt/inih/archive/refs/tags/r63.tar.gz",
+                            "sha256": "5d7967de62c5bfdc4f9f5ab06ce44c9e498bae021c7dac5792c0696e76aa9963",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 11600,
@@ -61,8 +61,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.8.tar.gz",
-                            "sha256": "ea51b0609f58a9afa063b60daa1539948b62247721e154f4fff0ad3aec9f9756",
+                            "url": "https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.9.tar.gz",
+                            "sha256": "700b76b97695b2fab4ef8c79619c68ae57d09e0c130724791cafbd39e0eb4aef",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 769,
@@ -119,8 +119,14 @@
                             "sources": [
                                 {
                                     "type": "archive",
-                                    "url": "https://github.com/boostorg/boost/releases/download/boost-1.86.0/boost-1.86.0-cmake.tar.xz",
-                                    "sha256": "2c5ec5edcdff47ff55e27ed9560b0a0b94b07bd07ed9928b476150e16b0efc57"
+                                    "url": "https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-cmake.tar.xz",
+                                    "sha256": "86e28244650fe9204838a7e74fd08e3a31ba4913cafe9cd9e4da30fa192646e5",
+                                    "x-checker-data": {
+                                        "type": "anitya",
+                                        "project-id": 6845,
+                                        "stable-only": true,
+                                        "url-template": "https://github.com/boostorg/boost/releases/download/boost-$version/boost-$version-cmake.tar.xz"
+                                    }
                                 }
                             ]
                         },
@@ -191,13 +197,13 @@
                             "sources": [
                                 {
                                     "type": "archive",
-                                    "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10071/ghostscript-10.07.1.tar.gz",
-                                    "sha256": "2fc74362f9be6fae1b0a65d38fdcfd4f0b518cc3b07c5581fb661eb4d2e15251",
+                                    "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.gz",
+                                    "sha256": "a5e504299d3a605b86d7306d73f8be37a4531a492de2bccc22f4c3ff3b1c6594",
                                     "x-checker-data": {
                                         "type": "anitya",
                                         "project-id": 1157,
                                         "stable-only": true,
-                                        "url-template": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs${major}0$minor$patch/ghostscript-$version.tar.gz"
+                                        "url-template": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs${major}${minor}${patch}/ghostscript-$version.tar.gz"
                                     }
                                 }
                             ]
@@ -224,8 +230,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://libzip.org/download/libzip-1.11.4.tar.xz",
-                            "sha256": "8a247f57d1e3e6f6d11413b12a6f28a9d388de110adc0ec608d893180ed7097b",
+                            "url": "https://libzip.org/download/libzip-1.12.1.tar.xz",
+                            "sha256": "c40062022a1963c80573d48f6070792297cecd7c6bffe3aefcac0d8b9bee8913",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 10649,
@@ -262,8 +268,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/Orc/discount/archive/v3.0.1.3.tar.gz",
-                            "sha256": "ec04f366cd0a5036598c6a0bf4f7f2582d8ff04b31e81121314b8fde6db6899d",
+                            "url": "https://github.com/Orc/discount/archive/v3.0.2.0.tar.gz",
+                            "sha256": "99f6db36d3fff6c99acd21d4c6096176d4ac8785eab319d0faf77ad995b8b7c5",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 12139,
